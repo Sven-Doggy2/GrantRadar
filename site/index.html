@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出國補助搜索雷達</title>
+<meta name="description" content="國中、高中職、大學與研究所學生的出國補助查詢：輸入你的年級、年齡與想做的事，看看符合哪些政府與民間補助。資料每天自動更新，一律連回官方公告。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>出國補助搜索雷達</h1>
+    <p class="sub">填幾個條件，找出你可以申請的出國補助。資料整理自官方公告，每天早上自動更新。</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" aria-labelledby="form-title">
+    <h2 id="form-title">你的條件</h2>
+    <p class="privacy">你填的資料只在這台裝置的瀏覽器裡比對，不會傳到任何伺服器，也不會被記錄。</p>
+    <form id="f" autocomplete="off">
+      <div class="row">
+        <label for="level">身分與年級 <span class="req">必填</span></label>
+        <select id="level" required>
+          <option value="">請選擇</option>
+          <optgroup label="國中">
+            <option value="jh7">國中七年級</option><option value="jh8">國中八年級</option><option value="jh9">國中九年級</option>
+          </optgroup>
+          <optgroup label="高中職">
+            <option value="sh1">高中職一年級</option><option value="sh2">高中職二年級</option><option value="sh3">高中職三年級</option>
+          </optgroup>
+          <optgroup label="大學以上">
+            <option value="univ">大學生</option><option value="master">碩士生</option><option value="phd">博士生</option>
+            <option value="postdoc">博士後</option><option value="grad">已畢業青年</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <div class="row">
+        <span class="lab">年齡或出生日期 <span class="req">必填一項</span></span>
+        <div class="inline">
+          <label class="mini">年齡 <input id="age" type="number" min="10" max="60" inputmode="numeric" placeholder="例如 16"></label>
+          <span class="or">或</span>
+          <label class="mini">出生日期 <input id="birth" type="date"></label>
+        </div>
+        <p class="hint">有些補助用出生日期限制（例如「97年3月1日以後出生」），填出生日期會比較準。</p>
+      </div>
+
+      <fieldset class="row">
+        <legend>你想做什麼？ <span class="req">至少選一項</span></legend>
+        <div id="purposes" class="chips"></div>
+      </fieldset>
+
+      <div class="row" id="city-row">
+        <label for="city">就讀學校所在縣市 <span class="req" id="city-req">國高中生必填</span></label>
+        <select id="city"><option value="">請選擇</option></select>
+        <p class="hint">縣市辦的補助通常只收該縣市學校的學生。</p>
+      </div>
+
+      <details class="more">
+        <summary>更多篩選（選填）</summary>
+        <div class="row">
+          <label for="due">截止日</label>
+          <select id="due">
+            <option value="">不限</option><option value="30">30 天內</option><option value="90">90 天內</option>
+          </select>
+        </div>
+        <div class="row">
+          <label for="channel">申請管道</label>
+          <select id="channel">
+            <option value="">兩種都顯示</option>
+            <option value="self">自己申請</option>
+            <option value="school">經學校推薦</option>
+          </select>
+        </div>
+      </details>
+
+      <div class="actions">
+        <button type="submit" class="primary">開始比對</button>
+        <button type="button" id="share" class="ghost">複製這組條件的網址</button>
+        <span id="share-msg" class="hint" role="status"></span>
+      </div>
+      <p id="form-err" class="err" role="alert"></p>
+    </form>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-now" aria-selected="true">可申請的補助</button>
+    <button role="tab" id="tab-hist" aria-selected="false">歷史（已截止）</button>
+  </nav>
+
+  <section id="results" aria-live="polite">
+    <p class="empty">填好上面的條件，按「開始比對」。</p>
+  </section>
+  <section id="history" hidden></section>
+
+  <section class="panel note">
+    <h2>怎麼看結果</h2>
+    <ul>
+      <li><b>符合：</b>簡章裡我們讀得出來的條件，你全部符合。</li>
+      <li><b>可能符合：</b>你符合讀得出來的條件，但有些條件我們讀不出來，標成「請看簡章」。我們不會因為讀不出來就把補助藏起來。</li>
+      <li><b>不符合：</b>至少有一項讀得出來的必要條件不符合，展開可以看到是哪一項。明年升年級後也許就能申請。</li>
+      <li><b>經學校推薦</b>的補助，學校內部的截止日通常比官方早，請先問學校承辦老師。</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>資訊整理自官方公告，請以原網站最新內容為準。本站不代收申請、不保存簡章，也不收集使用者資料（不需註冊、沒有追蹤或分析程式）。</p>
+    <p>資料來源：教育部國際及兩岸教育司、教育部留學獎學金甄試網站、教育部青年發展署青年百億海外圓夢基金、臺北市政府教育局、新北市政府教育局。</p>
+    <p id="meta"></p>
+    <p class="sign">半杯小九製作<span id="sister"></span></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

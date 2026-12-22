@@ -1,0 +1,61 @@
+# 每天台灣時間 06:00（UTC 22:00）抓取、更新資料、發布網站。
+# 公開程式庫使用 GitHub 標準執行環境免費。
+name: daily-update
+
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安裝套件
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: 單元測試
+        run: python -m pytest -q tests
+
+      - name: 抓取與更新資料
+        id: run
+        continue-on-error: true
+        run: python -m radar.pipeline
+
+      - name: 把新資料寫回程式庫
+        run: |
+          git config user.name "grant-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data site || true
+          git diff --cached --quiet || git commit -m "每日資料更新 $(date -u +%F)"
+          git push
+
+      - name: 發布到 Hugging Face Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_SPACE: ${{ vars.HF_SPACE }}
+        run: python -m radar.publish
+
+      # 有來源異常時讓這次執行顯示失敗，GitHub 會寄信通知程式庫擁有者
+      - name: 回報來源異常
+        if: steps.run.outcome == 'failure'
+        run: |
+          echo "有來源抓取異常，詳見「抓取與更新資料」步驟的輸出。異常來源當天未更新，其他來源已正常發布。"
+          exit 1

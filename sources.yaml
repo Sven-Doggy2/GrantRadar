@@ -1,0 +1,63 @@
+# 來源登錄檔。enabled: false 可暫停某個來源。
+# 第一階段：教育部、青年署（圓夢基金）、臺北市、新北市。
+sources:
+  - id: moe_foreign_gov
+    name: 教育部國際司｜外國政府與民間機構留學獎學金資訊
+    organizer: 教育部
+    type: moe_cms
+    url: https://depart.moe.edu.tw/ED2500/News.aspx?n=3F253F03F59F45C6&sms=58469D93A12EB21B
+    max_pages: 3
+    enabled: true
+
+  - id: moe_overseas_asia
+    name: 教育部國際司｜海外獎學金資訊（亞洲）
+    organizer: 教育部（彙整各國獎學金）
+    type: moe_cms
+    url: https://depart.moe.edu.tw/ED2500/News2.aspx?n=E6019D6FE75132E8&sms=CEC92759D6B06B2D
+    max_pages: 2
+    enabled: true
+
+  - id: moe_overseas_europe
+    name: 教育部國際司｜海外獎學金資訊（歐洲）
+    organizer: 教育部（彙整各國獎學金）
+    type: moe_cms
+    url: https://depart.moe.edu.tw/ED2500/News2.aspx?n=705BE728E39B547B&sms=93469B33B0B9D12E
+    max_pages: 2
+    enabled: true
+
+  - id: moe_scholarship
+    name: 教育部留學獎學金甄試
+    organizer: 教育部
+    type: moe_scholarship
+    url: https://www.scholarship.moe.gov.tw/scholarship
+    enabled: true
+
+  - id: yda_pathfinder_1517
+    name: 青年百億海外圓夢基金｜海外翱翔組 15–未滿18歲或高中生
+    organizer: 教育部青年發展署
+    type: yda_pathfinder
+    url: https://twpathfinder.yda.gov.tw/overview1517
+    group: overview1517
+    enabled: true
+
+  - id: yda_pathfinder_1830
+    name: 青年百億海外圓夢基金｜海外翱翔組 18–30歲
+    organizer: 教育部青年發展署
+    type: yda_pathfinder
+    url: https://twpathfinder.yda.gov.tw/overview1830
+    group: overview1830
+    enabled: true
+
+  - id: taipei_doe
+    name: 臺北市政府教育局｜一般公告（RSS）
+    organizer: 臺北市政府教育局
+    type: taipei_rss
+    url: https://www.doe.gov.taipei/OpenData.aspx?SN=C9413224249DB760
+    enabled: true
+
+  - id: ntpc_doe
+    name: 新北市政府教育局｜電子公告（關鍵字搜尋）
+    organizer: 新北市政府教育局
+    type: ntpc_bulletin
+    url: https://esa.ntpc.edu.tw/module/elec-bulletin/module/elec-bulletin/ap/newsp
+    enabled: true
