@@ -68,7 +68,7 @@ def test_full_run(tmpdata):
     assert tp["deadline"] is None and tp["status"] == "rolling"
     lv = next(c for c in tp["conditions"] if c["type"] == "level")
     assert lv["value"] == ["jh9", "sh1", "sh2"]
-    yda = by_title["美國矽谷多元治理行動（MJ-1-1）"]
+    yda = by_title["美國矽谷多元治理行動(MJ-1-1)"]
     assert yda["deadline"] == "2026-12-10" and yda["country"] == "美國"
     assert pipeline.compute_status(yda, date(2026, 12, 22)) == "closed"
     assert (tmpdata / "site" / "data.json").exists()
@@ -126,3 +126,17 @@ def test_link_check_needs_three_failures(tmpdata):
         rounds = pipeline.load("rounds.json", {})
         pl = next(r for r in rounds.values() if "波蘭" in r["title"] and "115" in r["title"])
         assert pl.get("link_broken", False) == (i == 2)
+
+
+def test_compilation_pdf_conditions_are_unparsed(tmpdata):
+    def collect(src):
+        items, _ = moe_cms.parse_list((FIX / "moe_news.html").read_text("utf-8"), BASE, src["id"], "教育部", "moe")
+        for i in items:
+            i["compilation"] = True
+        return items, len(items)
+    pipeline.run([{"id": "moe_overseas_asia", "type": "moe_cms"}], collect, today=date(2026, 2, 1),
+                 get_pdf_text=fake_pdf, do_links=False)
+    rounds = pipeline.load("rounds.json", {})
+    pl = next(r for r in rounds.values() if "波蘭" in r["title"])
+    assert pl["deadline"] is None
+    assert all(not c["parsed"] for c in pl["conditions"] if c["type"] in ("level", "age"))

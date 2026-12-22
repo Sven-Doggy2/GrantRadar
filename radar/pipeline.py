@@ -127,7 +127,7 @@ def build_conditions(item: dict, ex: dict | None) -> list[dict]:
                 if t == "city":
                     out.append(extract.extract_city(None, item.get("default_city")))
                 else:
-                    out.append(extract.unparsed(t, "簡章內容無法讀取"))
+                    out.append(extract.unparsed(t, "各國彙整資料，請看簡章" if item.get("compilation") else "簡章內容無法讀取"))
     if item.get("channel") and not any(c["type"] == "channel" for c in out):
         out.append(extract._cond("channel", "eq", item["channel"], False, "", True, "source_fixed"))
     return out
@@ -144,11 +144,16 @@ def enrich(item: dict, today: date, get_pdf_text=fetch.pdf_text) -> dict:
         except Exception as e:  # 簡章讀不到：條件全部標未判讀，不排除
             pdf_err = str(e)[:200]
     pub = item.get("published")
-    ex = extract.extract_all(text, pub, item.get("default_city")) if text.strip() else None
+    item["title"] = extract.normalize_text(item["title"]).strip()
+    # 各國彙整 PDF 一份含多項獎學金、版面是大表格，規則讀出來的條件不可靠 → 全部標「請看簡章」
+    ex = None if item.get("compilation") else (
+        extract.extract_all(text, pub, item.get("default_city")) if text.strip() else None)
     dl = {"deadline": item.get("deadline"), "opens": item.get("opens"), "parsed": bool(item.get("deadline")),
           "snippet": item.get("deadline_text", ""), "rule": "source_field"}
     if not item.get("deadline") and ex:
         dl = ex["deadline"]
+    if item.get("compilation"):
+        dl["snippet"] = "各國獎學金彙整資料，截止日請看簡章"
     purpose = item.get("purpose") or extract.classify_purpose(item["title"], text[:400])
     r = {
         "id": round_id(item),

@@ -14,6 +14,8 @@ def collect(src: dict, renderer_factory=fetch.Renderer) -> tuple[list[dict], int
         while url and pages < src.get("max_pages", 2):
             html = fetch.get(url)
             got, url = moe_cms.parse_list(html, url, src["id"], src["organizer"], "moe")
+            for g in got:
+                g["compilation"] = bool(src.get("compilation"))
             items += got
             pages += 1
         return items, len(items)

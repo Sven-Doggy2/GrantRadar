@@ -66,3 +66,15 @@ def test_scholarship_range():
     r = extract.extract_deadline(
         "●115年留學獎學金甄試報名自臺灣時間115年1月16日(五)上午8:30起至115年2月13日(五)中午12:00截止。", date(2025, 12, 29))
     assert r["opens"] == date(2026, 1, 16) and r["deadline"] == date(2026, 2, 13)
+
+
+def test_compatibility_ideographs():
+    # 教育部網站實際出現的相容表意字：U+F98E「年」、U+F91F「蘭」、U+F90A「金」
+    t = "申請資格：大學生。報名截止：115\uf98e3月20日前函送報名資料至本部。"
+    r = extract.extract_all(t, date(2026, 1, 23))
+    assert r["deadline"]["deadline"] == date(2026, 3, 20)
+
+
+def test_age_example_is_not_a_condition():
+    a = extract.extract_age("申請資格：碩博士生，通常有年齡限制（如30歲以下）。")
+    assert a["value"] is None

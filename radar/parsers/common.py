@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 
 from bs4 import BeautifulSoup
 
@@ -16,8 +17,13 @@ def soup(html: str) -> BeautifulSoup:
     return BeautifulSoup(html, "html.parser")
 
 
+def nfkc(s: str | None) -> str:
+    """政府網站與 PDF 常用「相容表意字」（例如 U+F98E 年），外觀一樣但規則比對不到，先統一。"""
+    return unicodedata.normalize("NFKC", s or "")
+
+
 def clean(s: str | None) -> str:
-    return re.sub(r"\s+", " ", (s or "")).strip()
+    return re.sub(r"\s+", " ", nfkc(s)).strip()
 
 
 def is_student_abroad(title: str) -> bool:

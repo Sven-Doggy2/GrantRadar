@@ -44,22 +44,24 @@ def _roc(x: date) -> str:
 
 
 def parse_status(text: str) -> dict:
-    """解析頁面上方的報名狀態文字。"""
+    """解析頁面上方的報名狀態文字。頁首選單也有「報名」字樣，所以只看「有日期」的那幾句。"""
     out = {"deadline": None, "extended": None, "opens": None, "text": ""}
-    m = re.search(r"[^。\n]*報名[^。\n]*。?(?:\s*延長報名[^。\n]*。?)?", text)
-    if not m:
-        return out
-    out["text"] = clean(m.group(0))
-    for part in re.split(r"(?=延長報名)", out["text"]):
-        ds = [d for _, d in find_dates(part)]
+    found = []
+    for line in re.split(r"[。\n]", text):
+        line = clean(line)
+        if "報名" not in line or "熱度" in line:
+            continue
+        ds = [d for _, d in find_dates(line)]
         if not ds:
             continue
-        if part.startswith("延長報名"):
-            out["extended"] = ds[-1]
-        else:
+        found.append(line)
+        if "延長" in line:
+            out["extended"] = max(ds)
+        elif out["deadline"] is None:
             out["deadline"] = ds[-1]
             if len(ds) >= 2:
                 out["opens"] = ds[0]
+    out["text"] = "。".join(found)[:200]
     return out
 
 

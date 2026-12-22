@@ -15,6 +15,7 @@ sources:
     type: moe_cms
     url: https://depart.moe.edu.tw/ED2500/News2.aspx?n=E6019D6FE75132E8&sms=CEC92759D6B06B2D
     max_pages: 2
+    compilation: true   # 每國一份彙整 PDF，條件一律標「請看簡章」
     enabled: true
 
   - id: moe_overseas_europe
@@ -23,6 +24,7 @@ sources:
     type: moe_cms
     url: https://depart.moe.edu.tw/ED2500/News2.aspx?n=705BE728E39B547B&sms=93469B33B0B9D12E
     max_pages: 2
+    compilation: true
     enabled: true
 
   - id: moe_scholarship

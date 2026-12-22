@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from datetime import date
 
 from .dates import find_date_spans, find_dates
@@ -53,7 +54,8 @@ def unparsed(ctype: str, note: str = "") -> dict:
 
 def normalize_text(text: str) -> str:
     """PDF 轉出的文字常在句子中間斷行：把不是新條目開頭的行接回上一行；拿掉（西元2008年）這類註記。"""
-    text = re.sub(r"[（(]\s*西元\s*\d{4}\s*年?\s*[）)]", "", text or "")
+    text = unicodedata.normalize("NFKC", text or "")
+    text = re.sub(r"[（(]\s*西元\s*\d{4}\s*年?\s*[）)]", "", text)
     lines = [ln.rstrip() for ln in text.splitlines()]
     out: list[str] = []
     for ln in lines:
@@ -180,6 +182,8 @@ def extract_age(section: str | None) -> dict:
     lo, hi, hi_inc, snips, rules = None, None, True, [], []
     for pat, kind in _AGE_PATTERNS:
         for m in re.finditer(pat, section):
+            if re.search(r"(?:如|例如|通常|一般|約)\s*$", section[max(0, m.start() - 6):m.start()]):
+                continue  # 「通常有年齡限制（如30歲以下）」只是舉例，不當條件
             a = int(m.group(1))
             if kind in ("range", "range_lt"):
                 b = int(m.group(2))
@@ -251,7 +255,7 @@ def extract_channel(text: str | None) -> dict:
 
 # ---------- 截止日 ----------
 _DL_KEY = re.compile(r"報名|申請|收件|送達|截止|受理|提出|繳交|寄達|上傳|送件|函送")
-_DL_NEG = re.compile(r"面試|口試|筆試|公告|放榜|出國|錄取|研習期間|活動期間|核定|啟程|簽訂|契約|撥款|返國|成果|複查|審查結果|入學許可|受獎資格|候選人|說明會|遞補|放棄")
+_DL_NEG = re.compile(r"面試|口試|筆試|公告|放榜|出國|錄取|研習期間|活動期間|核定|啟程|簽訂|契約|撥款|返國|成果|複查|審查結果|補件|補正|入學許可|受獎資格|候選人|說明會|遞補|放棄")
 
 
 def _sentences(text: str):
@@ -268,6 +272,7 @@ def extract_deadline(text: str | None, published: date | None = None) -> dict:
     """
     if not text:
         return {"deadline": None, "opens": None, "parsed": False, "snippet": "", "rule": "none"}
+    text = unicodedata.normalize("NFKC", text)
     cands, opens = [], []
     for s, _ in _sentences(text):
         if not _DL_KEY.search(s) or _DL_NEG.search(s):
