@@ -28,7 +28,7 @@ jobs:
 
       - name: 安裝套件
         run: |
-          pip install -r requirements.txt
+          pip install -r requirements.txt pytest
           python -m playwright install --with-deps chromium
 
       - name: 單元測試
