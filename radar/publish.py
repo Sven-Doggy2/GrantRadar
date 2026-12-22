@@ -24,7 +24,7 @@ def main() -> None:
     site = ROOT / "site"
     with tempfile.TemporaryDirectory() as tmp:
         dst = Path(tmp)
-        for f in ("index.html", "app.js", "style.css", "data.json"):
+        for f in ("index.html", "match.js", "app.js", "style.css", "data.json"):
             shutil.copy(site / f, dst / f)
         shutil.copy(site / "README.space.md", dst / "README.md")
         HfApi(token=token).upload_folder(folder_path=str(dst), repo_id=space, repo_type="space",

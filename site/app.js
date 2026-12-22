@@ -11,7 +11,7 @@ const STATUS = {
   closing: ["即將截止", "st-closing"], open: ["開放中", "st-open"], upcoming: ["尚未開放（預告）", "st-up"],
   rolling: ["依公告", "st-roll"], closed: ["已截止", "st-closed"],
 };
-const TYPE_NAME = { level: "身分年級", age: "年齡", birth: "出生日期", city: "就讀縣市" };
+const { classify, purposeHit, normCity } = window.GrantMatch;
 let DATA = null;
 
 // ---------- 日期 ----------
@@ -26,10 +26,6 @@ function roc(s) {
   const [y, m, d] = s.split("-").map(Number);
   return `${y - 1911}年${m}月${d}日`;
 }
-function addYears(s, n) {
-  const d = dt(s); d.setFullYear(d.getFullYear() + n);
-  return d.toISOString().slice(0, 10);
-}
 
 function statusOf(r, today) {
   if (r.deadline) {
@@ -41,75 +37,7 @@ function statusOf(r, today) {
 }
 const myDeadline = (r) => r.school_deadline || r.deadline || null;
 
-// ---------- 比對 ----------
-// 回傳 "match" | "fail" | "unknown" | "skip"（軟條件不影響分組）
-function evalCond(c, u, r) {
-  if (c.type === "any") {
-    const res = c.items.map((x) => evalCond(x, u, r));
-    if (res.includes("match")) return "match";
-    if (res.includes("unknown")) return "unknown";
-    return "fail";
-  }
-  if (!["level", "age", "birth", "city"].includes(c.type)) return "skip";
-  if (!c.parsed) return c.hard ? "unknown" : "skip";
-  if (c.value === null || c.value === undefined) return "match"; // 讀得出來，而且沒有限制
-  if (c.type === "level") {
-    if (c.value.includes(u.level)) return "match";
-    return (c.maybe_values || []).includes(u.level) ? "unknown" : "fail";
-  }
-  if (c.type === "city") {
-    if (!u.city) return "unknown";
-    return c.value.includes(u.city) ? "match" : "fail";
-  }
-  if (c.type === "age") {
-    const ref = r.deadline || u.today;
-    const age = u.birth ? ageAt(u.birth, ref) : u.age;
-    if (age === null || age === undefined || Number.isNaN(age)) return "unknown";
-    const { min, max, max_inclusive } = c.value;
-    if (min !== null && min !== undefined && age < min) return "fail";
-    if (max !== null && max !== undefined && (max_inclusive ? age > max : age >= max)) return "fail";
-    return "match";
-  }
-  if (c.type === "birth") {
-    const { from, to } = c.value;
-    let lo, hi; // 申請者可能的出生日期範圍
-    if (u.birth) { lo = hi = u.birth; }
-    else if (u.age !== null && u.age !== undefined) {
-      hi = addYears(u.today, -u.age);
-      lo = addYears(u.today, -(u.age + 1));
-    } else return "unknown";
-    const okLo = !from || lo >= from, okHi = !to || hi <= to;
-    if (okLo && okHi) return "match";
-    if ((to && lo > to) || (from && hi < from)) return "fail";
-    return "unknown";
-  }
-  return "skip";
-}
-function ageAt(birth, ref) {
-  const b = dt(birth), d = dt(ref);
-  let a = d.getFullYear() - b.getFullYear();
-  if (d.getMonth() < b.getMonth() || (d.getMonth() === b.getMonth() && d.getDate() < b.getDate())) a--;
-  return a;
-}
-
-function classify(r, u) {
-  let ok = 0, unknown = [], fails = [];
-  for (const c of r.conditions) {
-    const res = evalCond(c, u, r);
-    if (res === "skip") continue;
-    const label = c.type === "any" ? "年齡或年級" : TYPE_NAME[c.type];
-    if (res === "match") ok++;
-    else if (res === "unknown") unknown.push(label);
-    else fails.push({ label, c });
-  }
-  const group = fails.length ? "no" : unknown.length ? "maybe" : "yes";
-  return { group, ok, unknown, fails };
-}
-
-function purposeHit(r, sel) {
-  if (!r.purpose || !r.purpose.length) return true; // 目的讀不出來就不排除
-  return r.purpose.some((p) => sel.includes(p));
-}
+// 比對規則在 match.js（GrantMatch）
 
 // ---------- 表單與網址 ----------
 function readForm() {
@@ -117,13 +45,12 @@ function readForm() {
   const ageV = $("#age").value.trim();
   return {
     level: $("#level").value, age: ageV === "" ? null : Number(ageV), birth: $("#birth").value || null,
-    purposes: sel, city: $("#city").value, due: $("#due").value, channel: $("#channel").value, today: todayTaipei(),
+    purposes: sel, city: normCity($("#city").value), due: $("#due").value, channel: $("#channel").value, today: todayTaipei(),
   };
 }
 function validate(u) {
   if (!u.level) return "請選擇身分與年級。";
   if (u.age === null && !u.birth) return "請填年齡或出生日期其中一項。";
-  if (!u.purposes.length) return "請至少選一項想做的事。";
   if (JUNIOR.includes(u.level) && !u.city) return "國中和高中職學生請選就讀學校所在縣市。";
   return "";
 }
@@ -139,7 +66,7 @@ function fromHash() {
   $("#level").value = p.get("level") || "";
   $("#age").value = p.get("age") || "";
   $("#birth").value = p.get("birth") || "";
-  $("#city").value = p.get("city") || "";
+  $("#city").value = normCity(p.get("city") || "");
   $("#due").value = p.get("due") || "";
   $("#channel").value = p.get("channel") || "";
   const ps = (p.get("p") || "").split(",");
@@ -157,7 +84,10 @@ function targetSummary(r) {
     const list = c.type === "any" ? c.items : [c];
     for (const x of list) {
       if (!x.parsed || x.value === null || x.value === undefined) continue;
-      if (x.type === "level") parts.push(x.value.map((v) => L[v]).join("、") + ((x.maybe_values || []).includes("univ") ? "（大學應屆畢業生也可能可以）" : ""));
+      if (x.type === "level") {
+        const mb = (x.maybe_values || []).map((v) => L[v] || v);
+        parts.push(x.value.map((v) => L[v] || v).join("、") + (mb.length ? `（${mb.join("、")}也可能可以）` : ""));
+      }
       if (x.type === "age") {
         const { min, max, max_inclusive } = x.value;
         const has = (v) => v !== null && v !== undefined;
@@ -167,6 +97,7 @@ function targetSummary(r) {
       }
       if (x.type === "birth") parts.push(`${x.value.from ? roc(x.value.from) + "以後" : ""}${x.value.to ? roc(x.value.to) + "以前" : ""}出生`);
       if (x.type === "city") parts.push(`限${x.value.join("、")}學校`);
+      if (x.open) parts.push("（簡章寫「為佳」「優先」或有例外，其他人也可能可以）");
     }
     if (c.type === "any") parts.push("（年齡或年級符合其一即可）");
   }
@@ -174,6 +105,9 @@ function targetSummary(r) {
 }
 
 function card(r, res, u) {
+  const P = DATA.labels.purposes;
+  const kinds = (r.purpose || []).map((p) => P[p] || p).join("、");
+  const other = res && u && !purposeHit(r, u.purposes);
   const st = STATUS[r._status] || STATUS.rolling;
   const cond = (t) => r.conditions.find((c) => c.type === t);
   const lang = cond("language"), eco = cond("economic");
@@ -191,12 +125,13 @@ function card(r, res, u) {
     ? `<div class="warn">要經學校推薦。${r.school_deadline ? `簡章寫學生要在 ${roc(r.school_deadline)} 前向學校申請；` : ""}各校校內截止日通常比官方早，請洽學校承辦老師。</div>` : "";
   const where = [r.country, r.city_abroad].filter(Boolean).join("・");
   return `<article class="card">
-    <div class="head"><span class="st ${st[1]}">${st[0]}</span>${badge}</div>
+    <div class="head"><span class="st ${st[1]}">${st[0]}</span>${badge}${other ? `<span class="fit other">不在你勾的類型</span>` : ""}</div>
     <h3>${esc(r.title)}</h3>
     <p class="org">${esc(r.organizer)}</p>
     <dl>
       <dt>截止日</dt><dd>${esc(dl)}${r.deadline_note ? `<br><small>${esc(r.deadline_note)}</small>` : ""}</dd>
       <dt>對象</dt><dd>${esc(targetSummary(r))}</dd>
+      ${kinds ? `<dt>類型</dt><dd>${esc(kinds)}<small>（程式依標題自動判斷，可能不準）</small></dd>` : ""}
       ${where || r.period ? `<dt>期間與地點</dt><dd>${esc([r.period, where].filter(Boolean).join("；"))}</dd>` : ""}
       ${r.quota ? `<dt>名額</dt><dd>${esc(r.quota)}</dd>` : ""}
       ${r.summary ? `<dt>內容</dt><dd>${esc(r.summary)}</dd>` : ""}
@@ -221,23 +156,29 @@ function render(u) {
     return;
   }
   const live = DATA.rounds.filter((r) => (r._status = statusOf(r, today)) !== "closed");
-  const shown = live.filter((r) => purposeHit(r, u.purposes))
+  // 「想做什麼」只用來排序：你勾的類型排前面，其他類型排後面，不隱藏
+  const shown = live
     .filter((r) => !u.channel || !r.channel || r.channel === u.channel)
     .filter((r) => {
       if (!u.due) return true;
       const d = myDeadline(r);
       return !d || daysBetween(today, d) <= Number(u.due); // 沒有截止日的不排除
     });
-  shown.sort((a, b) => (myDeadline(a) || "9999") < (myDeadline(b) || "9999") ? -1 : 1);
+  shown.sort((a, b) => {
+    const pa = purposeHit(a, u.purposes) ? 0 : 1, pb = purposeHit(b, u.purposes) ? 0 : 1;
+    if (pa !== pb) return pa - pb;
+    return (myDeadline(a) || "9999") < (myDeadline(b) || "9999") ? -1 : 1;
+  });
   const groups = { yes: [], maybe: [], no: [] };
   for (const r of shown) { const res = classify(r, u); groups[res.group].push(card(r, res, u)); }
   const total = groups.yes.length + groups.maybe.length;
-  let html = `<p class="count">找到 <b>${groups.yes.length}</b> 項符合、<b>${groups.maybe.length}</b> 項可能符合（共 ${live.length} 項開放中或預告的補助）。</p>`;
+  const otherN = shown.filter((r) => !purposeHit(r, u.purposes)).length;
+  let html = `<p class="count">找到 <b>${groups.yes.length}</b> 項符合、<b>${groups.maybe.length}</b> 項可能符合（共 ${live.length} 項開放中或預告的補助）。${otherN && u.purposes.length ? `其中 ${otherN} 項不在你勾的類型，排在各組後面；類型是程式自動判斷的，可能不準，所以仍然列出。` : ""}</p>`;
   html += `<h2 class="g yes">符合</h2>` + (groups.yes.join("") || `<p class="empty">目前沒有全部條件都讀得出來而且符合的補助。</p>`);
   html += `<h2 class="g maybe">可能符合</h2>` + (groups.maybe.join("") || `<p class="empty">沒有。</p>`);
   html += `<details class="nofit"><summary>不符合（${groups.no.length}）</summary>${groups.no.join("")}</details>`;
   if (!total) {
-    html += `<div class="panel tips"><p>結果是零。可以試試：多勾幾項「想做什麼」、把截止日改成不限，或到「歷史」看看去年的時程，提早準備。</p>
+    html += `<div class="panel tips"><p>結果是零。可以試試：把截止日或申請管道改成不限，或到「歷史」看看去年的時程，提早準備。</p>
       <p>常年開放的入口：<a href="${FALLBACK_LINK}" target="_blank" rel="noopener noreferrer">教育部公費留學與各項獎學金專區</a></p></div>`;
   }
   $("#results").innerHTML = html;

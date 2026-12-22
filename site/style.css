@@ -41,7 +41,7 @@ button, .btns a { font-size:1rem; border-radius:8px; padding:9px 16px; cursor:po
 .st { font-size:.8rem; padding:2px 8px; border-radius:999px; background:#eee; }
 .st-open { background:#dafbe1; color:#116329; } .st-closing { background:#ffebe9; color:#a40e26; font-weight:700; }
 .st-up { background:#ddf4ff; color:#0550ae; } .st-roll { background:#fff8c5; color:#7d4e00; } .st-closed { background:#eaeef2; color:#57606a; }
-.fit { font-size:.85rem; } .fit.yes { color:var(--yes); font-weight:700; } .fit.maybe { color:var(--maybe); } .fit.no { color:var(--no); }
+.fit { font-size:.85rem; } .fit.yes { color:var(--yes); font-weight:700; } .fit.maybe { color:var(--maybe); } .fit.no { color:var(--no); } .fit.other { color:var(--muted, #666); border:1px solid currentColor; border-radius:4px; padding:0 .3em; }
 dl { display:grid; grid-template-columns: 6.5em 1fr; gap:4px 10px; margin:8px 0; font-size:.95rem; }
 dt { color:var(--muted); } dd { margin:0; }
 .warn { background:#fff8c5; border-radius:8px; padding:8px 10px; font-size:.9rem; margin:8px 0; }

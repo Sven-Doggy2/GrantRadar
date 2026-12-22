@@ -30,8 +30,11 @@
           <optgroup label="高中職">
             <option value="sh1">高中職一年級</option><option value="sh2">高中職二年級</option><option value="sh3">高中職三年級</option>
           </optgroup>
+          <optgroup label="五專">
+            <option value="vc13">五專一至三年級</option><option value="vc45">五專四、五年級</option>
+          </optgroup>
           <optgroup label="大學以上">
-            <option value="univ">大學生</option><option value="master">碩士生</option><option value="phd">博士生</option>
+            <option value="univ">大學生</option><option value="univ4">大學應屆畢業生（今年畢業）</option><option value="master">碩士生</option><option value="phd">博士生</option>
             <option value="postdoc">博士後</option><option value="grad">已畢業青年</option>
           </optgroup>
         </select>
@@ -48,7 +51,8 @@
       </div>
 
       <fieldset class="row">
-        <legend>你想做什麼？ <span class="req">至少選一項</span></legend>
+        <legend>你想做什麼？ <span class="req">選填</span></legend>
+        <p class="hint">勾選的類型會排在前面，其他類型仍會列出（類型是程式自動判斷的，可能不準）。</p>
         <div id="purposes" class="chips"></div>
       </fieldset>
 
@@ -100,7 +104,8 @@
     <ul>
       <li><b>符合：</b>簡章裡我們讀得出來的條件，你全部符合。</li>
       <li><b>可能符合：</b>你符合讀得出來的條件，但有些條件我們讀不出來，標成「請看簡章」。我們不會因為讀不出來就把補助藏起來。</li>
-      <li><b>不符合：</b>至少有一項讀得出來的必要條件不符合，展開可以看到是哪一項。明年升年級後也許就能申請。</li>
+      <li>簡章寫「為佳」「優先」「亦可」或有例外、只填年齡而剛好在年齡邊界、身分選項跟簡章用語對不上時，一律算「可能符合」，不會判成不符合。</li>
+      <li><b>不符合：</b>至少有一項讀得很確定的必要條件不符合，展開可以看到是哪一項。明年升年級後也許就能申請。</li>
       <li><b>經學校推薦</b>的補助，學校內部的截止日通常比官方早，請先問學校承辦老師。</li>
     </ul>
   </section>
@@ -114,6 +119,7 @@
     <p class="sign">半杯小九製作<span id="sister"></span></p>
   </div>
 </footer>
+<script src="match.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

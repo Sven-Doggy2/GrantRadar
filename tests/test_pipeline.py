@@ -140,3 +140,10 @@ def test_compilation_pdf_conditions_are_unparsed(tmpdata):
     pl = next(r for r in rounds.values() if "波蘭" in r["title"])
     assert pl["deadline"] is None
     assert all(not c["parsed"] for c in pl["conditions"] if c["type"] in ("level", "age"))
+
+
+def test_city_values_normalized_in_conditions():
+    item = {"source": "x", "title": "t", "url": "https://a", "fixed_conditions": [
+        {"type": "city", "op": "in", "value": ["台中市"], "hard": True, "snippet": "", "parsed": True, "rule": "f"}]}
+    out = pipeline.build_conditions(item, None)
+    assert next(c for c in out if c["type"] == "city")["value"] == ["臺中市"]

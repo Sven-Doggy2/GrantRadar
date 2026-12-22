@@ -21,7 +21,8 @@ CITIES = [
 LEVELS = {
     "jh7": "國中七年級", "jh8": "國中八年級", "jh9": "國中九年級",
     "sh1": "高中職一年級", "sh2": "高中職二年級", "sh3": "高中職三年級",
-    "univ": "大學生", "master": "碩士生", "phd": "博士生", "postdoc": "博士後",
+    "vc13": "五專一至三年級", "vc45": "五專四、五年級",
+    "univ": "大學生", "univ4": "大學應屆畢業生", "master": "碩士生", "phd": "博士生", "postdoc": "博士後",
     "grad": "已畢業青年",
 }
 JH = ["jh7", "jh8", "jh9"]
@@ -46,6 +47,35 @@ def _cond(ctype, op, value, hard, snippet, parsed, rule):
         "type": ctype, "op": op, "value": value, "hard": hard,
         "snippet": (snippet or "").strip()[:160], "parsed": parsed, "rule": rule,
     }
+
+
+# 「為佳／優先」只是偏好；「亦可」是另外允許；「不在此限」表示有例外。
+# 這些字出現時，條件不能當成很確定的硬限制。
+_PREFER = re.compile(r"為佳|尤佳|較佳|為優先|優先(?:錄取|考量|推薦|選送)?")
+_EXCEPT = re.compile(r"不在此限|不受此限|得不受|得放寬|酌予放寬")
+
+
+def normalize_city(name: str | None) -> str | None:
+    """「台」統一成「臺」，跟選單一致。"""
+    return name.replace("台", "臺") if name else name
+
+
+def _clauses(text: str):
+    """切成子句（以，。；換行），回傳 (子句, 起點)。"""
+    for m in re.finditer(r"[^，,。；;\n]+", text):
+        yield m.group(0), m.start()
+
+
+def _sentence_of(text: str, pos: int) -> str:
+    a = max(text.rfind(ch, 0, pos) for ch in "。；\n") + 1
+    ends = [i for i in (text.find(ch, pos) for ch in "。；\n") if i != -1]
+    return text[a:min(ends) if ends else len(text)]
+
+
+def _clause_of(text: str, pos: int) -> str:
+    a = max(text.rfind(ch, 0, pos) for ch in "，,。；;\n") + 1
+    ends = [i for i in (text.find(ch, pos) for ch in "，,。；;\n") if i != -1]
+    return text[a:min(ends) if ends else len(text)]
 
 
 def unparsed(ctype: str, note: str = "") -> dict:
@@ -119,48 +149,82 @@ def _snip(text: str, m: re.Match, pad: int = 25) -> str:
 
 
 # ---------- 年級／身分 ----------
-_LEVEL_RULES: list[tuple[str, list[str], str]] = [
-    (r"國中九年級|國九|九年級", ["jh9"], "jh9"),
-    (r"國民中學|國中(?:生|學生|在學)", JH, "jh_any"),
-    (r"高(?:中|級中等學校)[職]?(?:學校)?[一1](?:、|及|至|-|~|－)?[二2](?:年級)|高一、高二|一、二年級", ["sh1", "sh2"], "sh12"),
-    (r"高(?:中|級中等學校)[職]?(?:學校)?[一1]年級", ["sh1"], "sh1"),
-    (r"高(?:中|級中等學校)[職]?(?:學校)?[二2]年級", ["sh2"], "sh2"),
-    (r"高中(?:職)?生|高級中等學校(?:在學)?學生|高中職(?:在學)?學生", SH, "sh_any"),
-    (r"大學部|學士班|大學生|大專(?:校院)?(?:在學)?學生|大學(?:在學)?學生", ["univ"], "univ"),
-    (r"碩士班|碩士生|碩士(?:在學)?學生", ["master"], "master"),
-    (r"博士班|博士生|博士(?:在學)?學生|博士候選人", ["phd"], "phd"),
-    (r"博士後", ["postdoc"], "postdoc"),
+# (規則, 對應年級, 規則名稱, 可能也符合的年級)
+_LEVEL_RULES: list[tuple[str, list[str], str, list[str]]] = [
+    (r"國中九年級|國九|九年級", ["jh9"], "jh9", []),
+    (r"國民中學|國中(?:生|學生|在學)", JH, "jh_any", []),
+    (r"高(?:中|級中等學校)[職]?(?:學校)?[一1](?:、|及|至|-|~|－)?[二2](?:年級)|高一、高二|(?<!大學)(?<!五專)一、二年級", ["sh1", "sh2"], "sh12", []),
+    (r"高(?:中|級中等學校)[職]?(?:學校)?[一1]年級", ["sh1"], "sh1", []),
+    (r"高(?:中|級中等學校)[職]?(?:學校)?[二2]年級", ["sh2"], "sh2", []),
+    (r"高中(?:職)?生|高級中等學校(?:在學)?學生|高中職(?:在學)?學生", SH, "sh_any", []),
+    (r"五專(?:前三年|[一二三1-3][^，。；]{0,6}年級)", ["vc13"], "vc13", []),
+    (r"五專(?:後二年|[四五45][^，。；]{0,6}年級)", ["vc45"], "vc45", []),
+    (r"五專(?!前三年|後二年|[一二三四五1-5])", ["vc13", "vc45"], "vc_any", []),
+    (r"大學部|學士班|大學生|大學(?:在學)?學生|大學(?:部)?[一二三四1-4][^，。；]{0,8}年級", ["univ"], "univ", []),
+    # 「大專校院在學生」通常也包含研究生，研究生列為可能符合
+    (r"大專(?:校院)?(?:在學)?(?:學生|生)", ["univ", "vc45"], "college_student", ["master", "phd"]),
+    (r"(?:大學)?應屆畢業(?:之)?(?:大學)?生", ["univ4"], "graduating", []),
+    (r"碩士班|碩士生|碩士(?:在學)?學生", ["master"], "master", []),
+    (r"博士班|博士生|博士(?:在學)?學生|博士候選人", ["phd"], "phd", []),
+    (r"博士後", ["postdoc"], "postdoc", []),
     # 「具學士以上學位」= 已大學畢業
     (r"(?:具|取得|已獲|獲有)(?:國內外)?(?:大學|學士)(?:以上)?學位|學士(?:以上)?學位|大學(?:以上)?畢業",
-     ["grad", "master", "phd", "postdoc"], "bachelor_holder"),
-    (r"(?:具|取得|獲有)碩士(?:以上)?學位", ["grad", "phd", "postdoc"], "master_holder"),
+     ["grad", "master", "phd", "postdoc"], "bachelor_holder", []),
+    (r"(?:具|取得|獲有)碩士(?:以上)?學位", ["grad", "phd", "postdoc"], "master_holder", []),
 ]
+_FUTURE = re.compile(r"即將|預計|將於")
 
 
 def extract_level(section: str | None, full_text: str = "") -> dict:
     if not section:
         return unparsed("level", "簡章未找到申請資格段落")
-    found: list[str] = []
-    snips, rules = [], []
-    for pat, codes, rule in _LEVEL_RULES:
-        m = re.search(pat, section)
-        if m:
-            for c in codes:
-                if c not in found:
-                    found.append(c)
-            snips.append(_snip(section, m))
-            rules.append(rule)
+    hard: list[str] = []     # 簡章要求或明說可以的身分
+    prefer: list[str] = []   # 只出現在「為佳／優先」子句的身分
+    maybe: list[str] = []
+    snips, rules, opened = [], [], False
+
+    def add(lst, codes):
+        for c in codes:
+            if c not in lst:
+                lst.append(c)
+
+    for clause, off in _clauses(section):
+        is_pref = bool(_PREFER.search(clause))
+        for pat, codes, rule, mb in _LEVEL_RULES:
+            m = re.search(pat, clause)
+            if not m:
+                continue
+            if rule in ("bachelor_holder", "master_holder") and _FUTURE.search(clause[:m.start()]):
+                # 「即將於 113 年取得學士學位」是應屆畢業的大學生，不是已畢業
+                codes, rule = ["univ4", "univ"], "graduating_senior"
+            add(prefer if is_pref else hard, codes)
+            add(maybe, mb)
+            snips.append(clause.strip())
+            rules.append(rule + ("(偏好)" if is_pref else ""))
+            if _EXCEPT.search(_sentence_of(section, off + m.start())):
+                opened = True
     # 「九年級」與泛指國中同時出現時，以較精確者為準
     if "jh9" in rules and "jh_any" in rules:
-        found = [c for c in found if c not in ("jh7", "jh8")]
-    if not found:
+        hard = [c for c in hard if c not in ("jh7", "jh8")]
+    if not hard and not prefer:
         return unparsed("level", section[:120])
-    # 只寫「具學士學位」但簡章其他地方允許應屆畢業生 → 大學生也列入（寧可多列）
+    if hard:
+        found = hard
+        add(maybe, [c for c in prefer if c not in hard])
+    else:
+        # 只寫了「以○○為佳／優先」：列出的身分符合，其他身分也可能可以
+        found, opened = prefer, True
     c = _cond("level", "in", found, True, " / ".join(snips[:3]), True, "+".join(rules))
+    # 只寫「具學士學位」但簡章其他地方允許應屆畢業生 → 應屆畢業生列入、一般大學生列為可能符合
     if "bachelor_holder" in rules and "univ" not in found and re.search(r"應屆畢業", full_text or section):
-        # 只有應屆畢業的大學生可以，前端顯示為「可能符合」並請看簡章
-        c["maybe_values"] = ["univ"]
+        add(found, ["univ4"])
+        add(maybe, ["univ"])
         c["rule"] += "+graduating_senior"
+    maybe = [x for x in maybe if x not in found]
+    if maybe:
+        c["maybe_values"] = maybe
+    if opened:
+        c["open"] = True  # 列出的不是唯一可以的身分：沒列到的人判「可能符合」，不判不符合
     return c
 
 
@@ -180,10 +244,17 @@ def extract_age(section: str | None) -> dict:
     if not section:
         return unparsed("age", "簡章未找到申請資格段落")
     lo, hi, hi_inc, snips, rules = None, None, True, [], []
+    pref_snips, opened = [], False
     for pat, kind in _AGE_PATTERNS:
         for m in re.finditer(pat, section):
             if re.search(r"(?:如|例如|通常|一般|約)\s*$", section[max(0, m.start() - 6):m.start()]):
                 continue  # 「通常有年齡限制（如30歲以下）」只是舉例，不當條件
+            sent = _sentence_of(section, m.start())
+            if _PREFER.search(_clause_of(section, m.start())):
+                pref_snips.append(_snip(section, m, 15))
+                continue  # 「以 35 歲以下為佳」不是硬限制
+            if _EXCEPT.search(sent):
+                opened = True
             a = int(m.group(1))
             if kind in ("range", "range_lt"):
                 b = int(m.group(2))
@@ -205,33 +276,46 @@ def extract_age(section: str | None) -> dict:
         if hi is not None and lo is not None:
             break
     if lo is None and hi is None:
+        if pref_snips:  # 只有「為佳」的年齡：讀得到但不是硬限制，請看簡章
+            return _cond("age", None, None, False, " / ".join(pref_snips[:2]), False, "age_preference")
         # 沒寫年齡不代表有問題，也不代表沒限制
         return _cond("age", None, None, False, "簡章資格段未寫年齡限制", True, "no_age_limit")
     if lo is not None and hi is not None and lo > hi:
         return unparsed("age", " / ".join(snips))
-    return _cond("age", "range", {"min": lo, "max": hi, "max_inclusive": hi_inc}, True,
-                 " / ".join(snips[:2]), True, "+".join(rules))
+    c = _cond("age", "range", {"min": lo, "max": hi, "max_inclusive": hi_inc}, True,
+              " / ".join(snips[:2]), True, "+".join(rules))
+    if opened:
+        c["open"] = True
+    return c
 
 
 # ---------- 縣市 ----------
 def extract_city(section: str | None, default_city: str | None = None) -> dict:
+    default_city = normalize_city(default_city)
     if section:
+        section = normalize_city(section)  # 簡章常寫「台北市」，統一成「臺北市」再比
         hits = []
         for c in CITIES:
-            alt = c.replace("臺", "台")
-            m = re.search(rf"(?:{c}|{alt})(?:政府)?(?:所屬|轄屬|轄內|公私立|市立|縣立|立案)?[^，。；\n]{{0,12}}學校", section)
+            m = re.search(rf"{c}(?:政府)?(?:所屬|轄屬|轄內|公私立|市立|縣立|立案)?[^，。；\n]{{0,12}}學校", section)
             if m:
-                hits.append((c, _snip(section, m)))
+                hits.append((c, m))
         # 「設籍」也算
         for c in CITIES:
-            m = re.search(rf"設籍(?:於)?(?:{c}|{c.replace('臺', '台')})", section)
+            m = re.search(rf"設籍(?:於)?{c}", section)
             if m and c not in [h[0] for h in hits]:
-                hits.append((c, _snip(section, m)))
+                hits.append((c, m))
         if hits:
-            return _cond("city", "in", [h[0] for h in hits], True, hits[0][1], True, "city_school")
+            c = _cond("city", "in", [h[0] for h in hits], True, _snip(section, hits[0][1]), True, "city_school")
+            if any(_PREFER.search(_clause_of(section, m.start())) or _EXCEPT.search(_sentence_of(section, m.start()))
+                   for _, m in hits):
+                c["open"] = True  # 「本市學生優先」「外縣市不在此限」：外縣市的人也可能可以
+            return c
         m = re.search(r"本[市縣][^，。；\n]{0,20}(?:學校|學籍|國民中學|高級中等)", section)
         if m and default_city:
-            return _cond("city", "in", [default_city], True, _snip(section, m), True, "this_city")
+            c = _cond("city", "in", [default_city], True, _snip(section, m), True, "this_city")
+            if _PREFER.search(_clause_of(section, m.start())) or _EXCEPT.search(_sentence_of(section, m.start())):
+                c["open"] = True
+            return c
     if default_city:
         return _cond("city", "in", [default_city], True,
                      f"{default_city}政府教育局辦理之計畫（依來源判定）", True, "source_default")

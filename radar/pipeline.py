@@ -130,6 +130,11 @@ def build_conditions(item: dict, ex: dict | None) -> list[dict]:
                     out.append(extract.unparsed(t, "各國彙整資料，請看簡章" if item.get("compilation") else "簡章內容無法讀取"))
     if item.get("channel") and not any(c["type"] == "channel" for c in out):
         out.append(extract._cond("channel", "eq", item["channel"], False, "", True, "source_fixed"))
+    # 縣市名稱「台」統一成「臺」，跟網頁選單一致
+    for c in out:
+        for x in (c["items"] if c["type"] == "any" else [c]):
+            if x["type"] == "city" and isinstance(x.get("value"), list):
+                x["value"] = [extract.normalize_city(v) for v in x["value"]]
     return out
 
 

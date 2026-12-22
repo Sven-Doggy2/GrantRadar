@@ -35,7 +35,7 @@ def test_moe_poland_real_text():
     r = extract.extract_all(t, date(2026, 1, 23))
     c = conds(r)
     # 具學士學位；簡章允許應屆畢業生 → 大學生也要列入
-    assert set(c["level"]["value"]) >= {"grad", "master"}
+    assert set(c["level"]["value"]) >= {"grad", "master", "univ4"}
     assert c["level"]["maybe_values"] == ["univ"]
     assert c["city"]["value"] is None
     assert c["channel"]["value"] == "school"
@@ -78,3 +78,53 @@ def test_compatibility_ideographs():
 def test_age_example_is_not_a_condition():
     a = extract.extract_age("申請資格：碩博士生，通常有年齡限制（如30歲以下）。")
     assert a["value"] is None
+
+
+# ---------- 不誤篩：「為佳／亦可／不在此限」與身分、縣市 ----------
+CZECH = (
+    "七、申請資格\n(一) 具中華民國國籍。\n"
+    "(三) 須為我國大專校院在學生,即將於 115 年取得學士學位或同等學歷者為佳,現為大學二年級及三年級生亦可提出申請。\n"
+    "(四) 經就讀學校向本部推薦,未經推薦程序之個別申請案,不予受理。\n八、甄選方式"
+)
+
+
+def test_prefer_and_also_are_not_hard_limits():
+    # 捷克短期進修：「即將取得學士為佳，大二、大三亦可」→ 大學生要列入，不能只剩學士以上
+    c = extract.extract_level(extract.eligibility_section(CZECH), CZECH)
+    assert "univ" in c["value"]
+    assert "grad" not in c["value"]  # 「即將取得」不是已畢業
+    assert "master" in c["maybe_values"]  # 大專校院在學生通常也含研究生
+
+
+def test_preference_only_level_is_open():
+    c = extract.extract_level("申請資格：以大學生為佳。")
+    assert c["value"] == ["univ"] and c["open"] is True
+
+
+def test_exception_clause_opens_level():
+    c = extract.extract_level("申請資格：須為高中職學生，但經學校推薦者不在此限。")
+    assert c["open"] is True
+
+
+def test_age_preference_is_not_hard():
+    a = extract.extract_age("申請資格：大學生，以 30 歲以下為佳。")
+    assert a["parsed"] is False and a["hard"] is False
+    # 同一句其他子句有「優先」不影響年齡
+    a = extract.extract_age("申請資格：年滿18歲至30歲之青年，低收入戶優先錄取。")
+    assert a["value"] == {"min": 18, "max": 30, "max_inclusive": True} and not a.get("open")
+
+
+def test_vocational_and_graduating_levels():
+    assert extract.extract_level("申請資格：五專前三年學生")["value"] == ["vc13"]
+    assert extract.extract_level("申請資格：五專四、五年級學生")["value"] == ["vc45"]
+    assert extract.extract_level("申請資格：五專學生")["value"] == ["vc13", "vc45"]
+    assert "univ4" in extract.extract_level("申請資格：大學應屆畢業生")["value"]
+    assert {"vc13", "vc45", "univ4"} <= set(extract.LEVELS)
+
+
+def test_city_tai_variant_normalized():
+    c = extract.extract_city("申請資格：台北市公私立高中職學校在學學生")
+    assert c["value"] == ["臺北市"]
+    assert extract.extract_city(None, "台南市")["value"] == ["臺南市"]
+    c = extract.extract_city("申請資格：臺北市公私立學校學生優先，其他縣市學生亦可申請")
+    assert c["open"] is True
