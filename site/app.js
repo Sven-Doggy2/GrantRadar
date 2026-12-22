@@ -216,6 +216,10 @@ function card(r, res, u) {
 
 function render(u) {
   const today = u.today;
+  if (!DATA.rounds.length) {
+    $("#results").innerHTML = `<p class="empty">資料準備中：每天早上 6 點自動抓取，第一次抓取完成後就會有結果。</p>`;
+    return;
+  }
   const live = DATA.rounds.filter((r) => (r._status = statusOf(r, today)) !== "closed");
   const shown = live.filter((r) => purposeHit(r, u.purposes))
     .filter((r) => !u.channel || !r.channel || r.channel === u.channel)
