@@ -34,6 +34,7 @@ GROUPS = {
         "conditions": lambda: [
             _cond("age", "range", {"min": 18, "max": 30, "max_inclusive": True}, True,
                   "海外翱翔組18-30歲", True, "yda_group_1830"),
+            _cond("level", "in", None, True, "這一組只看年齡，不限身分", True, "yda_group_1830"),
         ],
     },
 }
