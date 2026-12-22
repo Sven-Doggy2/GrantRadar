@@ -199,10 +199,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -656,10 +656,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -829,10 +829,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -967,10 +967,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -1499,10 +1499,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -1860,10 +1860,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -1940,10 +1940,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2020,10 +2020,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2101,10 +2101,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2182,10 +2182,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2262,10 +2262,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2342,10 +2342,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2478,10 +2478,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2615,10 +2615,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2696,10 +2696,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2776,10 +2776,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -2950,10 +2950,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -3031,10 +3031,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -3112,10 +3112,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -3192,10 +3192,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -3272,10 +3272,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -3353,10 +3353,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -3433,10 +3433,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -3607,10 +3607,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -3787,10 +3787,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -4146,10 +4146,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -4227,10 +4227,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -4307,10 +4307,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -4387,10 +4387,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -4467,10 +4467,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -4743,10 +4743,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -4916,10 +4916,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -4997,10 +4997,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -5226,10 +5226,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -5307,10 +5307,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -5387,10 +5387,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -5468,10 +5468,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -5548,10 +5548,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -5714,10 +5714,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -5998,10 +5998,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -6355,10 +6355,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -6492,10 +6492,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -6573,10 +6573,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -6653,10 +6653,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -6875,10 +6875,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -6955,10 +6955,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7035,10 +7035,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7116,10 +7116,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7252,10 +7252,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7333,10 +7333,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7413,10 +7413,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7494,10 +7494,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7667,10 +7667,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7747,10 +7747,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7828,10 +7828,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7909,10 +7909,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -7989,10 +7989,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -8164,10 +8164,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -8320,10 +8320,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -8493,10 +8493,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -8633,10 +8633,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -8713,10 +8713,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -9061,10 +9061,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -9235,10 +9235,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -9512,10 +9512,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -9686,10 +9686,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -9767,10 +9767,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -9847,10 +9847,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -9928,10 +9928,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -10008,10 +10008,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -10089,10 +10089,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -10529,10 +10529,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -10609,10 +10609,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -10747,10 +10747,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -10929,10 +10929,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11009,10 +11009,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11090,10 +11090,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11170,10 +11170,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11251,10 +11251,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11331,10 +11331,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11411,10 +11411,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11586,10 +11586,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11667,10 +11667,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11747,10 +11747,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11827,10 +11827,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11908,10 +11908,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -11988,10 +11988,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -12069,10 +12069,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -12149,10 +12149,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -12323,10 +12323,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -12459,10 +12459,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -12540,10 +12540,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -12677,10 +12677,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -12859,10 +12859,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -13010,10 +13010,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -13090,10 +13090,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -13417,10 +13417,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -13591,10 +13591,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -13765,10 +13765,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -13845,10 +13845,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -13925,10 +13925,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -14154,10 +14154,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -14235,10 +14235,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -14385,10 +14385,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -14466,10 +14466,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -14640,10 +14640,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -14925,10 +14925,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -15005,10 +15005,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -15141,10 +15141,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -15222,10 +15222,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
@@ -15302,10 +15302,10 @@
    },
    {
     "hard": true,
-    "op": null,
-    "parsed": false,
-    "rule": "none",
-    "snippet": "簡章內容無法讀取",
+    "op": "in",
+    "parsed": true,
+    "rule": "yda_group_1830",
+    "snippet": "這一組只看年齡，不限身分",
     "type": "level",
     "value": null
    },
