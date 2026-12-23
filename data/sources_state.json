@@ -1,7 +1,7 @@
 {
  "astar_singa": {
-  "fail_streak": 1,
-  "last_error": "astar_singa: 抓取失敗 https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa: HTTP 404",
+  "fail_streak": 2,
+  "last_error": "astar_singa: 抓取失敗 https://www.a-star.edu.sg/Scholarships/For-Graduate-Studies/Singapore-International-Graduate-Award-SINGA: HTTP 202",
   "last_error_at": "2026-12-23"
  },
  "australia_rtp": {
@@ -81,7 +81,7 @@
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 1
  },
  "france_eiffel": {
@@ -91,12 +91,12 @@
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 1
  },
  "fulbright_ddr": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 0,
   "items": 1,
   "last_error": "fulbright_ddr: 抓取失敗 https://www.fulbright.org.tw/doctoral-dissertation-fulbright-research-grants/: HTTPSConnectionPool(host='www.fulbright.org.tw', port=443): Max retries exceeded with url: /doctoral-dissertation-fulbright-research-grants/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fulbright.org.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
   "last_error_at": "2026-12-23",
@@ -106,7 +106,7 @@
  },
  "fulbright_gsa": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 0,
   "items": 1,
   "last_error": "fulbright_gsa: 抓取失敗 https://www.fulbright.org.tw/graduate-study-grants/: HTTPSConnectionPool(host='www.fulbright.org.tw', port=443): Max retries exceeded with url: /graduate-study-grants/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fulbright.org.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
   "last_error_at": "2026-12-23",
@@ -116,7 +116,7 @@
  },
  "fulbright_rice": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 0,
   "items": 1,
   "last_error": "fulbright_rice: 抓取失敗 https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/: HTTPSConnectionPool(host='www.fulbright.org.tw', port=443): Max retries exceeded with url: /graduate-study-award-doctoral-programs-at-rice-university/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fulbright.org.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
   "last_error_at": "2026-12-23",
@@ -166,10 +166,10 @@
  },
  "moe_eu": {
   "changed": 0,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "items": 8,
-  "last_error": null,
-  "last_error_at": null,
+  "last_error": "moe_eu: 抓取失敗 https://depart.moe.edu.tw/ed2500/News.aspx?n=2DA7BE834C6A36C0&sms=46DA3F83A5E330C9: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 5,
   "raw_count": 20
@@ -186,20 +186,20 @@
  },
  "moe_gov_exam": {
   "changed": 0,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "items": 7,
-  "last_error": null,
-  "last_error_at": null,
+  "last_error": "moe_gov_exam: 抓取失敗 https://depart.moe.edu.tw/ed2500/News.aspx?n=29F7AD884910857E&sms=8DA11FD1DE495B19: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 3,
   "raw_count": 20
  },
  "moe_overseas_america": {
   "changed": 0,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "items": 9,
-  "last_error": null,
-  "last_error_at": null,
+  "last_error": "moe_overseas_america: 抓取失敗 https://depart.moe.edu.tw/ed2500/News2.aspx?n=3A77318D7FD67DC3&sms=ECD14219E1AC448C: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 9
@@ -226,10 +226,10 @@
  },
  "moe_overseas_oceania": {
   "changed": 0,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "items": 1,
-  "last_error": null,
-  "last_error_at": null,
+  "last_error": "moe_overseas_oceania: 抓取失敗 https://depart.moe.edu.tw/ed2500/News2.aspx?n=8C9D02E91BB008EB&sms=74A4703F315F8B53: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 1
@@ -246,10 +246,10 @@
  },
  "moe_top100": {
   "changed": 0,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "items": 4,
-  "last_error": null,
-  "last_error_at": null,
+  "last_error": "moe_top100: 抓取失敗 https://depart.moe.edu.tw/ed2500/News.aspx?n=92DC002FDE1CC633&sms=CF7FFA69EB91FF61: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 1,
   "raw_count": 20
@@ -261,7 +261,7 @@
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 2,
+  "new": 0,
   "raw_count": 42
  },
  "mofa_youth_ambassador": {
@@ -281,7 +281,7 @@
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 1
  },
  "nstc_sci_calls": {
@@ -321,7 +321,7 @@
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 1
  },
  "taipei_doe": {
@@ -361,7 +361,7 @@
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 1
  },
  "tycg_youth_intl_grant": {
