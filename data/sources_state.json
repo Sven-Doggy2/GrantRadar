@@ -1,19 +1,46 @@
 {
+ "moe_eu": {
+  "changed": 0,
+  "items": 8,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 8,
+  "raw_count": 20
+ },
  "moe_foreign_gov": {
   "changed": 0,
   "items": 23,
   "last_error": null,
   "last_error_at": null,
-  "last_success": "2026-12-22",
+  "last_success": "2026-12-23",
   "new": 10,
   "raw_count": 23
+ },
+ "moe_gov_exam": {
+  "changed": 0,
+  "items": 7,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 7,
+  "raw_count": 20
+ },
+ "moe_overseas_america": {
+  "changed": 0,
+  "items": 9,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 9,
+  "raw_count": 9
  },
  "moe_overseas_asia": {
   "changed": 0,
   "items": 10,
   "last_error": null,
   "last_error_at": null,
-  "last_success": "2026-12-22",
+  "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 10
  },
@@ -22,25 +49,43 @@
   "items": 8,
   "last_error": null,
   "last_error_at": null,
-  "last_success": "2026-12-22",
+  "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 8
+ },
+ "moe_overseas_oceania": {
+  "changed": 0,
+  "items": 1,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 1
  },
  "moe_scholarship": {
   "changed": 0,
   "items": 2,
   "last_error": null,
   "last_error_at": null,
-  "last_success": "2026-12-22",
+  "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 4
+ },
+ "moe_top100": {
+  "changed": 0,
+  "items": 4,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 4,
+  "raw_count": 20
  },
  "ntpc_doe": {
   "changed": 0,
   "items": 1,
   "last_error": null,
   "last_error_at": null,
-  "last_success": "2026-12-22",
+  "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 72
  },
@@ -49,7 +94,7 @@
   "items": 0,
   "last_error": null,
   "last_error_at": null,
-  "last_success": "2026-12-22",
+  "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 50
  },
@@ -58,7 +103,7 @@
   "items": 43,
   "last_error": null,
   "last_error_at": null,
-  "last_success": "2026-12-22",
+  "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 43
  },
@@ -67,7 +112,7 @@
   "items": 111,
   "last_error": null,
   "last_error_at": null,
-  "last_success": "2026-12-22",
+  "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 111
  }

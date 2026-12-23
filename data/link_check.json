@@ -1,7 +1,17 @@
 {
+ "https://depart.moe.edu.tw/ed2500/News.aspx?n=92DC002FDE1CC633&sms=CF7FFA69EB91FF61": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6617/107662/98543cc7-e03c-4746-9b5f-4ac93dad8dd9.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
  "https://www.scholarship.moe.gov.tw/scholarship": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-22"
+  "last_checked": "2026-12-23"
  }
 }
