@@ -339,7 +339,10 @@ def extract_channel(text: str | None) -> dict:
 
 # ---------- 截止日 ----------
 _DL_KEY = re.compile(r"報名|申請|收件|送達|截止|受理|提出|繳交|寄達|上傳|送件|函送")
-_DL_NEG = re.compile(r"面試|口試|筆試|公告|放榜|出國|錄取|研習期間|活動期間|核定|啟程|簽訂|契約|撥款|返國|成果|複查|審查結果|補件|補正|入學許可|受獎資格|候選人|說明會|遞補|放棄")
+_DL_NEG = re.compile(r"面試|口試|筆試|公告(?!日|之日)|放榜|出國|錄取|研習期間|活動期間|核定|啟程|簽訂|契約|撥款|返國|成果|複查|審查結果|補件|補正|入學許可|受獎資格|候選人|說明會|遞補|放棄")
+
+
+_DONE_AFTER = re.compile(r"[^。，,]{0,6}?(?:執行|完成|結束|辦理完畢|核銷)")
 
 
 def _sentences(text: str):
@@ -361,7 +364,8 @@ def extract_deadline(text: str | None, published: date | None = None) -> dict:
     for s, _ in _sentences(text):
         if not _DL_KEY.search(s) or _DL_NEG.search(s):
             continue
-        spans = find_date_spans(s)
+        # 「於某日前執行完成」這類是活動或核銷期限，不是報名截止日
+        spans = [sp for sp in find_date_spans(s) if not _DONE_AFTER.match(s[sp[1]:sp[1] + 12])]
         if not spans:
             continue
         # 明確的區間「A（起）至 B」：A 是開放日
@@ -374,6 +378,10 @@ def extract_deadline(text: str | None, published: date | None = None) -> dict:
         return {"deadline": None, "opens": None, "parsed": False, "snippet": "", "rule": "no_candidate"}
     dl, snip = max(cands, key=lambda x: x[0])
     op = min(opens) if opens else None
+    # 分階段受理（各階段截止日不同）時，第一個「起」日期常是後面階段的開放日；
+    # 寧可標開放中，不要誤標「尚未開放」
+    if len({d for d, _ in cands}) > 1:
+        op = None
     # 學生向學校申請的期限（校內截止日，通常比官方早）
     school = [dd for dd, s in cands if re.search(r"向(?:所屬|就讀|推薦)?學校(?:提出)?申請", s) and dd < dl]
     school_dl = min(school) if school else None

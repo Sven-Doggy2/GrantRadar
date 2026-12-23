@@ -128,3 +128,11 @@ def test_city_tai_variant_normalized():
     assert extract.extract_city(None, "台南市")["value"] == ["臺南市"]
     c = extract.extract_city("申請資格：臺北市公私立學校學生優先，其他縣市學生亦可申請")
     assert c["open"] is True
+
+
+def test_deadline_multi_phase_not_upcoming_and_skips_execution_date():
+    text = ("一、第一階段:自公告日至116年6月30日,計畫需於活動開始日1個月前提出申請,並於116年9月30日(含當日)前執行完成。\n"
+            "二、第二階段:自116年7月1日至116年11月15日,計畫需於活動開始日1個月前提出申請,並於116年12月15日(含當日)前執行完成。")
+    dl = extract.extract_deadline(text)
+    assert dl["deadline"] == date(2027, 11, 15)  # 不是 12/15 的執行完成日
+    assert dl["opens"] is None  # 分階段受理：第一階段已開放，不標「尚未開放」

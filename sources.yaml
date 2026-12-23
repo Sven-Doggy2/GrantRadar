@@ -137,6 +137,7 @@ sources:
     organizer: 教育部青年發展署
     type: html_page
     url: https://www.yda.gov.tw/plan.aspx?p=1020
+    render: true   # 不執行 JavaScript 抓不到內容
     tolerate: 3
     enabled: true
 
@@ -146,6 +147,7 @@ sources:
     type: html_links
     url: https://youth.gov.taipei/resources
     include: 海外|出國|全球行動|國際發展補助|赴[\u4e00-\u9fff]{1,6}(?:實習|研習|交流)
+    render: true   # 不執行 JavaScript 抓不到內容
     tolerate: 3
     enabled: true
 
@@ -173,6 +175,7 @@ sources:
     type: html_page
     url: https://youth.tycg.gov.tw/cp.aspx?n=11647
     default_city: 桃園市
+    render: true   # 不執行 JavaScript 抓不到內容
     tolerate: 3
     enabled: true
 
@@ -182,5 +185,6 @@ sources:
     type: html_page
     url: https://youth.kcg.gov.tw/Resource_Content.aspx?n=38&sms=10161&s=13299
     default_city: 高雄市
+    render: true   # 不執行 JavaScript 抓不到內容
     tolerate: 3
     enabled: true
