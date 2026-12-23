@@ -136,10 +136,10 @@
  },
  "icdf_youth_intern": {
   "changed": 1,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "items": 1,
-  "last_error": null,
-  "last_error_at": null,
+  "last_error": "icdf_youth_intern: 抓取失敗 https://www.icdf.org.tw/wSite/ct?xItem=71503&ctNode=31788&mp=1: HTTPSConnectionPool(host='www.icdf.org.tw', port=443): Max retries exceeded with url: /wSite/ct?xItem=71503&ctNode=31788&mp=1 (Caused by NameResolutionError(\"HTTPSConnection(host='www.icdf.org.tw', port=443): Failed to resolve 'www.icdf.org.tw' ([Errno -3] Temporary failure in name resolution)\"))",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 1

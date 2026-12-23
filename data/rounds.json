@@ -48,6 +48,16 @@
     "snippet": "名費優待:申請人持有各該直轄市、縣(市)政府開立之低收入戶或中低收入戶證明(非清寒證明),得免繳報名費;經查",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "schools": true,
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "f5a872e676910f8b",
@@ -130,6 +140,17 @@
     "snippet": "3. 取得各項英檢與CEFR架構對照表B2級所列任一機構之語言檢定證明。",
     "type": "language",
     "value": "有語言能力門檻"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限波蘭",
+    "type": "location",
+    "value": [
+     "波蘭"
+    ]
    }
   ],
   "content_hash": "0ad454ef3845a29d",
@@ -219,6 +240,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -301,6 +333,15 @@
     "snippet": "持有各該直轄市、縣(市)政府開具 115 年有效之低收入戶或中低收入戶證明文件者。 各款考生僅得擇一類別報名",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "2192ed62f2517d2e",
@@ -376,6 +417,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限紐西蘭",
+    "type": "location",
+    "value": [
+     "紐西蘭"
+    ]
    }
   ],
   "content_hash": null,
@@ -451,6 +503,17 @@
     "snippet": "學為其志願;另已畢業之學生不具報名資格。 (五)須經就讀學校推薦。 由推薦學校檢附下列資料一式兩份隨函送部(請依序",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限韓國",
+    "type": "location",
+    "value": [
+     "韓國"
+    ]
    }
   ],
   "content_hash": "bcf007cd52e9c23c",
@@ -548,6 +611,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -650,6 +724,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -753,6 +838,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -833,6 +929,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限印度",
+    "type": "location",
+    "value": [
+     "印度"
+    ]
    }
   ],
   "content_hash": null,
@@ -926,6 +1033,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -1006,6 +1124,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -1070,6 +1199,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": "73f9ebc368e216ce",
@@ -1144,6 +1284,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -1246,6 +1397,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -1349,6 +1511,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限韓國",
+    "type": "location",
+    "value": [
+     "韓國"
+    ]
    }
   ],
   "content_hash": null,
@@ -1413,6 +1586,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限土耳其",
+    "type": "location",
+    "value": [
+     "土耳其"
+    ]
    }
   ],
   "content_hash": "4e36373161077879",
@@ -1472,6 +1656,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限新加坡",
+    "type": "location",
+    "value": [
+     "新加坡"
+    ]
    }
   ],
   "content_hash": "dcf9a06732ff89fb",
@@ -1541,6 +1736,17 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": "150aa986348c21ae",
@@ -1601,6 +1807,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限德國",
+    "type": "location",
+    "value": [
+     "德國"
+    ]
    }
   ],
   "content_hash": "4aa3b0d7fb6f0a11",
@@ -1676,6 +1893,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -1779,6 +2007,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -1881,6 +2120,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": null,
@@ -1962,6 +2212,15 @@
     "snippet": "兵役問題等因素)。 (四)經推薦學校向本部推薦;未經學校推薦之個別申請案,不予受理。 推薦學校須為申請者正在就",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "e430f414c8d79b08",
@@ -2037,6 +2296,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -2117,6 +2387,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": null,
@@ -2197,6 +2478,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限保加利亞",
+    "type": "location",
+    "value": [
+     "保加利亞"
+    ]
    }
   ],
   "content_hash": null,
@@ -2278,6 +2570,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -2359,6 +2662,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限瑞典",
+    "type": "location",
+    "value": [
+     "瑞典"
+    ]
    }
   ],
   "content_hash": null,
@@ -2439,6 +2753,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限德國",
+    "type": "location",
+    "value": [
+     "德國"
+    ]
    }
   ],
   "content_hash": null,
@@ -2519,6 +2844,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -2583,6 +2919,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限澳門",
+    "type": "location",
+    "value": [
+     "澳門"
+    ]
    }
   ],
   "content_hash": "12cf28de93f227d0",
@@ -2655,6 +3002,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限立陶宛",
+    "type": "location",
+    "value": [
+     "立陶宛"
+    ]
    }
   ],
   "content_hash": null,
@@ -2720,6 +3078,18 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限歐盟、比利時",
+    "type": "location",
+    "value": [
+     "歐盟",
+     "比利時"
+    ]
    }
   ],
   "content_hash": "5a10857c6b7341c1",
@@ -2797,6 +3167,17 @@
     "snippet": "5. 須具備英語或德語相當於CEFR B2 (含)以上之等級(3年內之證明文件)英語及德語測驗門檻成績參考標準請參閱附錄第一項。",
     "type": "language",
     "value": "有語言能力門檻"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限德國",
+    "type": "location",
+    "value": [
+     "德國"
+    ]
    }
   ],
   "content_hash": "d8ccc11e31597c90",
@@ -2871,6 +3252,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限葡萄牙",
+    "type": "location",
+    "value": [
+     "葡萄牙"
+    ]
    }
   ],
   "content_hash": null,
@@ -2952,6 +3344,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限新加坡",
+    "type": "location",
+    "value": [
+     "新加坡"
+    ]
    }
   ],
   "content_hash": null,
@@ -3034,6 +3437,15 @@
     "snippet": "",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "72e43f7a0c697f9e",
@@ -3109,6 +3521,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -3202,6 +3625,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": null,
@@ -3283,6 +3717,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -3364,6 +3809,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": null,
@@ -3445,6 +3901,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -3525,6 +3992,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限比利時、法國",
+    "type": "location",
+    "value": [
+     "比利時",
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -3605,6 +4084,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -3686,6 +4176,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -3749,6 +4250,15 @@
     "rule": "no_city_limit",
     "snippet": "未限定縣市",
     "type": "city",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
     "value": null
    }
   ],
@@ -3824,6 +4334,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限瑞典",
+    "type": "location",
+    "value": [
+     "瑞典"
+    ]
    }
   ],
   "content_hash": null,
@@ -3918,6 +4439,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限德國、法國",
+    "type": "location",
+    "value": [
+     "德國",
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -3998,6 +4531,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -4104,6 +4648,15 @@
     "snippet": "本部公告錄取日(115 年 6 月 1 日)有效之低收入戶或中低收入戶證明文件(非村里區長開立之清寒證明)者",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "dc03bab7dc714c40",
@@ -4178,6 +4731,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -4280,6 +4844,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限韓國",
+    "type": "location",
+    "value": [
+     "韓國"
+    ]
    }
   ],
   "content_hash": null,
@@ -4354,6 +4929,18 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "schools": true,
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": "35b0e6c61c871ab1",
@@ -4433,6 +5020,17 @@
     "snippet": "(二) 在校任一學期捷克語或英語成績 80 分以上或通過「各項英檢與 CEFR 架構對照表」B2 級列之任一項測驗級/分數以上者。",
     "type": "language",
     "value": "有語言能力門檻"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限捷克",
+    "type": "location",
+    "value": [
+     "捷克"
+    ]
    }
   ],
   "content_hash": "e9677e1acba389cc",
@@ -4521,6 +5119,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -4586,6 +5195,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "bb6e7787ad2446d9",
@@ -4658,6 +5278,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限立陶宛",
+    "type": "location",
+    "value": [
+     "立陶宛"
+    ]
    }
   ],
   "content_hash": null,
@@ -4739,6 +5370,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -4819,6 +5461,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -4899,6 +5552,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -4963,6 +5627,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "e151b9567f6484cd",
@@ -5035,6 +5710,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -5129,6 +5815,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -5231,6 +5928,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -5311,6 +6019,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限越南",
+    "type": "location",
+    "value": [
+     "越南"
+    ]
    }
   ],
   "content_hash": null,
@@ -5404,6 +6123,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限瑞典",
+    "type": "location",
+    "value": [
+     "瑞典"
+    ]
    }
   ],
   "content_hash": null,
@@ -5484,6 +6214,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限印尼",
+    "type": "location",
+    "value": [
+     "印尼"
+    ]
    }
   ],
   "content_hash": null,
@@ -5565,6 +6306,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -5658,6 +6410,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限芬蘭",
+    "type": "location",
+    "value": [
+     "芬蘭"
+    ]
    }
   ],
   "content_hash": null,
@@ -5722,6 +6485,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限馬來西亞",
+    "type": "location",
+    "value": [
+     "馬來西亞"
+    ]
    }
   ],
   "content_hash": "5a73f93f0f8b26d3",
@@ -5794,6 +6568,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": null,
@@ -5875,6 +6660,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限貝里斯",
+    "type": "location",
+    "value": [
+     "貝里斯"
+    ]
    }
   ],
   "content_hash": null,
@@ -5955,6 +6751,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限巴拉圭",
+    "type": "location",
+    "value": [
+     "巴拉圭"
+    ]
    }
   ],
   "content_hash": null,
@@ -6036,6 +6843,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -6116,6 +6934,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -6180,6 +7009,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "0d9f50a80ec11e75",
@@ -6264,6 +7104,17 @@
     "snippet": "3. 取得各項英檢與CEFR架構對照表B2級所列任一機構之語言檢定證明。",
     "type": "language",
     "value": "有語言能力門檻"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限波蘭",
+    "type": "location",
+    "value": [
+     "波蘭"
+    ]
    }
   ],
   "content_hash": "50c3110ec88eb79e",
@@ -6340,6 +7191,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -6442,6 +7304,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -6544,6 +7417,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限德國",
+    "type": "location",
+    "value": [
+     "德國"
+    ]
    }
   ],
   "content_hash": null,
@@ -6626,6 +7510,17 @@
     "snippet": "名費優待:申請者持有各該直轄市、縣(市)政府開立之低收入戶或中低收入戶證明(非清寒證明),得免繳報名費;經審",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限歐盟",
+    "type": "location",
+    "value": [
+     "歐盟"
+    ]
    }
   ],
   "content_hash": "9ae76caf929895cc",
@@ -6698,6 +7593,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限波蘭",
+    "type": "location",
+    "value": [
+     "波蘭"
+    ]
    }
   ],
   "content_hash": null,
@@ -6791,6 +7697,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限荷蘭",
+    "type": "location",
+    "value": [
+     "荷蘭"
+    ]
    }
   ],
   "content_hash": null,
@@ -6893,6 +7810,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限瑞典",
+    "type": "location",
+    "value": [
+     "瑞典"
+    ]
    }
   ],
   "content_hash": null,
@@ -6980,6 +7908,17 @@
     "snippet": "(二) 在校任一學期捷克語或英語成績 80 分以上或通過「各項英檢與 CEFR 架構對照表」B2 級列之任一項測驗級/分數以上者。",
     "type": "language",
     "value": "有語言能力門檻"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限捷克",
+    "type": "location",
+    "value": [
+     "捷克"
+    ]
    }
   ],
   "content_hash": "7ff27303db378cac",
@@ -7055,6 +7994,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -7120,6 +8070,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限奧地利",
+    "type": "location",
+    "value": [
+     "奧地利"
+    ]
    }
   ],
   "content_hash": "d2f9ffffba3b93dc",
@@ -7192,6 +8153,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -7273,6 +8245,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -7353,6 +8336,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -7417,6 +8411,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "59eac8299087fbae",
@@ -7473,6 +8478,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限蒙古",
+    "type": "location",
+    "value": [
+     "蒙古"
+    ]
    }
   ],
   "content_hash": null,
@@ -7538,6 +8554,16 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "schools": true,
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "32fbe92a5280787c",
@@ -7620,6 +8646,17 @@
     "snippet": "3. 取得各項英檢與CEFR架構對照表B2級所列任一機構之語言檢定證明。",
     "type": "language",
     "value": "有語言能力門檻"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限波蘭",
+    "type": "location",
+    "value": [
+     "波蘭"
+    ]
    }
   ],
   "content_hash": "e73fb35a2dc1fd4f",
@@ -7696,6 +8733,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -7776,6 +8824,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": null,
@@ -7856,6 +8915,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -7941,6 +9011,16 @@
     "snippet": "名費優待:申請人持有各該直轄市、縣(市)政府開立之低收入戶或中低收入戶證明(非清寒證明),得免繳報名費;經查",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "schools": true,
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "6163579d9a8364d1",
@@ -8013,6 +9093,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -8077,6 +9168,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限汶萊",
+    "type": "location",
+    "value": [
+     "汶萊"
+    ]
    }
   ],
   "content_hash": "c10d8edeabcef078",
@@ -8149,6 +9251,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -8230,6 +9343,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限印度",
+    "type": "location",
+    "value": [
+     "印度"
+    ]
    }
   ],
   "content_hash": null,
@@ -8310,6 +9434,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -8391,6 +9526,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": null,
@@ -8464,6 +9610,17 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "b4db6000e2a89cb3",
@@ -8551,6 +9708,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -8631,6 +9799,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限越南",
+    "type": "location",
+    "value": [
+     "越南"
+    ]
    }
   ],
   "content_hash": null,
@@ -8713,6 +9892,15 @@
     "snippet": "持有各該直轄市、縣(市)政府開具 115 年有效之低收入戶或中低收入戶證明文件者。 各款考生僅得擇一類別報名",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "07cf49dea32d1214",
@@ -8788,6 +9976,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -8862,6 +10061,17 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限瑞士",
+    "type": "location",
+    "value": [
+     "瑞士"
+    ]
    }
   ],
   "content_hash": "b2144236ba19de02",
@@ -8936,6 +10146,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -9017,6 +10238,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": null,
@@ -9090,6 +10322,15 @@
     "snippet": "",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "408a0028a007e5d1",
@@ -9164,6 +10405,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限摩納哥、法國",
+    "type": "location",
+    "value": [
+     "摩納哥",
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -9258,6 +10511,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限德國",
+    "type": "location",
+    "value": [
+     "德國"
+    ]
    }
   ],
   "content_hash": null,
@@ -9339,6 +10603,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限貝里斯",
+    "type": "location",
+    "value": [
+     "貝里斯"
+    ]
    }
   ],
   "content_hash": null,
@@ -9413,6 +10688,17 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "b646cca361dd87f0",
@@ -9487,6 +10773,15 @@
     "snippet": "兵役問題等因素)。 (四)經推薦學校向本部推薦;未經學校推薦之個別申請案,不予受理。 推薦學校須為申請者正在就",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "fc1495b15bd16d04",
@@ -9562,6 +10857,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限馬來西亞",
+    "type": "location",
+    "value": [
+     "馬來西亞"
+    ]
    }
   ],
   "content_hash": null,
@@ -9655,6 +10961,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限韓國",
+    "type": "location",
+    "value": [
+     "韓國"
+    ]
    }
   ],
   "content_hash": null,
@@ -9735,6 +11052,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -9799,6 +11127,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": "c43783aeff0c8dbe",
@@ -9857,6 +11196,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限葡萄牙",
+    "type": "location",
+    "value": [
+     "葡萄牙"
+    ]
    }
   ],
   "content_hash": "6ad6c794fa88261c",
@@ -9960,6 +11310,17 @@
     "snippet": "四、語言資格:任一擬留學國語文CEFR架構對照表B2級列分數以上。",
     "type": "language",
     "value": "有語言能力門檻"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限歐盟",
+    "type": "location",
+    "value": [
+     "歐盟"
+    ]
    }
   ],
   "content_hash": "f994f1be5cc80a2f",
@@ -10032,6 +11393,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -10112,6 +11484,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -10205,6 +11588,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -10278,6 +11672,17 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限歐洲",
+    "type": "location",
+    "value": [
+     "歐洲"
+    ]
    }
   ],
   "content_hash": "d890089099197f21",
@@ -10366,6 +11771,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -10453,6 +11869,17 @@
     "snippet": "(二) 在校任一學期捷克語或英語成績 80 分以上或通過「各項英檢與 CEFR架構對照表」B2 級列之任一項測驗級/分數以上者。",
     "type": "language",
     "value": "有語言能力門檻"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限捷克",
+    "type": "location",
+    "value": [
+     "捷克"
+    ]
    }
   ],
   "content_hash": "cd64709ccc9ab2bc",
@@ -10528,6 +11955,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -10622,6 +12060,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -10702,6 +12151,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -10766,6 +12226,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限韓國",
+    "type": "location",
+    "value": [
+     "韓國"
+    ]
    }
   ],
   "content_hash": "13b6709e16cb1fbc",
@@ -10846,6 +12317,15 @@
     "snippet": "制: 1.具公益性質。 2.以弱勢族群、身心障礙、低收入戶、原住民、新住民或新住民二代青年,為參與活動之對象",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "b3b76930dfb413c2",
@@ -10915,6 +12395,17 @@
     "snippet": "學為其志願;另已畢業之學生不具報名資格。 (五)須經就讀學校推薦。 由推薦學校檢附下列資料一式兩份隨函送部(請依序",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限韓國",
+    "type": "location",
+    "value": [
+     "韓國"
+    ]
    }
   ],
   "content_hash": "88137921a04f1c61",
@@ -10983,6 +12474,15 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "8a7dbfa44bdd03ba",
@@ -11057,6 +12557,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -11151,6 +12662,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限泰國",
+    "type": "location",
+    "value": [
+     "泰國"
+    ]
    }
   ],
   "content_hash": null,
@@ -11231,6 +12753,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -11312,6 +12845,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限比利時、法國",
+    "type": "location",
+    "value": [
+     "比利時",
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -11392,6 +12937,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -11466,6 +13022,18 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_config",
+    "schools": true,
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "3ab966ed478dc339",
@@ -11531,6 +13099,18 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "schools": true,
+    "snippet": "限荷蘭",
+    "type": "location",
+    "value": [
+     "荷蘭"
+    ]
    }
   ],
   "content_hash": "54c10734c71c2e58",
@@ -11587,6 +13167,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -11659,6 +13250,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限泰國",
+    "type": "location",
+    "value": [
+     "泰國"
+    ]
    }
   ],
   "content_hash": null,
@@ -11732,6 +13334,17 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美洲",
+    "type": "location",
+    "value": [
+     "美洲"
+    ]
    }
   ],
   "content_hash": "92954e943538e37c",
@@ -11791,6 +13404,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": "fe1876fd0e6b4c15",
@@ -11865,6 +13489,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -11946,6 +13581,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -12039,6 +13685,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限德國",
+    "type": "location",
+    "value": [
+     "德國"
+    ]
    }
   ],
   "content_hash": null,
@@ -12123,6 +13780,15 @@
     "snippet": "具公益性質之教育、文化、社會福利團體。 2. 具低收入戶、中低收入戶、領有身心障礙證明、原住民、新住民及新",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "858d417443796f38",
@@ -12194,6 +13860,15 @@
     "snippet": "役問題等因素)。 (四) 經推薦學校向本部推薦;未經學校推薦之個別申請案,不予受理。推薦學校須為申請者正在就讀",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "6bf2f78eb11216a3",
@@ -12291,6 +13966,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限奧地利、捷克",
+    "type": "location",
+    "value": [
+     "奧地利",
+     "捷克"
+    ]
    }
   ],
   "content_hash": null,
@@ -12384,6 +14071,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -12464,6 +14162,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -12544,6 +14253,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大、美國",
+    "type": "location",
+    "value": [
+     "加拿大",
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -12608,6 +14329,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限愛爾蘭",
+    "type": "location",
+    "value": [
+     "愛爾蘭"
+    ]
    }
   ],
   "content_hash": "417d00e77f2aa71f",
@@ -12682,6 +14414,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -12784,6 +14527,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -12864,6 +14618,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -12944,6 +14709,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -13025,6 +14801,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -13105,6 +14892,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限斐濟",
+    "type": "location",
+    "value": [
+     "斐濟"
+    ]
    }
   ],
   "content_hash": null,
@@ -13179,6 +14977,17 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限土耳其",
+    "type": "location",
+    "value": [
+     "土耳其"
+    ]
    }
   ],
   "content_hash": "9235a931429d0029",
@@ -13251,6 +15060,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -13331,6 +15151,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -13411,6 +15242,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限泰國",
+    "type": "location",
+    "value": [
+     "泰國"
+    ]
    }
   ],
   "content_hash": null,
@@ -13485,6 +15327,17 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": "7336a1704c3f8468",
@@ -13570,6 +15423,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -13635,6 +15499,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限澳洲",
+    "type": "location",
+    "value": [
+     "澳洲"
+    ]
    }
   ],
   "content_hash": "371b5590014f7ff0",
@@ -13702,6 +15577,18 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_config",
+    "schools": true,
+    "snippet": "限歐洲",
+    "type": "location",
+    "value": [
+     "歐洲"
+    ]
    }
   ],
   "content_hash": "663f062f763ed9d9",
@@ -13774,6 +15661,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -13852,6 +15750,15 @@
     "snippet": "",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "e154717470763c73",
@@ -13926,6 +15833,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -14006,6 +15924,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限泰國",
+    "type": "location",
+    "value": [
+     "泰國"
+    ]
    }
   ],
   "content_hash": null,
@@ -14086,6 +16015,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限帛琉",
+    "type": "location",
+    "value": [
+     "帛琉"
+    ]
    }
   ],
   "content_hash": null,
@@ -14167,6 +16107,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -14247,6 +16198,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限立陶宛",
+    "type": "location",
+    "value": [
+     "立陶宛"
+    ]
    }
   ],
   "content_hash": null,
@@ -14328,6 +16290,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限馬來西亞、新加坡",
+    "type": "location",
+    "value": [
+     "馬來西亞",
+     "新加坡"
+    ]
    }
   ],
   "content_hash": null,
@@ -14408,6 +16382,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限立陶宛",
+    "type": "location",
+    "value": [
+     "立陶宛"
+    ]
    }
   ],
   "content_hash": null,
@@ -14502,6 +16487,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -14584,6 +16580,15 @@
     "snippet": "持有各該直轄市、縣(市)政府開具 114 年有效之低收入戶或中低收入戶證明文件者。 各款報考人僅得擇一類別報",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "93e09437cd44460f",
@@ -14659,6 +16664,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -14723,6 +16739,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -14779,6 +16806,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "73887a37034216ba",
@@ -14856,6 +16894,17 @@
     "snippet": "名費優待:申請者持有各該直轄市、縣(市)政府開立之低收入戶或中低收入戶證明(非清寒證明),得免繳報名費;經審",
     "type": "economic",
     "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限歐盟",
+    "type": "location",
+    "value": [
+     "歐盟"
+    ]
    }
   ],
   "content_hash": "32b87b0e559db592",
@@ -14928,6 +16977,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限巴拉圭",
+    "type": "location",
+    "value": [
+     "巴拉圭"
+    ]
    }
   ],
   "content_hash": null,
@@ -15009,6 +17069,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限貝里斯",
+    "type": "location",
+    "value": [
+     "貝里斯"
+    ]
    }
   ],
   "content_hash": null,
@@ -15074,6 +17145,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限泰國",
+    "type": "location",
+    "value": [
+     "泰國"
+    ]
    }
   ],
   "content_hash": "e1f81115b02945bc",
@@ -15146,6 +17228,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -15248,6 +17341,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限芬蘭",
+    "type": "location",
+    "value": [
+     "芬蘭"
+    ]
    }
   ],
   "content_hash": null,
@@ -15328,6 +17432,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -15405,6 +17520,15 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未讀出補助地點",
+    "type": "location",
+    "value": null
    }
   ],
   "content_hash": "9b6ee0e9062bd35b",
@@ -15479,6 +17603,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -15559,6 +17694,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -15624,6 +17770,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限波蘭",
+    "type": "location",
+    "value": [
+     "波蘭"
+    ]
    }
   ],
   "content_hash": "0ff9004eab0bd70d",
@@ -15712,6 +17869,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -15805,6 +17973,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限韓國",
+    "type": "location",
+    "value": [
+     "韓國"
+    ]
    }
   ],
   "content_hash": null,
@@ -15886,6 +18065,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -15980,6 +18170,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限義大利",
+    "type": "location",
+    "value": [
+     "義大利"
+    ]
    }
   ],
   "content_hash": null,
@@ -16060,6 +18261,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
   "content_hash": null,
@@ -16154,6 +18366,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限土耳其",
+    "type": "location",
+    "value": [
+     "土耳其"
+    ]
    }
   ],
   "content_hash": null,
@@ -16234,6 +18457,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -16314,6 +18548,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -16394,6 +18639,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": null,
@@ -16458,6 +18714,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": "f3e044aee607fc48",
@@ -16543,6 +18810,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -16623,6 +18901,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -16704,6 +18993,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限印尼",
+    "type": "location",
+    "value": [
+     "印尼"
+    ]
    }
   ],
   "content_hash": null,
@@ -16779,6 +19079,17 @@
     "snippet": "2級以上檢定通過者。 (三) 該期間可出國進修者(學校推薦時,請先行評估申請學生赴韓研 六、 報名者資 習之",
     "type": "channel",
     "value": "school"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限韓國",
+    "type": "location",
+    "value": [
+     "韓國"
+    ]
    }
   ],
   "content_hash": "7c9b0e338a78ddb9",
@@ -16854,6 +19165,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -16935,6 +19257,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限貝里斯",
+    "type": "location",
+    "value": [
+     "貝里斯"
+    ]
    }
   ],
   "content_hash": null,
@@ -17029,6 +19362,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限奧地利、捷克",
+    "type": "location",
+    "value": [
+     "奧地利",
+     "捷克"
+    ]
    }
   ],
   "content_hash": null,
@@ -17102,9 +19447,20 @@
     "snippet": "簡章未提到須經學校",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限英國",
+    "type": "location",
+    "value": [
+     "英國"
+    ]
    }
   ],
-  "content_hash": "1e81e9a07beda11d",
+  "content_hash": "7d33147cc27fbbdc",
   "deadline": null,
   "deadline_note": "",
   "deadline_parsed": false,
@@ -17174,6 +19530,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限奧地利、捷克",
+    "type": "location",
+    "value": [
+     "奧地利",
+     "捷克"
+    ]
    }
   ],
   "content_hash": null,
@@ -17276,6 +19644,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限德國",
+    "type": "location",
+    "value": [
+     "德國"
+    ]
    }
   ],
   "content_hash": null,
@@ -17379,6 +19758,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限加拿大",
+    "type": "location",
+    "value": [
+     "加拿大"
+    ]
    }
   ],
   "content_hash": null,
@@ -17443,6 +19833,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限美國",
+    "type": "location",
+    "value": [
+     "美國"
+    ]
    }
   ],
   "content_hash": "3d9e02d47699cf52",
@@ -17515,6 +19916,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限義大利",
+    "type": "location",
+    "value": [
+     "義大利"
+    ]
    }
   ],
   "content_hash": null,
@@ -17595,6 +20007,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限帛琉",
+    "type": "location",
+    "value": [
+     "帛琉"
+    ]
    }
   ],
   "content_hash": null,
@@ -17659,6 +20082,17 @@
     "snippet": "未限定縣市",
     "type": "city",
     "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "title",
+    "snippet": "限日本",
+    "type": "location",
+    "value": [
+     "日本"
+    ]
    }
   ],
   "content_hash": null,
@@ -17731,6 +20165,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限法國",
+    "type": "location",
+    "value": [
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -17812,6 +20257,18 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限德國、法國",
+    "type": "location",
+    "value": [
+     "德國",
+     "法國"
+    ]
    }
   ],
   "content_hash": null,
@@ -17892,6 +20349,17 @@
     "snippet": "",
     "type": "channel",
     "value": "self"
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "source_field",
+    "snippet": "限奧地利",
+    "type": "location",
+    "value": [
+     "奧地利"
+    ]
    }
   ],
   "content_hash": null,
