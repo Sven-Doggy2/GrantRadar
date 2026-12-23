@@ -2987,6 +2987,83 @@
   "topic": "科技創業與新創育成",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
  },
+ "299cc6a7d85a": {
+  "channel": "school",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "note",
+    "parsed": true,
+    "rule": "economic_keyword",
+    "snippet": "等相關事宜,均依前述補助要點辦理。另請各校加強鼓勵經濟不利學生出國,擴展國際視野。 附件下載: 臺教文(三)",
+    "type": "economic",
+    "value": "依家庭經濟條件有不同補助或名額"
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "source_fixed",
+    "snippet": "",
+    "type": "channel",
+    "value": "school"
+   }
+  ],
+  "content_hash": "72e43f7a0c697f9e",
+  "deadline": "2026-09-30",
+  "deadline_note": "",
+  "deadline_parsed": true,
+  "deadline_snippet": "一、115年8月1日至9月30日:各校上傳校內甄選辦法或簡章、申請補助計畫書",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "299cc6a7d85a",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": "2026-08-01",
+  "organizer": "教育部",
+  "pdf_error": "robots.txt 不允許：https://www.studyabroad.moe.gov.tw/new/upload/news/0004156a56e95d840d2.pdf",
+  "pdf_url": "https://www.studyabroad.moe.gov.tw/new/upload/news/0004156a56e95d840d2.pdf",
+  "program_id": "882182a2e8",
+  "program_title": "學海惜珠、學海築夢及新南向學海築夢計畫第2次甄選作業時程",
+  "published": "2026-07-15",
+  "purpose": [
+   "exchange",
+   "internship"
+  ],
+  "school_deadline": null,
+  "source": "moe_xuehai_news",
+  "status": "closed",
+  "title": "115年學海惜珠、學海築夢及新南向學海築夢計畫 第2次甄選作業時程",
+  "url": "https://www.studyabroad.moe.gov.tw/new/index/news.detail/sn/415"
+ },
  "2a4df021a681": {
   "category": "(二)創業育成與產業交流",
   "channel": "self",
@@ -4238,6 +4315,71 @@
   "title": "夢想 on air,光芒養成記(MJS-9-7)",
   "topic": "表演藝術與舞台實務",
   "url": "https://twpathfinder.yda.gov.tw/overview1517"
+ },
+ "36e06485042c": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "35b0e6c61c871ab1",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "91622d10ec0a",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "法國歐洲事務暨外交部（Campus France）",
+  "pdf_error": null,
+  "pdf_url": "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf",
+  "program_id": "e7355c1f30",
+  "program_title": "France Excellence Eiffel 艾菲爾獎學金（由法國學校提名）",
+  "published": null,
+  "purpose": [],
+  "school_deadline": null,
+  "source": "france_eiffel",
+  "status": "rolling",
+  "title": "France Excellence Eiffel 艾菲爾獎學金(由法國學校提名)",
+  "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
  },
  "39407929f36f": {
   "channel": "school",
@@ -8682,6 +8824,73 @@
   "topic": "運動防護與復健醫學",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
  },
+ "7abb84c0b56f": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "b2144236ba19de02",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "a84512645f91",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "瑞士聯邦外國學生獎學金委員會（FCS）",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "266f01f9e5",
+  "program_title": "Swiss Government Excellence Scholarships 瑞士政府卓越獎學金（博士、研究）",
+  "published": null,
+  "purpose": [
+   "research"
+  ],
+  "school_deadline": null,
+  "source": "swiss_excellence",
+  "status": "rolling",
+  "title": "Swiss Government Excellence Scholarships 瑞士政府卓越獎學金(博士、研究)",
+  "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships"
+ },
  "7c611057000c": {
   "category": "(一)國際外交與公共政策",
   "channel": "self",
@@ -8842,6 +9051,73 @@
   "title": "昆州身心障礙支援計劃(M-7-15)",
   "topic": "身障支援與社區融合",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
+ },
+ "7e8bf586f540": {
+  "channel": "school",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "source_fixed",
+    "snippet": "",
+    "type": "channel",
+    "value": "school"
+   }
+  ],
+  "content_hash": "408a0028a007e5d1",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "7e8bf586f540",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "教育部",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "d8d1ab4da0",
+  "program_title": "學海計畫申請",
+  "published": null,
+  "purpose": [
+   "exchange"
+  ],
+  "school_deadline": null,
+  "source": "moe_xuehai_news",
+  "status": "rolling",
+  "title": "學海計畫申請",
+  "url": "https://www.studyabroad.moe.gov.tw/new/index/index"
  },
  "804ecb5d15fe": {
   "category": "(七)運動及健康促進",
@@ -11217,6 +11493,71 @@
   "title": "Fulbright × Rice University 博士學程獎助",
   "url": "https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/"
  },
+ "aae966741635": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "54c10734c71c2e58",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "5097426312f4",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "荷蘭教育文化科學部（Nuffic）",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "4d824de42d",
+  "program_title": "NL Scholarship 荷蘭獎學金（向參與學校申請）",
+  "published": null,
+  "purpose": [],
+  "school_deadline": null,
+  "source": "nl_scholarship",
+  "status": "rolling",
+  "title": "NL Scholarship 荷蘭獎學金(向參與學校申請)",
+  "url": "https://www.studyinnl.org/finances/nl-scholarship"
+ },
  "ab9b9c08dbb2": {
   "channel": null,
   "conditions": [
@@ -12800,6 +13141,71 @@
   "topic": "永續水產與藍色經濟",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
  },
+ "c5293817deb8": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "9235a931429d0029",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "7bf0239dd419",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "土耳其政府 YTB",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "731d14a39e",
+  "program_title": "Türkiye Burslari 土耳其政府獎學金｜申請時程",
+  "published": null,
+  "purpose": [],
+  "school_deadline": null,
+  "source": "turkiye_burslari",
+  "status": "rolling",
+  "title": "Türkiye Burslari 土耳其政府獎學金|申請時程",
+  "url": "https://www.turkiyeburslari.gov.tr/calendar"
+ },
  "c74de84b71ab": {
   "category": "(六)環境永續及生態關懷",
   "channel": "self",
@@ -13258,6 +13664,71 @@
   "title": "澳大利亞",
   "url": "https://depart.moe.edu.tw/ed2500/News2.aspx?n=8C9D02E91BB008EB&sms=74A4703F315F8B53"
  },
+ "cb8c41ecfbef": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "663f062f763ed9d9",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "83958f91f4d9",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "歐盟 Erasmus+ 計畫",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "418d07cf22",
+  "program_title": "Erasmus Mundus 聯合碩士獎學金（向各課程申請）",
+  "published": null,
+  "purpose": [],
+  "school_deadline": null,
+  "source": "erasmus_mundus",
+  "status": "rolling",
+  "title": "Erasmus Mundus 聯合碩士獎學金(向各課程申請)",
+  "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+ },
  "cd7f4fbb3208": {
   "category": "(六)環境永續及生態關懷",
   "channel": "self",
@@ -13383,7 +13854,7 @@
     "value": "school"
    }
   ],
-  "content_hash": "42b9d0b3b016a9b2",
+  "content_hash": "9639a7cfff4c5cb2",
   "deadline": "2025-12-19",
   "deadline_note": "",
   "deadline_parsed": true,
@@ -16633,7 +17104,7 @@
     "value": "self"
    }
   ],
-  "content_hash": "d4d21e8bb581d29c",
+  "content_hash": "18e6d16e5c2a0c2b",
   "deadline": null,
   "deadline_note": "",
   "deadline_parsed": false,

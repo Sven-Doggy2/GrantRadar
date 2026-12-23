@@ -1,4 +1,24 @@
 {
+ "astar_singa": {
+  "fail_streak": 1,
+  "last_error": "astar_singa: 抓取失敗 https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa: HTTP 404",
+  "last_error_at": "2026-12-23"
+ },
+ "australia_rtp": {
+  "fail_streak": 1,
+  "last_error": "australia_rtp: 抓取失敗 https://www.education.gov.au/research-block-grants/research-training-program: HTTP 403",
+  "last_error_at": "2026-12-23"
+ },
+ "campusfrance_taiwan": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 0,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 0,
+  "raw_count": 98
+ },
  "cckf_america_dissertation": {
   "changed": 0,
   "fail_streak": 0,
@@ -54,32 +74,52 @@
   "new": 0,
   "raw_count": 44
  },
- "fulbright_ddr": {
+ "erasmus_mundus": {
   "changed": 0,
   "fail_streak": 0,
   "items": 1,
   "last_error": null,
   "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 1
+ },
+ "france_eiffel": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 1,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 1
+ },
+ "fulbright_ddr": {
+  "changed": 0,
+  "fail_streak": 1,
+  "items": 1,
+  "last_error": "fulbright_ddr: 抓取失敗 https://www.fulbright.org.tw/doctoral-dissertation-fulbright-research-grants/: HTTPSConnectionPool(host='www.fulbright.org.tw', port=443): Max retries exceeded with url: /doctoral-dissertation-fulbright-research-grants/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fulbright.org.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 1
  },
  "fulbright_gsa": {
   "changed": 0,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "items": 1,
-  "last_error": null,
-  "last_error_at": null,
+  "last_error": "fulbright_gsa: 抓取失敗 https://www.fulbright.org.tw/graduate-study-grants/: HTTPSConnectionPool(host='www.fulbright.org.tw', port=443): Max retries exceeded with url: /graduate-study-grants/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fulbright.org.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 1
  },
  "fulbright_rice": {
   "changed": 0,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "items": 1,
-  "last_error": null,
-  "last_error_at": null,
+  "last_error": "fulbright_rice: 抓取失敗 https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/: HTTPSConnectionPool(host='www.fulbright.org.tw', port=443): Max retries exceeded with url: /graduate-study-award-doctoral-programs-at-rice-university/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fulbright.org.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 1
@@ -111,13 +151,18 @@
  },
  "korea_mission_gks": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 2,
   "items": 0,
-  "last_error": "korea_mission_gks: 抓取失敗 https://overseas.mofa.go.kr/tw-zh/brd/m_1449/list.do: HTTPSConnectionPool(host='overseas.mofa.go.kr', port=443): Max retries exceeded with url: /tw-zh/brd/m_1449/list.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='overseas.mofa.go.kr', port=443) at 0x7fa8f34cc2f0>, 'Connection to overseas.mofa.go.kr timed out. (connect timeout=40)'))",
+  "last_error": "korea_mission_gks: 抓取失敗 https://overseas.mofa.go.kr/tw-zh/brd/m_1449/list.do: HTTPSConnectionPool(host='overseas.mofa.go.kr', port=443): Max retries exceeded with url: /tw-zh/brd/m_1449/list.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='overseas.mofa.go.kr', port=443) at 0x7f0881578740>, 'Connection to overseas.mofa.go.kr timed out. (connect timeout=40)'))",
   "last_error_at": "2026-12-23",
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 44
+ },
+ "koryu_tw_news": {
+  "fail_streak": 1,
+  "last_error": "koryu_tw_news: 抓取失敗 https://www.koryu.or.jp/tw/news/: HTTP 403",
+  "last_error_at": "2026-12-23"
  },
  "moe_eu": {
   "changed": 0,
@@ -209,6 +254,16 @@
   "new": 1,
   "raw_count": 20
  },
+ "moe_xuehai_news": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 2,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 2,
+  "raw_count": 42
+ },
  "mofa_youth_ambassador": {
   "changed": 0,
   "fail_streak": 0,
@@ -218,6 +273,16 @@
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 1708
+ },
+ "nl_scholarship": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 1,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 1
  },
  "nstc_sci_calls": {
   "changed": 0,
@@ -249,6 +314,16 @@
   "new": 0,
   "raw_count": 1
  },
+ "swiss_excellence": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 1,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 1
+ },
  "taipei_doe": {
   "changed": 0,
   "fail_streak": 0,
@@ -278,6 +353,16 @@
   "last_success": "2026-12-23",
   "new": 0,
   "raw_count": 52
+ },
+ "turkiye_burslari": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 1,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 1
  },
  "tycg_youth_intl_grant": {
   "fail_streak": 2,
