@@ -188,3 +188,105 @@ sources:
     render: true   # 不執行 JavaScript 抓不到內容
     tolerate: 3
     enabled: false  # 2026-12-23 排程主機讀到的頁面幾乎沒有內容（瀏覽器也一樣），先暫停
+
+  # ---- 第二批（2026-12-23）：原民會、客委會、外國政府與民間基金會 ----
+  - id: cip_news
+    name: 原住民族委員會｜最新消息（原夢計畫、自費留學等）
+    organizer: 原住民族委員會
+    type: html_links
+    url: https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/index.html?cumid=E93DA6B5E2130657
+    include: 原夢|Mataisah|自費留學|出國短期研究|赴國外|海外
+    tolerate: 3
+    enabled: true
+
+  - id: hakka_news
+    name: 客家委員會｜最新消息（後生行世界、海外實習、國際志工）
+    organizer: 客家委員會
+    type: html_links
+    url: https://www.hakka.gov.tw/chhakka/app/data/list?id=25
+    include: 後生行世界|海外|國際志工|國際事務訪問
+    tolerate: 3
+    enabled: true
+
+  - id: korea_mission_gks
+    name: 駐台北韓國代表部｜韓國政府獎學金（GKS）公告
+    organizer: 韓國政府（駐台北韓國代表部）
+    type: html_links
+    url: https://overseas.mofa.go.kr/tw-zh/brd/m_1449/list.do
+    include: GKS|獎學生|獎學金
+    tolerate: 3
+    enabled: true
+
+  - id: delta_foundation
+    name: 台達電子文教基金會｜荷蘭環境獎學金等
+    organizer: 台達電子文教基金會
+    type: html_links
+    url: https://foundation.deltaww.com/news/1
+    include: 環境獎學金|Chevening
+    tolerate: 3
+    enabled: true
+
+  - id: fulbright_gsa
+    name: Fulbright 攻讀學位獎助金（Graduate Study Award，赴美碩博士）
+    organizer: 學術交流基金會（Fulbright Taiwan）
+    type: html_page
+    url: https://www.fulbright.org.tw/graduate-study-grants/
+    tolerate: 3
+    enabled: true
+
+  - id: fulbright_rice
+    name: Fulbright × Rice University 博士學程獎助
+    organizer: 學術交流基金會（Fulbright Taiwan）
+    type: html_page
+    url: https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/
+    tolerate: 3
+    enabled: true
+
+  - id: fulbright_ddr
+    name: Fulbright 國內博士生赴美研究獎助金（Doctoral Dissertation Research Award）
+    organizer: 學術交流基金會（Fulbright Taiwan）
+    type: html_page
+    url: https://www.fulbright.org.tw/doctoral-dissertation-fulbright-research-grants/
+    tolerate: 3
+    enabled: true
+
+  - id: chevening_taiwan
+    name: Chevening 志奮領獎學金（台灣，赴英一年制碩士）
+    organizer: 英國外交、國協及發展事務部
+    type: html_page
+    url: https://www.chevening.org/scholarship/taiwan/
+    tolerate: 3
+    enabled: true
+
+  - id: daad_taiwan
+    name: DAAD 德國學術交流總署｜提供臺灣學生的獎學金
+    organizer: 德國學術交流總署（DAAD 台北）
+    type: html_page
+    url: https://www.daad.org.tw/zh/find-funding/stipendien-fuer-taiwaner/
+    tolerate: 3
+    enabled: true
+
+  - id: cckf_america_dissertation
+    name: 蔣經國基金會｜中華民國留學美洲地區博士論文獎學金
+    organizer: 蔣經國國際學術交流基金會
+    type: html_page
+    url: http://www.cckf.org.tw/zh/programs/american/MDF
+    tolerate: 3
+    enabled: true
+
+  - id: cckf_europe_dissertation
+    name: 蔣經國基金會｜中華民國留學歐洲地區博士論文獎學金
+    organizer: 蔣經國國際學術交流基金會
+    type: html_page
+    url: http://www.cckf.org.tw/zh/programs/european/EDF
+    tolerate: 3
+    enabled: true
+
+  - id: icdf_youth_intern
+    name: 國合會大專青年海外技術協助服務計畫（海外實習）
+    organizer: 財團法人國際合作發展基金會
+    type: html_page
+    url: https://www.icdf.org.tw/wSite/ct?xItem=71503&ctNode=31788&mp=1
+    channel: school   # 經合作學校窗口申請
+    tolerate: 3
+    enabled: true
