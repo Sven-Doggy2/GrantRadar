@@ -1,0 +1,23 @@
+# 暫時用：探測候選來源頁面，只在 probe-sources 分支推送時執行，不寫回、不發布。
+name: probe-sources
+on:
+  push:
+    branches: [probe-sources]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install requests playwright
+          python -m playwright install --with-deps chromium
+      - run: python probe/probe.py probe/urls.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe
+          path: probe_out
+          retention-days: 3
