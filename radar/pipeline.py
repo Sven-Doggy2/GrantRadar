@@ -128,7 +128,9 @@ def build_conditions(item: dict, ex: dict | None) -> list[dict]:
                     out.append(extract.extract_city(None, item.get("default_city")))
                 else:
                     out.append(extract.unparsed(t, "各國彙整資料，請看簡章" if item.get("compilation") else "簡章內容無法讀取"))
-    if item.get("channel") and not any(c["type"] == "channel" for c in out):
+    if item.get("channel"):
+        # 來源設定的申請管道（例如只能經學校申請）優先於簡章文字的推斷
+        out = [c for c in out if c["type"] != "channel"]
         out.append(extract._cond("channel", "eq", item["channel"], False, "", True, "source_fixed"))
     # 縣市名稱「台」統一成「臺」，跟網頁選單一致
     for c in out:

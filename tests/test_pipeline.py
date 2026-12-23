@@ -147,3 +147,12 @@ def test_city_values_normalized_in_conditions():
         {"type": "city", "op": "in", "value": ["台中市"], "hard": True, "snippet": "", "parsed": True, "rule": "f"}]}
     out = pipeline.build_conditions(item, None)
     assert next(c for c in out if c["type"] == "city")["value"] == ["臺中市"]
+
+
+def test_source_channel_overrides_text_guess():
+    ex = {"conditions": [{"type": "channel", "op": "eq", "value": "self", "hard": False, "snippet": "",
+                          "parsed": True, "rule": "default_self"}]}
+    item = {"source": "icdf", "title": "t", "url": "https://a", "channel": "school"}
+    out = pipeline.build_conditions(item, ex)
+    ch = [c for c in out if c["type"] == "channel"]
+    assert len(ch) == 1 and ch[0]["value"] == "school"

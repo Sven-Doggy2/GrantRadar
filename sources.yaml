@@ -264,7 +264,7 @@ sources:
     type: html_page
     url: https://www.daad.org.tw/zh/find-funding/stipendien-fuer-taiwaner/
     tolerate: 3
-    enabled: true
+    enabled: false  # 2026-12-23 網站對排程主機回 HTTP 403，先暫停
 
   - id: cckf_america_dissertation
     name: 蔣經國基金會｜中華民國留學美洲地區博士論文獎學金
