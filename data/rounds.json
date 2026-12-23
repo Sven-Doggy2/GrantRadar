@@ -8284,6 +8284,73 @@
   "topic": "資安防護與數位安全",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
  },
+ "744c28f8aa94": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "2. Letters of recommendation may be submitted before or after you submit the application.*若在截止日前仍未收到推薦人提交的推薦信,請先完成線上遞交申請",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_age_limit",
+    "snippet": "簡章資格段未寫年齡限制",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "b4db6000e2a89cb3",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "294f31d1e7c9",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "學術交流基金會（Fulbright Taiwan）",
+  "pdf_error": null,
+  "pdf_url": "https://www.fulbright.org.tw/wp-content/uploads/2026/03/FFSP-Online-Application-IIE-Placed-27-28_v2.pdf",
+  "program_id": "7776828748",
+  "program_title": "Fulbright 攻讀學位獎助金（Graduate Study Award，赴美碩博士）",
+  "published": null,
+  "purpose": [
+   "degree"
+  ],
+  "school_deadline": null,
+  "source": "fulbright_gsa",
+  "status": "rolling",
+  "title": "Fulbright 攻讀學位獎助金(Graduate Study Award,赴美碩博士)",
+  "url": "https://www.fulbright.org.tw/graduate-study-grants/"
+ },
  "74e2574d67aa": {
   "category": "(七)運動及健康促進",
   "channel": "self",
@@ -9031,6 +9098,73 @@
   "title": "貝里斯青體部棒球計畫(M-7-12)",
   "topic": "棒球訓練與國際交流",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
+ },
+ "830393e6d125": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "2. Letters of recommendation may be submitted before or after you submit the application.*若在截止日前仍未收到推薦人提交的推薦信,請先完成線上遞交申請",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_age_limit",
+    "snippet": "簡章資格段未寫年齡限制",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "b646cca361dd87f0",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "da3847e0a7d1",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "學術交流基金會（Fulbright Taiwan）",
+  "pdf_error": null,
+  "pdf_url": "https://www.fulbright.org.tw/wp-content/uploads/2026/03/FFSP-Online-Application-IIE-Placed-27-28_v2.pdf",
+  "program_id": "1b21d9aaed",
+  "program_title": "Fulbright 國內博士生赴美研究獎助金（Doctoral Dissertation Research Award）",
+  "published": null,
+  "purpose": [
+   "research"
+  ],
+  "school_deadline": null,
+  "source": "fulbright_ddr",
+  "status": "rolling",
+  "title": "Fulbright 國內博士生赴美研究獎助金(Doctoral Dissertation Research Award)",
+  "url": "https://www.fulbright.org.tw/doctoral-dissertation-fulbright-research-grants/"
  },
  "8592c22b0c76": {
   "channel": "school",
@@ -9829,6 +9963,74 @@
   "title": "勞登青年全球行動(MJ-5-1)",
   "topic": "全球公民與青年行動",
   "url": "https://twpathfinder.yda.gov.tw/overview1517"
+ },
+ "96f796fabcee": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "申請資格",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_age_limit",
+    "snippet": "簡章資格段未寫年齡限制",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "d890089099197f21",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "5621a822eaac",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "蔣經國國際學術交流基金會",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "952f96f438",
+  "program_title": "蔣經國基金會｜中華民國留學歐洲地區博士論文獎學金",
+  "published": null,
+  "purpose": [
+   "research",
+   "language"
+  ],
+  "school_deadline": null,
+  "source": "cckf_europe_dissertation",
+  "status": "rolling",
+  "title": "蔣經國基金會|中華民國留學歐洲地區博士論文獎學金",
+  "url": "http://www.cckf.org.tw/zh/programs/european/EDF"
  },
  "992db63d042d": {
   "category": "(三)青年地方創生",
@@ -10950,6 +11152,71 @@
   "topic": "華語教學與文化服務",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
  },
+ "a8d6fe919c2a": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "2. Letters of recommendation may be submitted before or after you submit the application.*若截止日仍未收到推薦人的信,請先遞出申請以免影響申請資格。",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_age_limit",
+    "snippet": "簡章資格段未寫年齡限制",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "3ab966ed478dc339",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "a8d6fe919c2a",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "學術交流基金會（Fulbright Taiwan）",
+  "pdf_error": null,
+  "pdf_url": "https://www.fulbright.org.tw/wp-content/uploads/2025/03/Online-Application-IIE-Placed-26-27_final.pdf",
+  "program_id": "89735c5526",
+  "program_title": "Fulbright × Rice University 博士學程獎助",
+  "published": null,
+  "purpose": [],
+  "school_deadline": null,
+  "source": "fulbright_rice",
+  "status": "rolling",
+  "title": "Fulbright × Rice University 博士學程獎助",
+  "url": "https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/"
+ },
  "ab9b9c08dbb2": {
   "channel": null,
   "conditions": [
@@ -11085,6 +11352,74 @@
   "title": "拳與心的距離 2(M-7-3)",
   "topic": "競技訓練與國際交流",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
+ },
+ "ac583390c5fa": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "申請資格",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_age_limit",
+    "snippet": "簡章資格段未寫年齡限制",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "92954e943538e37c",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "229cdfbfff3f",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "蔣經國國際學術交流基金會",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "da4668b373",
+  "program_title": "蔣經國基金會｜中華民國留學美洲地區博士論文獎學金",
+  "published": null,
+  "purpose": [
+   "research",
+   "language"
+  ],
+  "school_deadline": null,
+  "source": "cckf_america_dissertation",
+  "status": "rolling",
+  "title": "蔣經國基金會|中華民國留學美洲地區博士論文獎學金",
+  "url": "http://www.cckf.org.tw/zh/programs/american/MDF"
  },
  "ad279e05710e": {
   "channel": null,
@@ -12706,6 +13041,71 @@
   "topic": "性別平等與國際倡議",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
  },
+ "ca09579707d2": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "7336a1704c3f8468",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "7a69f3475f1a",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "英國外交、國協及發展事務部",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "59eca48f7c",
+  "program_title": "Chevening 志奮領獎學金（台灣，赴英一年制碩士）",
+  "published": null,
+  "purpose": [],
+  "school_deadline": null,
+  "source": "chevening_taiwan",
+  "status": "rolling",
+  "title": "Chevening 志奮領獎學金(台灣,赴英一年制碩士)",
+  "url": "https://www.chevening.org/scholarship/taiwan/"
+ },
  "ca822e702913": {
   "category": "(一)國際外交與公共政策",
   "channel": "self",
@@ -12938,6 +13338,77 @@
   "title": "棕櫚探秘所(M-6-7)",
   "topic": "植物研究與典藏管理",
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
+ },
+ "ce9a26676144": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "facebookyoutubepodcastinstagramblogpeopoflickr時程規劃及申請資訊首頁大專青年專區時程規劃及申請資訊回上一頁友善列印轉寄友人申請資格及名額招募對象中華民國國民,且年滿20歲以上,為本計畫合作學校在",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": "range",
+    "parsed": true,
+    "rule": "ge+ge+ge+ge",
+    "snippet": "及名額招募對象中華民國國民,且年滿20歲以上,為本計畫合作學校在學學生(實 /  招募對象:中華民國國民,且年滿 20 歲以上,為本計畫合作學校在學學生(實",
+    "type": "age",
+    "value": {
+     "max": null,
+     "max_inclusive": true,
+     "min": 20
+    }
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "d3d216e07364deef",
+  "deadline": "2025-12-19",
+  "deadline_note": "",
+  "deadline_parsed": true,
+  "deadline_snippet": "(02)2888-6136更多海外實習生資訊P.2目錄附件 1-海外實習員額及各駐團實習機會規劃.........P4-P60附件 2-海外實習作業時程規劃...........................P61附件 3-相關繳交文件.......................................P6",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "81dd162bcce8",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "財團法人國際合作發展基金會",
+  "pdf_error": null,
+  "pdf_url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1772524145986.pdf&realname=%E9%99%84%E4%BB%B61-115%E5%B9%B4%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%9C%83%E5%8F%8A%E5%93%A1%E9%A1%8D.pdf",
+  "program_id": "aefd9e8a62",
+  "program_title": "國合會大專青年海外技術協助服務計畫（海外實習）",
+  "published": null,
+  "purpose": [
+   "internship"
+  ],
+  "school_deadline": null,
+  "source": "icdf_youth_intern",
+  "status": "closed",
+  "title": "國合會大專青年海外技術協助服務計畫(海外實習)",
+  "url": "https://www.icdf.org.tw/wSite/ct?xItem=71503&ctNode=31788&mp=1"
  },
  "d00e2ede6aa0": {
   "category": "(三)青年地方創生",
@@ -16121,6 +16592,71 @@
   "title": "解構汽車製程大補帖(MJ-9-5)",
   "topic": "智慧製造與工程實作",
   "url": "https://twpathfinder.yda.gov.tw/overview1517"
+ },
+ "fa5c2bd6e294": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "簡章未找到申請資格段落",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   }
+  ],
+  "content_hash": "56a5dee47bb19a40",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "fa5c2bd6e294",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "台達電子文教基金會",
+  "pdf_error": null,
+  "pdf_url": null,
+  "program_id": "117f825fd1",
+  "program_title": "2027台達英國Chevening氣候獎學金08252026人才培育",
+  "published": null,
+  "purpose": [],
+  "school_deadline": null,
+  "source": "delta_foundation",
+  "status": "rolling",
+  "title": "2027/28年度台達英國Chevening氣候獎學金開放申請 08/25/2026 人才培育",
+  "url": "https://foundation.deltaww.com/news/1/1818"
  },
  "fb484b431625": {
   "category": "(四)文化及藝術交流",

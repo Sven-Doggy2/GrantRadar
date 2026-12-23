@@ -1,10 +1,55 @@
 {
+ "http://www.cckf.org.tw/zh/programs/american/MDF": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "http://www.cckf.org.tw/zh/programs/european/EDF": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
  "https://depart.moe.edu.tw/ed2500/News.aspx?n=92DC002FDE1CC633&sms=CF7FFA69EB91FF61": {
   "fails": 0,
   "http": 200,
   "last_checked": "2026-12-23"
  },
+ "https://foundation.deltaww.com/news/1/1818": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
  "https://ws.moe.edu.tw/001/Upload/7/relfile/6617/107662/98543cc7-e03c-4746-9b5f-4ac93dad8dd9.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.chevening.org/scholarship/taiwan/": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.fulbright.org.tw/doctoral-dissertation-fulbright-research-grants/": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.fulbright.org.tw/graduate-study-grants/": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.fulbright.org.tw/wp-content/uploads/2025/03/Online-Application-IIE-Placed-26-27_final.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.fulbright.org.tw/wp-content/uploads/2026/03/FFSP-Online-Application-IIE-Placed-27-28_v2.pdf": {
   "fails": 0,
   "http": 200,
   "last_checked": "2026-12-23"
