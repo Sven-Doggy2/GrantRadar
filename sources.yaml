@@ -1,5 +1,6 @@
 # 來源登錄檔。enabled: false 可暫停某個來源。
 # 第一階段：教育部、青年署（圓夢基金）、臺北市、新北市。
+# title_include：只收標題符合的公告（例如只要簡章，不收錄取名單、契約書）。
 sources:
   - id: moe_foreign_gov
     name: 教育部國際司｜外國政府與民間機構留學獎學金資訊
@@ -25,6 +26,51 @@ sources:
     url: https://depart.moe.edu.tw/ED2500/News2.aspx?n=705BE728E39B547B&sms=93469B33B0B9D12E
     max_pages: 2
     compilation: true
+    enabled: true
+
+  - id: moe_overseas_america
+    name: 教育部國際司｜海外獎學金資訊（美洲）
+    organizer: 教育部（彙整各國獎學金）
+    type: moe_cms
+    url: https://depart.moe.edu.tw/ed2500/News2.aspx?n=3A77318D7FD67DC3&sms=ECD14219E1AC448C
+    max_pages: 2
+    compilation: true
+    enabled: true
+
+  - id: moe_overseas_oceania
+    name: 教育部國際司｜海外獎學金資訊（大洋洲）
+    organizer: 教育部（彙整各國獎學金）
+    type: moe_cms
+    url: https://depart.moe.edu.tw/ed2500/News2.aspx?n=8C9D02E91BB008EB&sms=74A4703F315F8B53
+    max_pages: 2
+    compilation: true
+    enabled: true
+
+  - id: moe_gov_exam
+    name: 教育部公費留學考試｜簡章
+    organizer: 教育部
+    type: moe_cms
+    url: https://depart.moe.edu.tw/ed2500/News.aspx?n=29F7AD884910857E&sms=8DA11FD1DE495B19
+    max_pages: 1
+    title_include: 簡章
+    enabled: true
+
+  - id: moe_top100
+    name: 教育部與世界百大合作設置獎學金｜最新訊息
+    organizer: 教育部
+    type: moe_cms
+    url: https://depart.moe.edu.tw/ed2500/News.aspx?n=92DC002FDE1CC633&sms=CF7FFA69EB91FF61
+    max_pages: 1
+    title_include: 簡章
+    enabled: true
+
+  - id: moe_eu
+    name: 教育部歐盟獎學金
+    organizer: 教育部
+    type: moe_cms
+    url: https://depart.moe.edu.tw/ed2500/News.aspx?n=2DA7BE834C6A36C0&sms=46DA3F83A5E330C9
+    max_pages: 1
+    title_include: 簡章|報名
     enabled: true
 
   - id: moe_scholarship

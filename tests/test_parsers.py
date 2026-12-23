@@ -49,3 +49,14 @@ def test_ntpc_bulletin_filters_teachers():
     assert len(items) == 1 and items[0]["default_city"] == "新北市"
     assert items[0]["published"] == date(2026, 10, 8)
     assert "申請資格" in items[0]["text"]
+
+
+def test_moe_cms_title_include_keeps_raw_count(monkeypatch):
+    from radar import collect, fetch
+    monkeypatch.setattr(fetch, "get", lambda url: (FIX / "moe_news.html").read_text("utf-8"))
+    src = {"id": "moe_eu", "type": "moe_cms", "organizer": "教育部", "url": BASE, "max_pages": 1,
+           "title_include": "簡章"}
+    items, raw = collect.collect(src)
+    assert raw == 3  # 過濾前筆數，避免把「全被過濾」誤判成來源改版
+    assert items and all("簡章" in i["title"] for i in items)
+    assert "德國學術交流總署獎學金" not in [i["title"] for i in items]

@@ -18,7 +18,11 @@ def collect(src: dict, renderer_factory=fetch.Renderer) -> tuple[list[dict], int
                 g["compilation"] = bool(src.get("compilation"))
             items += got
             pages += 1
-        return items, len(items)
+        raw = len(items)  # 過濾前的筆數：用來偵測改版，不受標題過濾影響
+        if src.get("title_include"):  # 例如只留「簡章」，錄取名單、契約書不是徵件
+            pat = re.compile(src["title_include"])
+            items = [i for i in items if pat.search(i["title"])]
+        return items, raw
     if t == "moe_scholarship":
         html = fetch.get(src["url"])
         items = moe_scholarship.parse(html, src["url"])
