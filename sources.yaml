@@ -139,7 +139,7 @@ sources:
     url: https://www.yda.gov.tw/plan.aspx?p=1020
     render: true   # 不執行 JavaScript 抓不到內容
     tolerate: 3
-    enabled: true
+    enabled: false  # 2026-12-23 排程主機讀到的頁面幾乎沒有內容（瀏覽器也一樣），先暫停
 
   - id: taipei_youth_resources
     name: 臺北市政府青年局｜青年資源（出國、國際類）
@@ -177,7 +177,7 @@ sources:
     default_city: 桃園市
     render: true   # 不執行 JavaScript 抓不到內容
     tolerate: 3
-    enabled: true
+    enabled: false  # 2026-12-23 排程主機讀到的頁面幾乎沒有內容（瀏覽器也一樣），先暫停
 
   - id: kcg_youth_intl_study
     name: 高雄市政府青年局促進青年國際研修與培訓補助計畫
@@ -187,4 +187,4 @@ sources:
     default_city: 高雄市
     render: true   # 不執行 JavaScript 抓不到內容
     tolerate: 3
-    enabled: true
+    enabled: false  # 2026-12-23 排程主機讀到的頁面幾乎沒有內容（瀏覽器也一樣），先暫停
