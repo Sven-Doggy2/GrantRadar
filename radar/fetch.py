@@ -20,7 +20,9 @@ TIMEOUT = 40
 
 _last: dict[str, float] = {}
 _robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
-_dead: set[str] = set()  # 這次執行中連不上的網站：後續請求直接跳過，避免整個排程超時
+_dead: set[str] = set()  # 這次執行中連續連不上的網站：後續請求直接跳過，避免整個排程超時
+_conn_fails: dict[str, int] = {}
+DEAD_AFTER = 3  # 同一網站連續幾次請求都連不上才跳過（單一 PDF 逾時不算整站掛掉）
 _session = requests.Session()
 _session.headers.update({"User-Agent": UA, "Accept-Language": "zh-TW,zh;q=0.9"})
 
@@ -67,6 +69,7 @@ def get(url: str, *, binary: bool = False, retries: int = 2):
         try:
             r = _session.get(url, timeout=TIMEOUT, allow_redirects=True)
             if r.status_code == 200:
+                _conn_fails[host] = 0
                 if binary:
                     return r.content, r.url, r.headers.get("Content-Type", "")
                 r.encoding = r.apparent_encoding if r.encoding in (None, "ISO-8859-1") else r.encoding
@@ -78,7 +81,11 @@ def get(url: str, *, binary: bool = False, retries: int = 2):
             err, conn_failed = str(e), True
         time.sleep(2 * (i + 1))
     if conn_failed:
-        _dead.add(host)
+        _conn_fails[host] = _conn_fails.get(host, 0) + 1
+        if _conn_fails[host] >= DEAD_AFTER:
+            _dead.add(host)
+    else:
+        _conn_fails[host] = 0
     raise FetchError(f"{url}: {err}")
 
 

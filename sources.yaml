@@ -367,7 +367,7 @@ sources:
     type: html_page
     url: https://www.a-star.edu.sg/Scholarships/For-Graduate-Studies/Singapore-International-Graduate-Award-SINGA
     tolerate: 3
-    enabled: true
+    enabled: false  # 2026-12-23 官網網址對排程主機回 404，先暫停
 
   - id: turkiye_burslari
     name: Türkiye Burslari 土耳其政府獎學金｜申請時程

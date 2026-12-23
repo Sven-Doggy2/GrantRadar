@@ -104,14 +104,42 @@ def test_unreachable_host_is_skipped_for_rest_of_run(monkeypatch):
         raise requests.ConnectionError("timed out")
 
     monkeypatch.setattr(fetch, "_dead", set())
+    monkeypatch.setattr(fetch, "_conn_fails", {})
     monkeypatch.setattr(fetch, "allowed", lambda url: True)
     monkeypatch.setattr(fetch, "_wait", lambda host: None)
     monkeypatch.setattr(fetch.time, "sleep", lambda s: None)
     monkeypatch.setattr(fetch._session, "get", boom)
+    for path in ("a", "b", "c"):  # 連續三次都連不上才算整站掛掉
+        with pytest.raises(fetch.FetchError):
+            fetch.get(f"https://slow.example/{path}")
+    assert len(calls) == 9
     with pytest.raises(fetch.FetchError):
-        fetch.get("https://slow.example/a")
-    n = len(calls)
-    with pytest.raises(fetch.FetchError):
-        fetch.get("https://slow.example/b")  # 同一網站：不再連線
-    assert len(calls) == n == 3
+        fetch.get("https://slow.example/d")  # 之後同一網站不再連線
+    assert len(calls) == 9
     assert fetch.status("https://slow.example/c") == 0
+
+
+
+def test_one_timeout_does_not_block_host(monkeypatch):
+    import requests
+
+    class Ok:
+        status_code, text, encoding, apparent_encoding = 200, "ok", "utf-8", "utf-8"
+
+    seq = iter([requests.ConnectionError("x")] * 3 + [Ok()])
+
+    def flaky(url, **kw):
+        r = next(seq)
+        if isinstance(r, Exception):
+            raise r
+        return r
+
+    monkeypatch.setattr(fetch, "_dead", set())
+    monkeypatch.setattr(fetch, "_conn_fails", {})
+    monkeypatch.setattr(fetch, "allowed", lambda url: True)
+    monkeypatch.setattr(fetch, "_wait", lambda host: None)
+    monkeypatch.setattr(fetch.time, "sleep", lambda s: None)
+    monkeypatch.setattr(fetch._session, "get", flaky)
+    with pytest.raises(fetch.FetchError):
+        fetch.get("https://moe.example/big.pdf")  # 單一大檔逾時
+    assert fetch.get("https://moe.example/list") == "ok"  # 同站其他頁照抓
