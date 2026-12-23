@@ -93,3 +93,25 @@ def test_custom_call_words(monkeypatch):
     assert collect.collect(src)[0] == []  # 預設徵件用語找不到
     items, _ = collect.collect({**src, "call": "獎學金"})
     assert [i["title"] for i in items] == ["法國在台協會 2026 年留法精英獎學金 France Excellence"]
+
+
+def test_unreachable_host_is_skipped_for_rest_of_run(monkeypatch):
+    import requests
+    calls = []
+
+    def boom(url, **kw):
+        calls.append(url)
+        raise requests.ConnectionError("timed out")
+
+    monkeypatch.setattr(fetch, "_dead", set())
+    monkeypatch.setattr(fetch, "allowed", lambda url: True)
+    monkeypatch.setattr(fetch, "_wait", lambda host: None)
+    monkeypatch.setattr(fetch.time, "sleep", lambda s: None)
+    monkeypatch.setattr(fetch._session, "get", boom)
+    with pytest.raises(fetch.FetchError):
+        fetch.get("https://slow.example/a")
+    n = len(calls)
+    with pytest.raises(fetch.FetchError):
+        fetch.get("https://slow.example/b")  # 同一網站：不再連線
+    assert len(calls) == n == 3
+    assert fetch.status("https://slow.example/c") == 0

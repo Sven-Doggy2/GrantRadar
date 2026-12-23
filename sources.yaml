@@ -215,7 +215,7 @@ sources:
     url: https://overseas.mofa.go.kr/tw-zh/brd/m_1449/list.do
     include: GKS|獎學生|獎學金
     tolerate: 3
-    enabled: true
+    enabled: false  # 2026-12-23 排程主機連續連線逾時，先暫停
 
   - id: delta_foundation
     name: 台達電子文教基金會｜荷蘭環境獎學金等
@@ -299,7 +299,7 @@ sources:
     url: https://www.koryu.or.jp/tw/news/
     include: 獎學金|留學
     tolerate: 3
-    enabled: true
+    enabled: false  # 2026-12-23 網站對排程主機回 HTTP 403，先暫停
 
   - id: moe_xuehai_news
     name: 教育部學海計畫系列｜最新消息（學海飛颺、惜珠、築夢）
@@ -359,13 +359,13 @@ sources:
     type: html_page
     url: https://www.education.gov.au/research-block-grants/research-training-program
     tolerate: 3
-    enabled: true
+    enabled: false  # 2026-12-23 網站對排程主機回 HTTP 403，先暫停
 
   - id: astar_singa
     name: Singapore International Graduate Award（SINGA）新加坡博士獎學金
     organizer: 新加坡科技研究局 A*STAR
     type: html_page
-    url: https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa
+    url: https://www.a-star.edu.sg/Scholarships/For-Graduate-Studies/Singapore-International-Graduate-Award-SINGA
     tolerate: 3
     enabled: true
 

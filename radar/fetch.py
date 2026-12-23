@@ -20,6 +20,7 @@ TIMEOUT = 40
 
 _last: dict[str, float] = {}
 _robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+_dead: set[str] = set()  # 這次執行中連不上的網站：後續請求直接跳過，避免整個排程超時
 _session = requests.Session()
 _session.headers.update({"User-Agent": UA, "Accept-Language": "zh-TW,zh;q=0.9"})
 
@@ -58,7 +59,9 @@ def get(url: str, *, binary: bool = False, retries: int = 2):
     if not allowed(url):
         raise FetchError(f"robots.txt 不允許：{url}")
     host = urlparse(url).netloc
-    err = None
+    if host in _dead:
+        raise FetchError(f"{url}: 這次執行稍早已連不上 {host}，略過")
+    err, conn_failed = None, False
     for i in range(retries + 1):
         _wait(host)
         try:
@@ -68,16 +71,22 @@ def get(url: str, *, binary: bool = False, retries: int = 2):
                     return r.content, r.url, r.headers.get("Content-Type", "")
                 r.encoding = r.apparent_encoding if r.encoding in (None, "ISO-8859-1") else r.encoding
                 return r.text
-            err = f"HTTP {r.status_code}"
+            err, conn_failed = f"HTTP {r.status_code}", False
+            if 400 <= r.status_code < 500 and r.status_code != 429:
+                break  # 403、404 等重試也不會變
         except requests.RequestException as e:  # 連線失敗重試
-            err = str(e)
+            err, conn_failed = str(e), True
         time.sleep(2 * (i + 1))
+    if conn_failed:
+        _dead.add(host)
     raise FetchError(f"{url}: {err}")
 
 
 def status(url: str) -> int:
     """連結檢查：回 HTTP 狀態碼，連不上回 0。"""
     host = urlparse(url).netloc
+    if host in _dead:
+        return 0
     _wait(host)
     try:
         r = _session.head(url, timeout=20, allow_redirects=True)
