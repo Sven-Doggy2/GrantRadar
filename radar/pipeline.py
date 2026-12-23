@@ -242,18 +242,21 @@ def run(sources: list[dict], collect_fn, today: date | None = None, get_pdf_text
             continue
         sid = src["id"]
         prev = state.get(sid, {})
+        msg = None
         try:
             items, raw = collect_fn(src)
         except Exception as e:
             msg = f"{sid}: 抓取失敗 {e}"
-            report["anomalies"].append(msg)
-            state[sid] = {**prev, "last_error": msg, "last_error_at": today.isoformat()}
             traceback.print_exc()
-            continue
-        if raw == 0:
-            msg = f"{sid}: 列表抓到 0 筆，可能改版，今天不更新此來源"
-            report["anomalies"].append(msg)
-            state[sid] = {**prev, "last_error": msg, "last_error_at": today.isoformat()}
+        else:
+            if raw == 0:
+                msg = f"{sid}: 列表抓到 0 筆，可能改版，今天不更新此來源"
+        if msg:
+            # tolerate：連續失敗幾天才通知（各單位網站偶爾連不上，不必每次都寄信）
+            streak = prev.get("fail_streak", 0) + 1
+            if streak >= src.get("tolerate", 1):
+                report["anomalies"].append(msg)
+            state[sid] = {**prev, "last_error": msg, "last_error_at": today.isoformat(), "fail_streak": streak}
             continue
         n_new = n_chg = 0
         parsed_stats = {"items": len(items), "level": 0, "age": 0, "city": 0, "deadline": 0}
@@ -263,7 +266,8 @@ def run(sources: list[dict], collect_fn, today: date | None = None, get_pdf_text
             if old and d(old.get("deadline")) and expired_for_retention(old, today):
                 continue
             # 已收錄且已截止的舊梯次不必天天重抓簡章
-            if old and old.get("status") == "closed" and old.get("content_hash"):
+            # 單一計畫頁每年在同一頁更新，截止後仍要每天重讀
+            if old and old.get("status") == "closed" and old.get("content_hash") and it.get("kind") != "page":
                 old["last_seen"] = today.isoformat()
                 continue
             r = enrich(it, today, get_pdf_text)
@@ -295,7 +299,7 @@ def run(sources: list[dict], collect_fn, today: date | None = None, get_pdf_text
                 parsed_stats["deadline"] += 1
         if n_chg:
             report["changed"].append(f"{sid}: {n_chg} 項變更")
-        state[sid] = {"last_success": today.isoformat(), "raw_count": raw, "items": len(items),
+        state[sid] = {"last_success": today.isoformat(), "raw_count": raw, "items": len(items), "fail_streak": 0,
                       "new": n_new, "changed": n_chg, "last_error": prev.get("last_error"),
                       "last_error_at": prev.get("last_error_at")}
         report["sources"][sid] = parsed_stats

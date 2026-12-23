@@ -1,6 +1,9 @@
 # 來源登錄檔。enabled: false 可暫停某個來源。
 # 第一階段：教育部、青年署（圓夢基金）、臺北市、新北市。
 # title_include：只收標題符合的公告（例如只要簡章，不收錄取名單、契約書）。
+# html_links：通用公告列表，只收標題符合 include 且有徵件用語的連結，再抓內頁全文與簡章 PDF。
+# html_page：單位每年更新的同一個計畫頁，整頁當一筆。
+# tolerate：連續失敗幾天才列為異常（寄信通知），預設 1。
 sources:
   - id: moe_foreign_gov
     name: 教育部國際司｜外國政府與民間機構留學獎學金資訊
@@ -108,4 +111,76 @@ sources:
     organizer: 新北市政府教育局
     type: ntpc_bulletin
     url: https://esa.ntpc.edu.tw/module/elec-bulletin/module/elec-bulletin/ap/newsp
+    enabled: true
+
+  # ---- 第二階段第一批（2026-12-23）：國科會、外交部、青年署、各縣市青年局 ----
+  - id: nstc_sci_calls
+    name: 國科會科教處｜計畫徵求（千里馬、研究生出國等）
+    organizer: 國家科學及技術委員會
+    type: html_links
+    url: https://www.nstc.gov.tw/sci/ch/list/9b874ed7-006b-11e5-aa78-bcaec51ad21b
+    include: 千里馬|博士生赴國外研究|研究生出席國際學術會議|青年暑期營
+    tolerate: 3
+    enabled: true
+
+  - id: mofa_youth_ambassador
+    name: 外交部新聞稿｜國際青年大使、農業青年大使甄選
+    organizer: 外交部
+    type: html_links
+    url: https://www.mofa.gov.tw/News.aspx?n=95&sms=73
+    include: 青年大使
+    tolerate: 3
+    enabled: true
+
+  - id: yda_iyouth_voice
+    name: iYouth voice 青年國際發聲及蹲點研習計畫
+    organizer: 教育部青年發展署
+    type: html_page
+    url: https://www.yda.gov.tw/plan.aspx?p=1020
+    tolerate: 3
+    enabled: true
+
+  - id: taipei_youth_resources
+    name: 臺北市政府青年局｜青年資源（出國、國際類）
+    organizer: 臺北市政府青年局
+    type: html_links
+    url: https://youth.gov.taipei/resources
+    include: 海外|出國|全球行動|國際發展補助|赴[\u4e00-\u9fff]{1,6}(?:實習|研習|交流)
+    tolerate: 3
+    enabled: true
+
+  - id: taipei_youth_intl_grant
+    name: 臺北市政府促進青年國際發展補助
+    organizer: 臺北市政府青年局
+    type: html_page
+    url: https://youth.gov.taipei/services/05eb79e5-46b5-41e5-b1fd-0519d782b04a/29c7e1b7-a470-4be6-a2e7-ce51eeed1595
+    default_city: 臺北市
+    tolerate: 3
+    enabled: true
+
+  - id: ntpc_youth_intl_grant
+    name: 新北市政府青年綜合發展補助｜國際事務
+    organizer: 新北市政府青年局
+    type: html_page
+    url: https://www.youth.ntpc.gov.tw/youth/ch/app/artwebsite/view?module=artwebsite&id=165&serno=3a6bb667-b734-4786-b951-80664bb99720
+    default_city: 新北市
+    tolerate: 3
+    enabled: true
+
+  - id: tycg_youth_intl_grant
+    name: 桃園市政府補助青年參與國際事務
+    organizer: 桃園市政府青年事務局
+    type: html_page
+    url: https://youth.tycg.gov.tw/cp.aspx?n=11647
+    default_city: 桃園市
+    tolerate: 3
+    enabled: true
+
+  - id: kcg_youth_intl_study
+    name: 高雄市政府青年局促進青年國際研修與培訓補助計畫
+    organizer: 高雄市政府青年局
+    type: html_page
+    url: https://youth.kcg.gov.tw/Resource_Content.aspx?n=38&sms=10161&s=13299
+    default_city: 高雄市
+    tolerate: 3
     enabled: true
