@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "detected": "2026-12-23",
+  "field": "deadline",
+  "new": "2027-11-15",
+  "old": "2027-12-15",
+  "round": "9bac307d5bcd",
+  "title": "新北市政府青年綜合發展補助|國際事務"
+ },
+ {
+  "detected": "2026-12-23",
+  "field": "opens",
+  "new": null,
+  "old": "2027-07-01",
+  "round": "9bac307d5bcd",
+  "title": "新北市政府青年綜合發展補助|國際事務"
+ }
+]

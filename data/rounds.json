@@ -10371,7 +10371,7 @@
    }
   ],
   "content_hash": "b3b76930dfb413c2",
-  "deadline": "2027-12-15",
+  "deadline": "2027-11-15",
   "deadline_note": "",
   "deadline_parsed": true,
   "deadline_snippet": "二、第二階段:自116年7月1日至116年11月15日,計畫需於活動開始日1個月前提出申請,並於116年12月15日(含當日)前執行完成",
@@ -10381,7 +10381,7 @@
   "last_checked": "2026-12-23",
   "last_seen": "2026-12-23",
   "link_broken": false,
-  "opens": "2027-07-01",
+  "opens": null,
   "organizer": "新北市政府青年局",
   "pdf_error": null,
   "pdf_url": "https://www.youth.ntpc.gov.tw/userfiles/ch/files/20250205171951826.pdf",
@@ -10393,7 +10393,7 @@
   ],
   "school_deadline": null,
   "source": "ntpc_youth_intl_grant",
-  "status": "upcoming",
+  "status": "open",
   "title": "新北市政府青年綜合發展補助|國際事務",
   "url": "https://www.youth.ntpc.gov.tw/youth/ch/app/artwebsite/view?module=artwebsite&id=165&serno=3a6bb667-b734-4786-b951-80664bb99720"
  },

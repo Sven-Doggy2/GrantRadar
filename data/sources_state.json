@@ -1,6 +1,6 @@
 {
  "kcg_youth_intl_study": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "last_error": "kcg_youth_intl_study: 列表抓到 0 筆，可能改版，今天不更新此來源",
   "last_error_at": "2026-12-23"
  },
@@ -111,7 +111,7 @@
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 93
  },
  "ntpc_doe": {
@@ -125,13 +125,13 @@
   "raw_count": 72
  },
  "ntpc_youth_intl_grant": {
-  "changed": 0,
+  "changed": 2,
   "fail_streak": 0,
   "items": 1,
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 1
  },
  "taipei_doe": {
@@ -151,7 +151,7 @@
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 1
  },
  "taipei_youth_resources": {
@@ -162,15 +162,15 @@
   "last_error_at": null,
   "last_success": "2026-12-23",
   "new": 0,
-  "raw_count": 28
+  "raw_count": 52
  },
  "tycg_youth_intl_grant": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "last_error": "tycg_youth_intl_grant: 列表抓到 0 筆，可能改版，今天不更新此來源",
   "last_error_at": "2026-12-23"
  },
  "yda_iyouth_voice": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "last_error": "yda_iyouth_voice: 列表抓到 0 筆，可能改版，今天不更新此來源",
   "last_error_at": "2026-12-23"
  },
