@@ -9,7 +9,37 @@
   "http": 200,
   "last_checked": "2026-12-23"
  },
+ "https://www.nstc.gov.tw/folksonomy/rfpDetail/1caa781a-078e-4cd6-8710-041534b871bd?l=ch": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.nstc.gov.tw/nstc/attachments/4019f69e-09be-41ce-9ae4-a26d3022dcdc": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
  "https://www.scholarship.moe.gov.tw/scholarship": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.youth.ntpc.gov.tw/userfiles/ch/files/20250205171951826.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://www.youth.ntpc.gov.tw/youth/ch/app/artwebsite/view?module=artwebsite&id=165&serno=3a6bb667-b734-4786-b951-80664bb99720": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://youth.gov.taipei/api/v1/file.download?file_id=f0d479b4-915e-4cce-8dd3-ed799eafd4b1": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-23"
+ },
+ "https://youth.gov.taipei/services/05eb79e5-46b5-41e5-b1fd-0519d782b04a/29c7e1b7-a470-4be6-a2e7-ce51eeed1595": {
   "fails": 0,
   "http": 200,
   "last_checked": "2026-12-23"

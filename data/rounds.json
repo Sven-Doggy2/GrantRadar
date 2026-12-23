@@ -2747,6 +2747,85 @@
   "title": "歐盟兼比利時地區",
   "url": "https://depart.moe.edu.tw/ED2500/News2.aspx?n=705BE728E39B547B&sms=93469B33B0B9D12E"
  },
+ "262034379253": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "phd+master+phd",
+    "snippet": "1. 研習學員需為在學之碩、博士班學生 / 2. 須為本會認可之國內大學院校在學之碩士生或博士生 / 2. 須為本會認可之國內大學院校在學之碩士生或博士生",
+    "type": "level",
+    "value": [
+     "phd",
+     "master"
+    ]
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_age_limit",
+    "snippet": "簡章資格段未寫年齡限制",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_city_limit",
+    "snippet": "未限定縣市",
+    "type": "city",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   },
+   {
+    "hard": false,
+    "op": "note",
+    "parsed": true,
+    "rule": "language_keyword",
+    "snippet": "5. 須具備英語或德語相當於CEFR B2 (含)以上之等級(3年內之證明文件)英語及德語測驗門檻成績參考標準請參閱附錄第一項。",
+    "type": "language",
+    "value": "有語言能力門檻"
+   }
+  ],
+  "content_hash": "d8ccc11e31597c90",
+  "deadline": "2027-01-25",
+  "deadline_note": "",
+  "deadline_parsed": true,
+  "deadline_snippet": "11. 推薦機構(就讀學校)於線上彙整送出後,於 116年 1月 25日(週一)前備函檢附申請清冊一式二份,向本會提出申請",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "262034379253",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "國家科學及技術委員會",
+  "pdf_error": null,
+  "pdf_url": "https://www.nstc.gov.tw/nstc/attachments/4019f69e-09be-41ce-9ae4-a26d3022dcdc",
+  "program_id": "1e4ccc8c73",
+  "program_title": "2027台德NSTC-DAAD青年暑期營計畫20270125截止申請",
+  "published": "2027-01-25",
+  "purpose": [
+   "research"
+  ],
+  "school_deadline": null,
+  "source": "nstc_sci_calls",
+  "status": "open",
+  "title": "2027台德(NSTC-DAAD) 青年暑期營計畫 (2027/01/25 截止申請)",
+  "url": "https://www.nstc.gov.tw/folksonomy/rfpDetail/1caa781a-078e-4cd6-8710-041534b871bd?l=ch"
+ },
  "2928930795cc": {
   "category": "(四)文化及藝術交流",
   "channel": "self",
@@ -10240,6 +10319,84 @@
   "title": "韓國",
   "url": "https://depart.moe.edu.tw/ED2500/News2.aspx?n=E6019D6FE75132E8&sms=CEC92759D6B06B2D"
  },
+ "9bac307d5bcd": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "壹、補助對象:\n一、學校:新北市(以下簡稱本市)境內公私立高中職及大專院校。\n二、團體:申請本補助時已進駐於本局各青創基地之青創團隊,或於本市或中央主管機關登記設立一年以上,且正常運作之政府登記立案之人民團體,但不包含政黨。\n三、個人:設籍",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_age_limit",
+    "snippet": "簡章資格段未寫年齡限制",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "this_city",
+    "snippet": "補助之申請資格如下: (一)學校:新北市(以下簡稱本市)境內公私立高中職及大專院校,或該學校之學生社團、學生自治組織及學生志願服務隊。 大專院",
+    "type": "city",
+    "value": [
+     "新北市"
+    ]
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   },
+   {
+    "hard": false,
+    "op": "note",
+    "parsed": true,
+    "rule": "economic_keyword",
+    "snippet": "制: 1.具公益性質。 2.以弱勢族群、身心障礙、低收入戶、原住民、新住民或新住民二代青年,為參與活動之對象",
+    "type": "economic",
+    "value": "依家庭經濟條件有不同補助或名額"
+   }
+  ],
+  "content_hash": "b3b76930dfb413c2",
+  "deadline": "2027-12-15",
+  "deadline_note": "",
+  "deadline_parsed": true,
+  "deadline_snippet": "二、第二階段:自116年7月1日至116年11月15日,計畫需於活動開始日1個月前提出申請,並於116年12月15日(含當日)前執行完成",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "9c6a90b1f9a7",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": "2027-07-01",
+  "organizer": "新北市政府青年局",
+  "pdf_error": null,
+  "pdf_url": "https://www.youth.ntpc.gov.tw/userfiles/ch/files/20250205171951826.pdf",
+  "program_id": "4643e9a231",
+  "program_title": "新北市政府青年綜合發展補助｜國際事務",
+  "published": null,
+  "purpose": [
+   "contest"
+  ],
+  "school_deadline": null,
+  "source": "ntpc_youth_intl_grant",
+  "status": "upcoming",
+  "title": "新北市政府青年綜合發展補助|國際事務",
+  "url": "https://www.youth.ntpc.gov.tw/youth/ch/app/artwebsite/view?module=artwebsite&id=165&serno=3a6bb667-b734-4786-b951-80664bb99720"
+ },
  "9e0abf5e3454": {
   "channel": "school",
   "conditions": [
@@ -11240,6 +11397,84 @@
   "title": "德國智慧交通與工業4.0(MJ-9-4)",
   "topic": "智慧製造與工程實作",
   "url": "https://twpathfinder.yda.gov.tw/overview1517"
+ },
+ "b4f520428fcd": {
+  "channel": "self",
+  "conditions": [
+   {
+    "hard": true,
+    "op": null,
+    "parsed": false,
+    "rule": "none",
+    "snippet": "一、 補助對象\n(一) 學校:設立於臺北市(以下簡稱本市)之公私立大學、專科學校及高級中等學校。\n(二) 團體:本市轄區內經本市或中央主管機關核准立案達一年以上之人民團體及財團法人。\n(三) 個人:本市設籍、求學或就業之十五歲至四十五歲之自",
+    "type": "level",
+    "value": null
+   },
+   {
+    "hard": false,
+    "op": null,
+    "parsed": true,
+    "rule": "no_age_limit",
+    "snippet": "簡章資格段未寫年齡限制",
+    "type": "age",
+    "value": null
+   },
+   {
+    "hard": true,
+    "op": "in",
+    "parsed": true,
+    "rule": "this_city",
+    "snippet": "、 補助對象 (一) 學校:設立於臺北市(以下簡稱本市)之公私立大學、專科學校及高級中等學校。 (二) 團體:本市轄區內經本市或中央主管機關核",
+    "type": "city",
+    "value": [
+     "臺北市"
+    ]
+   },
+   {
+    "hard": false,
+    "op": "eq",
+    "parsed": true,
+    "rule": "default_self",
+    "snippet": "簡章未提到須經學校",
+    "type": "channel",
+    "value": "self"
+   },
+   {
+    "hard": false,
+    "op": "note",
+    "parsed": true,
+    "rule": "economic_keyword",
+    "snippet": "具公益性質之教育、文化、社會福利團體。 2. 具低收入戶、中低收入戶、領有身心障礙證明、原住民、新住民及新",
+    "type": "economic",
+    "value": "依家庭經濟條件有不同補助或名額"
+   }
+  ],
+  "content_hash": "858d417443796f38",
+  "deadline": null,
+  "deadline_note": "",
+  "deadline_parsed": false,
+  "deadline_snippet": "",
+  "detail_url": null,
+  "first_seen": "2026-12-23",
+  "id": "b4f520428fcd",
+  "last_checked": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "link_broken": false,
+  "opens": null,
+  "organizer": "臺北市政府青年局",
+  "pdf_error": null,
+  "pdf_url": "https://youth.gov.taipei/api/v1/file.download?file_id=f0d479b4-915e-4cce-8dd3-ed799eafd4b1",
+  "program_id": "95efd6283a",
+  "program_title": "臺北市政府促進青年國際發展補助",
+  "published": null,
+  "purpose": [
+   "contest"
+  ],
+  "school_deadline": null,
+  "source": "taipei_youth_intl_grant",
+  "status": "rolling",
+  "title": "臺北市政府促進青年國際發展補助",
+  "url": "https://youth.gov.taipei/services/05eb79e5-46b5-41e5-b1fd-0519d782b04a/29c7e1b7-a470-4be6-a2e7-ce51eeed1595"
  },
  "b5fc34a2f74f": {
   "channel": "school",

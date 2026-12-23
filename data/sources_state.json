@@ -1,15 +1,22 @@
 {
+ "kcg_youth_intl_study": {
+  "fail_streak": 1,
+  "last_error": "kcg_youth_intl_study: 列表抓到 0 筆，可能改版，今天不更新此來源",
+  "last_error_at": "2026-12-23"
+ },
  "moe_eu": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 8,
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 8,
+  "new": 5,
   "raw_count": 20
  },
  "moe_foreign_gov": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 23,
   "last_error": null,
   "last_error_at": null,
@@ -19,24 +26,27 @@
  },
  "moe_gov_exam": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 7,
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 7,
+  "new": 3,
   "raw_count": 20
  },
  "moe_overseas_america": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 9,
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 9,
+  "new": 0,
   "raw_count": 9
  },
  "moe_overseas_asia": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 10,
   "last_error": null,
   "last_error_at": null,
@@ -46,6 +56,7 @@
  },
  "moe_overseas_europe": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 8,
   "last_error": null,
   "last_error_at": null,
@@ -55,15 +66,17 @@
  },
  "moe_overseas_oceania": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 1,
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 1,
+  "new": 0,
   "raw_count": 1
  },
  "moe_scholarship": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 2,
   "last_error": null,
   "last_error_at": null,
@@ -73,15 +86,37 @@
  },
  "moe_top100": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 4,
   "last_error": null,
   "last_error_at": null,
   "last_success": "2026-12-23",
-  "new": 4,
+  "new": 1,
   "raw_count": 20
+ },
+ "mofa_youth_ambassador": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 0,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 0,
+  "raw_count": 1708
+ },
+ "nstc_sci_calls": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 1,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 93
  },
  "ntpc_doe": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 1,
   "last_error": null,
   "last_error_at": null,
@@ -89,8 +124,19 @@
   "new": 0,
   "raw_count": 72
  },
+ "ntpc_youth_intl_grant": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 1,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 1
+ },
  "taipei_doe": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 0,
   "last_error": null,
   "last_error_at": null,
@@ -98,8 +144,39 @@
   "new": 0,
   "raw_count": 50
  },
+ "taipei_youth_intl_grant": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 1,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 1,
+  "raw_count": 1
+ },
+ "taipei_youth_resources": {
+  "changed": 0,
+  "fail_streak": 0,
+  "items": 0,
+  "last_error": null,
+  "last_error_at": null,
+  "last_success": "2026-12-23",
+  "new": 0,
+  "raw_count": 28
+ },
+ "tycg_youth_intl_grant": {
+  "fail_streak": 1,
+  "last_error": "tycg_youth_intl_grant: 列表抓到 0 筆，可能改版，今天不更新此來源",
+  "last_error_at": "2026-12-23"
+ },
+ "yda_iyouth_voice": {
+  "fail_streak": 1,
+  "last_error": "yda_iyouth_voice: 列表抓到 0 筆，可能改版，今天不更新此來源",
+  "last_error_at": "2026-12-23"
+ },
  "yda_pathfinder_1517": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 43,
   "last_error": null,
   "last_error_at": null,
@@ -109,6 +186,7 @@
  },
  "yda_pathfinder_1830": {
   "changed": 0,
+  "fail_streak": 0,
   "items": 111,
   "last_error": null,
   "last_error_at": null,
