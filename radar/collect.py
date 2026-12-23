@@ -88,7 +88,8 @@ def collect(src: dict, renderer_factory=fetch.Renderer) -> tuple[list[dict], int
         return [item], 1
     if t == "html_links":
         html = _get_html(src, src["url"], renderer_factory)
-        links = html_generic.find_links(html, src["url"], src["include"])[: src.get("max_items", 8)]
+        call = re.compile(src["call"]) if src.get("call") else html_generic.CALL  # 徵件用語可依來源改
+        links = html_generic.find_links(html, src["url"], src["include"], call)[: src.get("max_items", 8)]
         items = []
         for ln in links:
             it = _base_item(src)

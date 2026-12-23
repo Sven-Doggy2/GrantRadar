@@ -82,3 +82,14 @@ def test_tolerate_waits_for_consecutive_failures(tmpdata):
     ok = lambda s: ([{"source": "kcg", "organizer": "x", "title": "t", "url": "https://k/p", "text": "", "kind": "page"}], 1)
     pipeline.run(src, ok, today=date(2026, 12, 23), do_links=False)
     assert pipeline.load("sources_state.json", {})["kcg"]["fail_streak"] == 0
+
+
+def test_custom_call_words(monkeypatch):
+    html = ('<html><body><ul><li>2026-01-10 <a href="/fe2026">法國在台協會 2026 年留法精英獎學金 France Excellence</a></li>'
+            '</ul></body></html>')
+    monkeypatch.setattr(fetch, "get", lambda url: html if url.endswith("bourses") else "<main>x</main>")
+    src = {"id": "cf", "type": "html_links", "organizer": "法國在台協會", "url": "https://t.example/bourses",
+           "include": "留法精英"}
+    assert collect.collect(src)[0] == []  # 預設徵件用語找不到
+    items, _ = collect.collect({**src, "call": "獎學金"})
+    assert [i["title"] for i in items] == ["法國在台協會 2026 年留法精英獎學金 France Excellence"]

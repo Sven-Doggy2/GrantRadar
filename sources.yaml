@@ -290,3 +290,90 @@ sources:
     channel: school   # 經合作學校窗口申請
     tolerate: 3
     enabled: true
+
+  # ---- 第三批（2026-12-23）：交流協會、學海、法國、歐洲與其他外國政府獎學金 ----
+  - id: koryu_tw_news
+    name: 日本台灣交流協會｜最新消息（獎學金招募）
+    organizer: 日本台灣交流協會
+    type: html_links
+    url: https://www.koryu.or.jp/tw/news/
+    include: 獎學金|留學
+    tolerate: 3
+    enabled: true
+
+  - id: moe_xuehai_news
+    name: 教育部學海計畫系列｜最新消息（學海飛颺、惜珠、築夢）
+    organizer: 教育部
+    type: html_links
+    url: https://www.studyabroad.moe.gov.tw/new/index/index
+    include: 學海
+    channel: school   # 由就讀學校甄選
+    tolerate: 3
+    enabled: true
+
+  - id: campusfrance_taiwan
+    name: 法國在台協會｜留法精英獎學金（France Excellence）
+    organizer: 法國在台協會（Campus France Taiwan）
+    type: html_links
+    url: https://www.taiwan.campusfrance.org/bourses
+    include: France Excellence|留法精英
+    call: 獎學金|申請|徵件
+    tolerate: 3
+    enabled: true
+
+  - id: france_eiffel
+    name: France Excellence Eiffel 艾菲爾獎學金（由法國學校提名）
+    organizer: 法國歐洲事務暨外交部（Campus France）
+    type: html_page
+    url: https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program
+    tolerate: 3
+    enabled: true
+
+  - id: swiss_excellence
+    name: Swiss Government Excellence Scholarships 瑞士政府卓越獎學金（博士、研究）
+    organizer: 瑞士聯邦外國學生獎學金委員會（FCS）
+    type: html_page
+    url: https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships
+    tolerate: 3
+    enabled: true
+
+  - id: erasmus_mundus
+    name: Erasmus Mundus 聯合碩士獎學金（向各課程申請）
+    organizer: 歐盟 Erasmus+ 計畫
+    type: html_page
+    url: https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters
+    tolerate: 3
+    enabled: true
+
+  - id: nl_scholarship
+    name: NL Scholarship 荷蘭獎學金（向參與學校申請）
+    organizer: 荷蘭教育文化科學部（Nuffic）
+    type: html_page
+    url: https://www.studyinnl.org/finances/nl-scholarship
+    tolerate: 3
+    enabled: true
+
+  - id: australia_rtp
+    name: Australia Research Training Program（RTP）研究訓練計畫獎學金（向各大學申請）
+    organizer: 澳洲政府教育部
+    type: html_page
+    url: https://www.education.gov.au/research-block-grants/research-training-program
+    tolerate: 3
+    enabled: true
+
+  - id: astar_singa
+    name: Singapore International Graduate Award（SINGA）新加坡博士獎學金
+    organizer: 新加坡科技研究局 A*STAR
+    type: html_page
+    url: https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa
+    tolerate: 3
+    enabled: true
+
+  - id: turkiye_burslari
+    name: Türkiye Burslari 土耳其政府獎學金｜申請時程
+    organizer: 土耳其政府 YTB
+    type: html_page
+    url: https://www.turkiyeburslari.gov.tr/calendar
+    render: true
+    tolerate: 3
+    enabled: true
