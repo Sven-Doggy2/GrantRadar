@@ -1,10 +1,13 @@
-# 每天台灣時間 06:00（UTC 22:00）抓取、更新資料、發布網站。
+# 每天台灣時間 06:23（UTC 22:23）抓取、更新資料、發布網站；08:53 再排一次備援。
+# 避開整點：GitHub 說整點負載高，排程可能延遲或被丟掉。
+# 備援那次若今天已更新就直接略過，不會重抓。
 # 公開程式庫使用 GitHub 標準執行環境免費。
 name: daily-update
 
 on:
   schedule:
-    - cron: "0 22 * * *"
+    - cron: "23 22 * * *"
+    - cron: "53 0 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -15,7 +18,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      done_today: ${{ steps.c.outputs.done_today }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        name: 今天是否已更新
+        run: |
+          today=$(TZ=Asia/Taipei date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"today\":\"$today\"" site/data.json; then
+            echo "done_today=true" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: check
+    if: needs.check.outputs.done_today != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 50  # 來源變多（2026-12 約 40 個），抓取約 20 分鐘
     steps:
