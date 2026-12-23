@@ -72,6 +72,12 @@ def test_full_run(tmpdata):
     assert yda["deadline"] == "2026-12-10" and yda["country"] == "美國"
     assert pipeline.compute_status(yda, date(2026, 12, 22)) == "closed"
     assert (tmpdata / "site" / "data.json").exists()
+    # 補助地點：標題、國家欄位都讀得出來；網站資料附上區域對照
+    loc = lambda r: next(c for c in r["conditions"] if c["type"] == "location")
+    assert loc(pl)["value"] == ["波蘭"] and loc(ko)["value"] == ["韓國"] and loc(yda)["value"] == ["美國"]
+    import json
+    site = json.loads((tmpdata / "site" / "data.json").read_text("utf-8"))
+    assert "德國" in site["labels"]["regions"]["歐洲"]
 
 
 def test_status_rules():

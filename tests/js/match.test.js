@@ -69,3 +69,40 @@ test("讀不出來的硬條件判可能符合", () => {
   const c = { type: "level", op: null, value: null, hard: true, parsed: false };
   assert.equal(M.classify(round([c]), user()).group, "maybe");
 });
+
+// ---------- 補助地點 ----------
+const REG = { 亞洲: ["日本", "韓國", "新加坡", "土耳其"], 東南亞: ["新加坡"], 歐洲: ["德國", "法國", "英國", "土耳其"],
+  歐盟: ["德國", "法國"], 北美洲: ["美國", "加拿大"], 中南美洲: ["巴拉圭"], 美洲: ["美國", "加拿大", "巴拉圭"] };
+const loc = (value, extra = {}) => ({ type: "location", op: "in", value, hard: true, parsed: true, ...extra });
+
+test("補助地點：沒選地方就不影響", () => {
+  M.setRegions(REG);
+  assert.equal(M.evalCond(loc(["日本"]), user({}), round([])), "skip");
+  assert.equal(M.classify(round([loc(["日本"])]), user({})).group, "yes");
+});
+
+test("補助地點：國家與區域的對應", () => {
+  M.setRegions(REG);
+  const u = (place) => user({ place });
+  assert.equal(M.evalCond(loc(["日本"]), u("日本"), round([])), "match");
+  assert.equal(M.evalCond(loc(["日本"]), u("韓國"), round([])), "fail");
+  assert.equal(M.evalCond(loc(["日本"]), u("亞洲"), round([])), "match");      // 想去亞洲，日本在亞洲
+  assert.equal(M.evalCond(loc(["日本"]), u("東南亞"), round([])), "fail");
+  assert.equal(M.evalCond(loc(["歐洲"]), u("德國"), round([])), "match");      // 補助限歐洲，德國在內
+  assert.equal(M.evalCond(loc(["歐盟"]), u("英國"), round([])), "fail");
+  assert.equal(M.evalCond(loc(["歐盟"]), u("歐洲"), round([])), "match");      // 兩個區域有交集
+  assert.equal(M.evalCond(loc(["美洲"]), u("北美洲"), round([])), "match");
+  assert.equal(M.evalCond(loc(["奧地利", "捷克"]), u("捷克"), round([])), "match");
+  assert.equal(M.evalCond(loc(["土耳其"]), u("歐洲"), round([])), "match");    // 跨區國家兩邊都算
+});
+
+test("補助地點：讀不出來算可能符合，不限地點算符合", () => {
+  M.setRegions(REG);
+  const u = user({ place: "德國" });
+  assert.equal(M.evalCond(loc(null, { parsed: false }), u, round([])), "unknown");
+  assert.equal(M.evalCond(loc(null, { any: true }), u, round([])), "match");
+  assert.equal(M.evalCond(loc(["日本"], { open: true }), u, round([])), "unknown");
+  const res = M.classify(round([loc(["日本"])]), u);
+  assert.equal(res.group, "no");
+  assert.equal(res.fails[0].label, "補助地點");
+});

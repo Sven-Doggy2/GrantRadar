@@ -4,6 +4,8 @@
 # html_links：通用公告列表，只收標題符合 include 且有徵件用語的連結，再抓內頁全文與簡章 PDF。
 # html_page：單位每年更新的同一個計畫頁，整頁當一筆。
 # tolerate：連續失敗幾天才列為異常（寄信通知），預設 1。
+# location：整個來源都限定的補助地點（國家或區域，"any" 表示確定不限）；沒寫就從國家欄位或標題讀。
+# location_schools：只限指定學校或課程（只顯示提示，不拿來比對）。
 sources:
   - id: moe_foreign_gov
     name: 教育部國際司｜外國政府與民間機構留學獎學金資訊
@@ -239,6 +241,7 @@ sources:
     organizer: 學術交流基金會（Fulbright Taiwan）
     type: html_page
     url: https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/
+    location: 美國
     tolerate: 3
     enabled: true
 
@@ -342,6 +345,7 @@ sources:
     organizer: 歐盟 Erasmus+ 計畫
     type: html_page
     url: https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters
+    location: 歐洲
     tolerate: 3
     enabled: true
 

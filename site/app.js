@@ -11,7 +11,10 @@ const STATUS = {
   closing: ["即將截止", "st-closing"], open: ["開放中", "st-open"], upcoming: ["尚未開放（預告）", "st-up"],
   rolling: ["依公告", "st-roll"], closed: ["已截止", "st-closed"],
 };
-const { classify, purposeHit, normCity } = window.GrantMatch;
+const { classify, purposeHit, normCity, setRegions } = window.GrantMatch;
+// 選單上的區域與國家分組（區域「歐盟」「美洲」只用在補助端，選單不列）
+const PICK_REGIONS = ["亞洲", "東南亞", "歐洲", "北美洲", "中南美洲", "大洋洲", "非洲"];
+const COUNTRY_GROUPS = ["亞洲", "歐洲", "北美洲", "中南美洲", "大洋洲", "非洲"];
 let DATA = null;
 
 // ---------- 日期 ----------
@@ -45,7 +48,7 @@ function readForm() {
   const ageV = $("#age").value.trim();
   return {
     level: $("#level").value, age: ageV === "" ? null : Number(ageV), birth: $("#birth").value || null,
-    purposes: sel, city: normCity($("#city").value), due: $("#due").value, channel: $("#channel").value, today: todayTaipei(),
+    purposes: sel, city: normCity($("#city").value), place: $("#place").value, due: $("#due").value, channel: $("#channel").value, today: todayTaipei(),
   };
 }
 function validate(u) {
@@ -56,7 +59,7 @@ function validate(u) {
 }
 function toHash(u) {
   const p = new URLSearchParams();
-  for (const k of ["level", "age", "birth", "city", "due", "channel"]) if (u[k] !== null && u[k] !== "") p.set(k, u[k]);
+  for (const k of ["level", "age", "birth", "city", "place", "due", "channel"]) if (u[k] !== null && u[k] !== "") p.set(k, u[k]);
   if (u.purposes.length) p.set("p", u.purposes.join(","));
   return "#" + p.toString();
 }
@@ -67,6 +70,7 @@ function fromHash() {
   $("#age").value = p.get("age") || "";
   $("#birth").value = p.get("birth") || "";
   $("#city").value = normCity(p.get("city") || "");
+  $("#place").value = p.get("place") || "";
   $("#due").value = p.get("due") || "";
   $("#channel").value = p.get("channel") || "";
   const ps = (p.get("p") || "").split(",");
@@ -124,13 +128,19 @@ function card(r, res, u) {
   const schoolNote = r.channel === "school"
     ? `<div class="warn">要經學校推薦。${r.school_deadline ? `簡章寫學生要在 ${roc(r.school_deadline)} 前向學校申請；` : ""}各校校內截止日通常比官方早，請洽學校承辦老師。</div>` : "";
   const where = [r.country, r.city_abroad].filter(Boolean).join("・");
+  const loc = cond("location");
+  const locText = !loc || !loc.parsed ? "簡章未讀出，請看簡章"
+    : loc.any ? "不限地點" : `限${loc.value.join("、")}`;
+  const locTag = loc && loc.parsed && !loc.any ? `<span class="loc">${esc(loc.value.join("、"))}</span>` : "";
+  const schools = loc && loc.schools ? "（只限指定學校或課程，請看簡章）" : "";
   return `<article class="card">
-    <div class="head"><span class="st ${st[1]}">${st[0]}</span>${badge}${other ? `<span class="fit other">不在你勾的類型</span>` : ""}</div>
+    <div class="head"><span class="st ${st[1]}">${st[0]}</span>${locTag}${badge}${other ? `<span class="fit other">不在你勾的類型</span>` : ""}</div>
     <h3>${esc(r.title)}</h3>
     <p class="org">${esc(r.organizer)}</p>
     <dl>
       <dt>截止日</dt><dd>${esc(dl)}${r.deadline_note ? `<br><small>${esc(r.deadline_note)}</small>` : ""}</dd>
       <dt>對象</dt><dd>${esc(targetSummary(r))}</dd>
+      <dt>補助地點</dt><dd>${esc(locText + schools)}${loc && loc.parsed && loc.rule === "title" ? "<small>（程式依標題判斷）</small>" : ""}</dd>
       ${kinds ? `<dt>類型</dt><dd>${esc(kinds)}<small>（程式依標題自動判斷，可能不準）</small></dd>` : ""}
       ${where || r.period ? `<dt>期間與地點</dt><dd>${esc([r.period, where].filter(Boolean).join("；"))}</dd>` : ""}
       ${r.quota ? `<dt>名額</dt><dd>${esc(r.quota)}</dd>` : ""}
@@ -198,6 +208,15 @@ function init(data) {
   $("#purposes").innerHTML = Object.entries(P).map(([k, v]) =>
     `<label class="chip"><input type="checkbox" value="${k}"> ${esc(v)}</label>`).join("");
   $("#city").innerHTML += data.labels.cities.map((c) => `<option>${esc(c)}</option>`).join("");
+  const R = data.labels.regions || {};
+  setRegions(R);
+  const seen = new Set();
+  let opts = `<optgroup label="區域">${PICK_REGIONS.filter((x) => R[x]).map((x) => `<option>${esc(x)}</option>`).join("")}</optgroup>`;
+  for (const g of COUNTRY_GROUPS) {
+    const cs = (R[g] || []).filter((c) => !seen.has(c) && seen.add(c));
+    if (cs.length) opts += `<optgroup label="${esc(g)}國家">${cs.map((c) => `<option>${esc(c)}</option>`).join("")}</optgroup>`;
+  }
+  $("#place").innerHTML += opts;
   $("#meta").textContent = `資料更新：${data.generated_at.replace("T", " ")}（台灣時間）`;
   if (SISTER_SITE.url) $("#sister").innerHTML = `・<a href="${esc(SISTER_SITE.url)}" target="_blank" rel="noopener">${esc(SISTER_SITE.name)}</a>`;
   $("#level").addEventListener("change", () => {

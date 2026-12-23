@@ -56,6 +56,12 @@
         <div id="purposes" class="chips"></div>
       </fieldset>
 
+      <div class="row">
+        <label for="place">想去的國家或地區 <span class="req">選填</span></label>
+        <select id="place"><option value="">不限（不比對地點）</option></select>
+        <p class="hint">有些補助只能去特定國家或地區。選了之後，補助明確限定的地方跟你選的不同，才會判不符合；讀不出地點的算「可能符合」。</p>
+      </div>
+
       <div class="row" id="city-row">
         <label for="city">就讀學校所在縣市 <span class="req" id="city-req">國高中生必填</span></label>
         <select id="city"><option value="">請選擇</option></select>
@@ -106,6 +112,7 @@
       <li><b>可能符合：</b>你符合讀得出來的條件，但有些條件我們讀不出來，標成「請看簡章」。我們不會因為讀不出來就把補助藏起來。</li>
       <li>簡章寫「為佳」「優先」「亦可」或有例外、只填年齡而剛好在年齡邊界、身分選項跟簡章用語對不上時，一律算「可能符合」，不會判成不符合。</li>
       <li><b>不符合：</b>至少有一項讀得很確定的必要條件不符合，展開可以看到是哪一項。明年升年級後也許就能申請。</li>
+      <li><b>補助地點：</b>從官方資料的國家欄位或公告標題讀出。選了想去的地方時，補助限定的國家或區域跟你選的沒有交集，才判不符合（例如補助限歐洲、你選德國，算符合）；讀不出地點的算可能符合。</li>
       <li><b>經學校推薦</b>的補助，學校內部的截止日通常比官方早，請先問學校承辦老師。</li>
     </ul>
   </section>

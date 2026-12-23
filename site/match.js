@@ -2,7 +2,25 @@
    原則：讀不準的條件一律算「可能符合」，只有讀得很確定才判「不符合」。 */
 "use strict";
 (function (root) {
-  const TYPE_NAME = { level: "身分年級", age: "年齡", birth: "出生日期", city: "就讀縣市" };
+  const TYPE_NAME = { level: "身分年級", age: "年齡", birth: "出生日期", city: "就讀縣市", location: "補助地點" };
+  // 區域 → 國家（由 data.json 的 labels.regions 提供）
+  let REGIONS = {};
+  function setRegions(r) { REGIONS = r || {}; }
+  const membersOf = (p) => (REGIONS[p] ? REGIONS[p] : [p]);
+  // 補助地點與學生想去的地方有沒有交集：國家相同、國家在區域內、或兩個區域有共同國家
+  function placesMeet(grantPlaces, want) {
+    const w = new Set(membersOf(want));
+    return grantPlaces.some((g) => g === want || membersOf(g).some((x) => w.has(x)));
+  }
+
+  // 只有補助明確限定地點、而且學生選的地方不在其中，才判不符合
+  function evalLocation(c, u) {
+    if (!u.place) return "skip";            // 學生沒選地點：不影響
+    if (!c.parsed) return "unknown";        // 讀不出補助地點：可能符合
+    if (c.any || !has(c.value)) return "match";
+    if (placesMeet(c.value, u.place)) return "match";
+    return c.open ? "unknown" : "fail";
+  }
   // 選單上的身分跟簡章用語對不上時，視為「可能符合」的相近身分
   const LEVEL_NEAR = {
     vc13: ["sh1", "sh2", "sh3"], // 五專前三年與高中職同年齡層，常被一起列入
@@ -64,6 +82,7 @@
       if (res.includes("unknown")) return "unknown";
       return "fail";
     }
+    if (c.type === "location") return evalLocation(c, u);
     if (!["level", "age", "birth", "city"].includes(c.type)) return "skip";
     if (!c.parsed) return c.hard ? "unknown" : "skip";
     if (!has(c.value)) return "match"; // 讀得出來，而且沒有限制
@@ -121,7 +140,7 @@
     return r.purpose.some((p) => sel.includes(p));
   }
 
-  const api = { TYPE_NAME, LEVEL_NEAR, evalCond, classify, purposeHit, ageAt, addYears, normCity, birthRange };
+  const api = { TYPE_NAME, LEVEL_NEAR, evalCond, classify, purposeHit, ageAt, addYears, normCity, birthRange, setRegions, placesMeet };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GrantMatch = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);

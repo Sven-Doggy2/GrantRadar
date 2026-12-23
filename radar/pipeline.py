@@ -17,7 +17,7 @@ from pathlib import Path
 
 import yaml
 
-from . import extract, fetch
+from . import extract, fetch, location
 from .dates import now_taipei, today_taipei
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -306,6 +306,9 @@ def run(sources: list[dict], collect_fn, today: date | None = None, get_pdf_text
                       "last_error_at": prev.get("last_error_at")}
         report["sources"][sid] = parsed_stats
 
+    # 補助地點：每次依目前規則重算（含已截止、不再重抓簡章的舊梯次）
+    location.apply(rounds, sources)
+
     # 狀態與三年保留
     for rid in list(rounds):
         r = rounds[rid]
@@ -345,7 +348,8 @@ def write_site(rounds, changes, state, report, today):
         "rounds": public,
         "today_changes": {"new": report["new"], "changed": report["changed"]},
         "sources": {k: {"last_success": v.get("last_success"), "items": v.get("items")} for k, v in state.items()},
-        "labels": {"levels": extract.LEVELS, "purposes": extract.PURPOSES, "cities": extract.CITIES},
+        "labels": {"levels": extract.LEVELS, "purposes": extract.PURPOSES, "cities": extract.CITIES,
+                   **location.labels()},
     }
     (SITE / "data.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":"), default=str), "utf-8")
 

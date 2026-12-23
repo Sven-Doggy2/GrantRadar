@@ -54,3 +54,4 @@ dt { color:var(--muted); } dd { margin:0; }
 .foot { color:var(--muted); font-size:.85rem; padding:20px 0 40px; }
 .sign { font-weight:600; }
 @media (max-width:560px) { dl { grid-template-columns: 5.5em 1fr; } select, input { min-width: 0; width:100%; } }
+.loc { font-size:.8rem; padding:2px 8px; border-radius:999px; background:#f3e8ff; color:#6639ba; }
