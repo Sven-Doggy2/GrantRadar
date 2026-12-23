@@ -14,5 +14,21 @@
   "old": "2027-07-01",
   "round": "9bac307d5bcd",
   "title": "新北市政府青年綜合發展補助|國際事務"
+ },
+ {
+  "detected": "2026-12-23",
+  "field": "content_hash",
+  "new": "d4d21e8bb581d29c",
+  "old": "56a5dee47bb19a40",
+  "round": "fa5c2bd6e294",
+  "title": "2027/28年度台達英國Chevening氣候獎學金開放申請 08/25/2026 人才培育"
+ },
+ {
+  "detected": "2026-12-23",
+  "field": "content_hash",
+  "new": "42b9d0b3b016a9b2",
+  "old": "d3d216e07364deef",
+  "round": "ce9a26676144",
+  "title": "國合會大專青年海外技術協助服務計畫(海外實習)"
  }
 ]

@@ -13340,7 +13340,7 @@
   "url": "https://twpathfinder.yda.gov.tw/overview1830"
  },
  "ce9a26676144": {
-  "channel": "self",
+  "channel": "school",
   "conditions": [
    {
     "hard": true,
@@ -13377,13 +13377,13 @@
     "hard": false,
     "op": "eq",
     "parsed": true,
-    "rule": "default_self",
-    "snippet": "簡章未提到須經學校",
+    "rule": "source_fixed",
+    "snippet": "",
     "type": "channel",
-    "value": "self"
+    "value": "school"
    }
   ],
-  "content_hash": "d3d216e07364deef",
+  "content_hash": "42b9d0b3b016a9b2",
   "deadline": "2025-12-19",
   "deadline_note": "",
   "deadline_parsed": true,
@@ -16633,7 +16633,7 @@
     "value": "self"
    }
   ],
-  "content_hash": "56a5dee47bb19a40",
+  "content_hash": "d4d21e8bb581d29c",
   "deadline": null,
   "deadline_note": "",
   "deadline_parsed": false,
