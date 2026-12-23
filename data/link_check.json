@@ -10,8 +10,8 @@
   "last_checked": "2026-12-23"
  },
  "https://depart.moe.edu.tw/ed2500/News.aspx?n=92DC002FDE1CC633&sms=CF7FFA69EB91FF61": {
-  "fails": 1,
-  "http": 0,
+  "fails": 0,
+  "http": 200,
   "last_checked": "2026-12-23"
  },
  "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters": {

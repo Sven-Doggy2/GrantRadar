@@ -166,7 +166,7 @@
  },
  "moe_eu": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 0,
   "items": 8,
   "last_error": "moe_eu: 抓取失敗 https://depart.moe.edu.tw/ed2500/News.aspx?n=2DA7BE834C6A36C0&sms=46DA3F83A5E330C9: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
   "last_error_at": "2026-12-23",
@@ -186,7 +186,7 @@
  },
  "moe_gov_exam": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 0,
   "items": 7,
   "last_error": "moe_gov_exam: 抓取失敗 https://depart.moe.edu.tw/ed2500/News.aspx?n=29F7AD884910857E&sms=8DA11FD1DE495B19: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
   "last_error_at": "2026-12-23",
@@ -196,7 +196,7 @@
  },
  "moe_overseas_america": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 0,
   "items": 9,
   "last_error": "moe_overseas_america: 抓取失敗 https://depart.moe.edu.tw/ed2500/News2.aspx?n=3A77318D7FD67DC3&sms=ECD14219E1AC448C: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
   "last_error_at": "2026-12-23",
@@ -226,7 +226,7 @@
  },
  "moe_overseas_oceania": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 0,
   "items": 1,
   "last_error": "moe_overseas_oceania: 抓取失敗 https://depart.moe.edu.tw/ed2500/News2.aspx?n=8C9D02E91BB008EB&sms=74A4703F315F8B53: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
   "last_error_at": "2026-12-23",
@@ -246,7 +246,7 @@
  },
  "moe_top100": {
   "changed": 0,
-  "fail_streak": 1,
+  "fail_streak": 0,
   "items": 4,
   "last_error": "moe_top100: 抓取失敗 https://depart.moe.edu.tw/ed2500/News.aspx?n=92DC002FDE1CC633&sms=CF7FFA69EB91FF61: 這次執行稍早已連不上 depart.moe.edu.tw，略過",
   "last_error_at": "2026-12-23",
