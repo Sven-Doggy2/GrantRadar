@@ -150,5 +150,21 @@
   "old": "f123acbea9ba8129",
   "round": "ce9a26676144",
   "title": "國合會大專青年海外技術協助服務計畫(海外實習)"
+ },
+ {
+  "detected": "2026-12-27",
+  "field": "content_hash",
+  "new": "e6168ada24d13be1",
+  "old": "ae4a43ed918e9f8e",
+  "round": "fa5c2bd6e294",
+  "title": "2027/28年度台達英國Chevening氣候獎學金開放申請 08/25/2026 人才培育"
+ },
+ {
+  "detected": "2026-12-27",
+  "field": "content_hash",
+  "new": "ec9600cac80ff9be",
+  "old": "d3637dfe6a14bdd5",
+  "round": "ce9a26676144",
+  "title": "國合會大專青年海外技術協助服務計畫(海外實習)"
  }
 ]
