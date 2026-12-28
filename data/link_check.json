@@ -1,127 +1,1217 @@
 {
  "http://www.cckf.org.tw/zh/programs/american/MDF": {
-  "fails": 1,
-  "http": 0,
-  "last_checked": "2026-12-27"
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
  },
  "http://www.cckf.org.tw/zh/programs/european/EDF": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ED2500/Common/HitCount.ashx?p=C535150A0F617C6860792E8FF7051F53C807E42F5293BE181963F70237F74AAEDBB068A6D2E7C1DA4772AAA100A67788B6D99E1FED0D37549366741E9E4CB0DB&type=FB01D469347C76A7&s=8A34441A11FB4BDA": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ED2500/Common/HitCount.ashx?p=C535150A0F617C68C21223C8570A6F71DA426E92929C80D66ED94CD17863A43EEA077F669E6A197F&type=FB01D469347C76A7&s=D420A81D4328E4B0": {
   "fails": 1,
   "http": 0,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ED2500/News.aspx?n=3F253F03F59F45C6&sms=58469D93A12EB21B": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ED2500/News2.aspx?n=705BE728E39B547B&sms=93469B33B0B9D12E": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ED2500/News2.aspx?n=E6019D6FE75132E8&sms=CEC92759D6B06B2D": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ed2500/News.aspx?n=29F7AD884910857E&sms=8DA11FD1DE495B19": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ed2500/News.aspx?n=2DA7BE834C6A36C0&sms=46DA3F83A5E330C9": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
  },
  "https://depart.moe.edu.tw/ed2500/News.aspx?n=92DC002FDE1CC633&sms=CF7FFA69EB91FF61": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ed2500/News2.aspx?n=3A77318D7FD67DC3&sms=ECD14219E1AC448C": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://depart.moe.edu.tw/ed2500/News2.aspx?n=8C9D02E91BB008EB&sms=74A4703F315F8B53": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
  },
  "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
+ },
+ "https://esa.ntpc.edu.tw/module/elec-bulletin/module/elec-bulletin/ap/newsp?operator=W3sia2V5Ijoia3ciLCJuYW1lIjoi6Zec6Y215a2X5pCc5bCLIiwidmFsdWUiOiLlnIvpmpvkuqTmtYEifV0%3D": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
  },
  "https://foundation.deltaww.com/news/1/1818": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview1517": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview1830": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1000": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1001": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1002": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1003": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1004": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1005": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1006": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1007": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1008": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1009": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1010": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1011": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1012": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1013": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1014": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1015": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1016": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1017": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1018": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1019": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1020": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1021": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1022": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1023": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1024": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1025": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1026": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1027": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1028": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1029": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1030": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1031": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1032": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1033": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1034": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1035": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1036": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1037": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1038": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1039": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1040": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1041": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1042": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1043": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1044": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1045": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1046": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1047": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1048": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1049": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1050": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1051": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1052": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1053": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1054": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1055": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1056": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1057": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1058": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1059": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1060": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1061": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1062": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1063": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1064": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1065": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1066": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1067": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1068": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1069": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/1070": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/916": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/917": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/918": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/919": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/920": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/921": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/922": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/923": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/924": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/925": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/926": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/927": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/928": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/929": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/930": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/931": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/932": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/933": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/934": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/935": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/936": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/937": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/938": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/939": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/940": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/941": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/942": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/943": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/945": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/946": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/947": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/948": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/949": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/950": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/951": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/952": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/953": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/954": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/955": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/956": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/957": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/958": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/959": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/960": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/961": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/962": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/963": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/964": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/965": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/966": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/967": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/968": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/969": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/970": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/971": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/972": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/973": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/974": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/975": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/976": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/977": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/978": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/979": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/980": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/981": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/982": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/983": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/984": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/985": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/986": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/987": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/988": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/989": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/990": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/991": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/992": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/993": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/994": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/995": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/996": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/997": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/998": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://twpathfinder.yda.gov.tw/overview_pdf/999": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6602/102921/4197a9e1-d8a5-4089-9d47-84a1dcd409c5.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6602/106238/b4516a86-57ee-43cb-a4cf-bf28050a391c.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6602/106244/f127982d-9038-437a-95a2-063cc595dff0.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/103694/edad4712-a0bd-45b5-b7a6-8be2d0248a9d.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/103727/bf596861-6ec9-42cf-9864-e428b5241c35.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/103870/90a2f094-99e7-4f2e-b2d0-f0f12c9b15c0.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/105573/7f2c3e2f-61c7-4b6e-8dc7-b7036c43ec36.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/92788/66bf0ed5-6596-4932-b986-dd8e88b8875b.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/93101/cddb5e09-bb2f-4766-83ec-90de14e8b852.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/93843/7d48fe9c-eaac-457a-8494-3ab06361b62e.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/93920/f37b3f42-7cb6-45d3-a7f8-2d5828ac6a06.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/93924/5f64b49c-3604-49c3-b1ac-9c75b40aa5e6.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/97917/74a46bf2-8a3d-4314-8946-12192fbd07c8.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/98353/97415221-0771-4401-ba80-357eaaf4f57d.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/98571/086e68a8-17a7-4875-a094-c8c0374b246b.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6615/99833/76141bb7-7345-4611-b693-57210fd57af4.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6616/105564/e5e80184-ba5a-48e0-8b1b-a6ec83865f75.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6616/93695/2588ff8f-7280-4788-9d1d-4fadf0b580bd.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6616/99806/92d4b919-8422-41a9-a952-3394bb0bdf6a.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6617/102324/895e6496-23e4-474f-ad09-8cd58ed3328e.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
  },
  "https://ws.moe.edu.tw/001/Upload/7/relfile/6617/107662/98543cc7-e03c-4746-9b5f-4ac93dad8dd9.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/6617/96520/c63aa8b1-de7a-48ad-bb06-74d71a74513a.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/100440/a93317c1-e569-45cc-a134-5ad8cd635a38.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/100738/d525069d-ce75-4061-8b3e-b2f179ec6765.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/98829/ea38c98a-201c-4fd7-8049-fbd29beafc99.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/98834/782d7f6b-fdf5-4ecb-b059-717962b57e60.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/98991/cce8d9d6-5e2b-4313-9a4d-f6614b069d40.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/99380/b5c5a939-74a2-4d2e-bbea-5e8f70332ded.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/99702/71dd9207-3b5a-4f0c-9546-370dcec8689f.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/99729/d0c9fad4-3f8e-43fa-87bf-1482eea38077.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9808/99785/dda9d461-e8ff-400f-b655-96207e73cc59.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9809/100140/2ce1894d-a89e-4d70-acab-c333291c4cb3.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9809/98840/fa5b0221-eae5-491f-a742-c4c636398280.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9809/98846/4ace994a-0060-4fd8-a491-fb79995bc052.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9809/98848/e99027dc-ea48-40f5-8e25-9f49db812a04.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9809/99339/8f2d3d52-147c-486c-944b-07b9d4c32f80.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9809/99612/2f96559e-3c80-429a-a969-0c91a2165605.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9809/99694/ad9e52cf-f832-44a6-adb8-e901462f506f.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/98852/d118dc14-56d2-452e-bfee-1ea255614804.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/98857/e99faa13-7be0-4d60-8c0f-aebef1e73844.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/98860/803d8368-03e5-4633-a45b-ff80051be778.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/98861/eca8736d-db05-47b2-a137-c66f0e3e09eb.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/98898/cf230512-46a5-4cda-b547-a2c228984bbc.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/98982/bbcfa156-9d19-450e-aeae-6d15e9e1dda0.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/99639/37b7c151-3306-4be7-9a01-15bc30d7cc40.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/99640/49235931-d212-4901-a221-c17318c23529.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9810/99641/8192a544-e2e0-46c4-ab4c-3440c230f808.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9811/99594/5e6745d2-b97e-4b22-8c59-1f25a6a07129.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://ws.moe.edu.tw/001/Upload/7/relfile/9909/103401/7332fb46-00f7-4ed4-9af7-6fc63a301b13.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
  },
  "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.chevening.org/scholarship/taiwan/": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.fulbright.org.tw/doctoral-dissertation-fulbright-research-grants/": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.fulbright.org.tw/graduate-study-grants/": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.fulbright.org.tw/wp-content/uploads/2025/03/Online-Application-IIE-Placed-26-27_final.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.fulbright.org.tw/wp-content/uploads/2026/03/FFSP-Online-Application-IIE-Placed-27-28_v2.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
+ },
+ "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1772524145986.pdf&realname=%E9%99%84%E4%BB%B61-115%E5%B9%B4%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%9C%83%E5%8F%8A%E5%93%A1%E9%A1%8D.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://www.icdf.org.tw/wSite/ct?xItem=71503&ctNode=31788&mp=1": {
+  "fails": 1,
+  "http": 404,
+  "last_checked": "2026-12-28"
  },
  "https://www.nstc.gov.tw/folksonomy/rfpDetail/1caa781a-078e-4cd6-8710-041534b871bd?l=ch": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.nstc.gov.tw/nstc/attachments/4019f69e-09be-41ce-9ae4-a26d3022dcdc": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.scholarship.moe.gov.tw/scholarship": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.studyabroad.moe.gov.tw/new/index/index": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
+ },
+ "https://www.studyabroad.moe.gov.tw/new/index/news.detail/sn/415": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
+ },
+ "https://www.studyabroad.moe.gov.tw/new/upload/news/0004156a56e95d840d2.pdf": {
+  "fails": 0,
+  "http": 200,
+  "last_checked": "2026-12-28"
  },
  "https://www.studyinnl.org/finances/nl-scholarship": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.turkiyeburslari.gov.tr/calendar": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.youth.ntpc.gov.tw/userfiles/ch/files/20250205171951826.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://www.youth.ntpc.gov.tw/youth/ch/app/artwebsite/view?module=artwebsite&id=165&serno=3a6bb667-b734-4786-b951-80664bb99720": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://youth.gov.taipei/api/v1/file.download?file_id=f0d479b4-915e-4cce-8dd3-ed799eafd4b1": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  },
  "https://youth.gov.taipei/services/05eb79e5-46b5-41e5-b1fd-0519d782b04a/29c7e1b7-a470-4be6-a2e7-ce51eeed1595": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-27"
+  "last_checked": "2026-12-28"
  }
 }
