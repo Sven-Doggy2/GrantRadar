@@ -2,12 +2,12 @@
  "http://www.cckf.org.tw/zh/programs/american/MDF": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "http://www.cckf.org.tw/zh/programs/european/EDF": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://depart.moe.edu.tw/ED2500/Common/HitCount.ashx?p=C535150A0F617C6860792E8FF7051F53C807E42F5293BE181963F70237F74AAEDBB068A6D2E7C1DA4772AAA100A67788B6D99E1FED0D37549366741E9E4CB0DB&type=FB01D469347C76A7&s=8A34441A11FB4BDA": {
   "fails": 0,
@@ -47,7 +47,7 @@
  "https://depart.moe.edu.tw/ed2500/News.aspx?n=92DC002FDE1CC633&sms=CF7FFA69EB91FF61": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://depart.moe.edu.tw/ed2500/News2.aspx?n=3A77318D7FD67DC3&sms=ECD14219E1AC448C": {
   "fails": 0,
@@ -62,7 +62,7 @@
  "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://esa.ntpc.edu.tw/module/elec-bulletin/module/elec-bulletin/ap/newsp?operator=W3sia2V5Ijoia3ciLCJuYW1lIjoi6Zec6Y215a2X5pCc5bCLIiwidmFsdWUiOiLlnIvpmpvkuqTmtYEifV0%3D": {
   "fails": 0,
@@ -72,7 +72,7 @@
  "https://foundation.deltaww.com/news/1/1818": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://twpathfinder.yda.gov.tw/overview1517": {
   "fails": 0,
@@ -957,7 +957,7 @@
  "https://ws.moe.edu.tw/001/Upload/7/relfile/6617/107662/98543cc7-e03c-4746-9b5f-4ac93dad8dd9.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://ws.moe.edu.tw/001/Upload/7/relfile/6617/96520/c63aa8b1-de7a-48ad-bb06-74d71a74513a.pdf": {
   "fails": 0,
@@ -1102,42 +1102,42 @@
  "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.chevening.org/scholarship/taiwan/": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.fulbright.org.tw/doctoral-dissertation-fulbright-research-grants/": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.fulbright.org.tw/graduate-study-award-doctoral-programs-at-rice-university/": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.fulbright.org.tw/graduate-study-grants/": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.fulbright.org.tw/wp-content/uploads/2025/03/Online-Application-IIE-Placed-26-27_final.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.fulbright.org.tw/wp-content/uploads/2026/03/FFSP-Online-Application-IIE-Placed-27-28_v2.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1772524145986.pdf&realname=%E9%99%84%E4%BB%B61-115%E5%B9%B4%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%9C%83%E5%8F%8A%E5%93%A1%E9%A1%8D.pdf": {
   "fails": 0,
@@ -1152,27 +1152,27 @@
  "https://www.nstc.gov.tw/folksonomy/rfpDetail/1caa781a-078e-4cd6-8710-041534b871bd?l=ch": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.nstc.gov.tw/nstc/attachments/4019f69e-09be-41ce-9ae4-a26d3022dcdc": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.scholarship.moe.gov.tw/scholarship": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.studyabroad.moe.gov.tw/new/index/index": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.studyabroad.moe.gov.tw/new/index/news.detail/sn/415": {
   "fails": 0,
@@ -1187,31 +1187,31 @@
  "https://www.studyinnl.org/finances/nl-scholarship": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.turkiyeburslari.gov.tr/calendar": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.youth.ntpc.gov.tw/userfiles/ch/files/20250205171951826.pdf": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://www.youth.ntpc.gov.tw/youth/ch/app/artwebsite/view?module=artwebsite&id=165&serno=3a6bb667-b734-4786-b951-80664bb99720": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://youth.gov.taipei/api/v1/file.download?file_id=f0d479b4-915e-4cce-8dd3-ed799eafd4b1": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  "https://youth.gov.taipei/services/05eb79e5-46b5-41e5-b1fd-0519d782b04a/29c7e1b7-a470-4be6-a2e7-ce51eeed1595": {
   "fails": 0,
   "http": 200,
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  }
 }
