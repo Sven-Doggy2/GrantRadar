@@ -262,5 +262,37 @@
   "old": "72cae512c8b36eca",
   "round": "36e06485042c",
   "title": "France Excellence Eiffel 艾菲爾獎學金(由法國學校提名)"
+ },
+ {
+  "detected": "2027-01-01",
+  "field": "content_hash",
+  "new": "93937b3aa7df5c93",
+  "old": "1b6c48bb286fc8d5",
+  "round": "fa5c2bd6e294",
+  "title": "2027/28年度台達英國Chevening氣候獎學金開放申請 08/25/2026 人才培育"
+ },
+ {
+  "detected": "2027-01-01",
+  "field": "content_hash",
+  "new": "eac14bd012b77b6f",
+  "old": "eb753102d73e6eb5",
+  "round": "ce9a26676144",
+  "title": "國合會大專青年海外技術協助服務計畫(海外實習)"
+ },
+ {
+  "detected": "2027-01-01",
+  "field": "content_hash",
+  "new": "b27cc04743b681ea",
+  "old": "408a0028a007e5d1",
+  "round": "7e8bf586f540",
+  "title": "學海計畫申請"
+ },
+ {
+  "detected": "2027-01-01",
+  "field": "content_hash",
+  "new": "32d82785b669e01b",
+  "old": "b4e8185c997d9eab",
+  "round": "36e06485042c",
+  "title": "France Excellence Eiffel 艾菲爾獎學金(由法國學校提名)"
  }
 ]
