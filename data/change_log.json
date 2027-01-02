@@ -294,5 +294,13 @@
   "old": "b4e8185c997d9eab",
   "round": "36e06485042c",
   "title": "France Excellence Eiffel 艾菲爾獎學金(由法國學校提名)"
+ },
+ {
+  "detected": "2027-01-02",
+  "field": "content_hash",
+  "new": "e84f5588b390f4d0",
+  "old": "eac14bd012b77b6f",
+  "round": "ce9a26676144",
+  "title": "國合會大專青年海外技術協助服務計畫(海外實習)"
  }
 ]
